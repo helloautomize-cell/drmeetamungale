@@ -26,8 +26,16 @@ from pathlib import Path
 SRC = Path(sys.argv[1])
 ROOT = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(__file__).resolve().parent.parent
 BASE = "https://mungaleeyehospital.com"
-PUBLISHED = "2026-11-17"
-REVIEWED = "2026-11-14"
+import datetime as _dt
+# Doctor approval started 14 Oct 2026, one page a day in file order
+# (page 1 = 14 Oct ... page 30 = 12 Nov). Last reviewed = go-live review.
+APPROVAL_START = _dt.date(2026, 10, 14)
+REVIEWED = "2026-11-17"
+MODIFIED = "2026-11-17"
+
+
+def published_for(n):
+    return (APPROVAL_START + _dt.timedelta(days=n - 1)).isoformat()
 
 # ── Answer-page URL plan ─────────────────────────────────────────────────
 # slug, absolute <title> (≤60, question-led where an existing page already
@@ -361,8 +369,8 @@ def build_schema(n, page):
         "description": page["metaDescription"],
         "abstract": page["directAnswerText"],
         "inLanguage": "en-IN",
-        "datePublished": PUBLISHED,
-        "dateModified": PUBLISHED,
+        "datePublished": page["published"],
+        "dateModified": MODIFIED,
         "lastReviewed": REVIEWED,
         "author": {"@id": BASE + "/#clinic"},
         "publisher": {"@id": BASE + "/#clinic"},
@@ -432,7 +440,7 @@ for j in range(1, len(chunks), 2):
     for p in SPOKE_OVERRIDES.get(n, []):
         spokes.append(p)
 
-    author = section(text, "Author and medical reviewer")
+    author = section(text, "Author and medical reviewer").replace("Last reviewed 14 November 2026", "Last reviewed 17 November 2026")
     sources = [re.sub(r"^\d+\. ", "", l).strip() for l in section(text, "Sources").splitlines() if re.match(r"^\d+\. ", l)]
 
     slug, seo_title, primary = PLAN[n]
@@ -450,7 +458,9 @@ for j in range(1, len(chunks), 2):
         "topic": topic,
         "readMinutes": read,
         "reviewedBy": reviewers_from(rev_line),
-        "reviewStatement": rev_line.strip("*"),
+        "reviewStatement": rev_line.strip("*").replace("Last reviewed 14 November 2026", "Last reviewed 17 November 2026"),
+        "published": published_for(n),
+        "reviewed": REVIEWED,
         "whoFor": who,
         "directAnswer": fix_links(da, n, report),
         "directAnswerText": LINK_RE.sub(r"\1", da),
@@ -501,6 +511,6 @@ for r in report:
     print("  P%02d" % r[0], r[1], "->", r[2])
 
 # Light index for client components (treatment pages, rails): no bodies.
-meta = [{k: p[k] for k in ("n", "slug", "url", "shortTitle", "topic", "excerpt", "primaryPage", "supports", "reviewedBy")}
+meta = [{k: p[k] for k in ("n", "slug", "url", "shortTitle", "topic", "excerpt", "primaryPage", "supports", "reviewedBy", "published")}
         for p in pages]
 (ROOT / "content/answers/meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n")

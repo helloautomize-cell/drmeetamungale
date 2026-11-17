@@ -10,7 +10,7 @@ import { TreatmentContactBand, TreatmentCtaBand } from "@/components/sections/Tr
 import { renderInline, renderSource, stripInline } from "@/components/sections/AnswerRich";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { MedicalReviewByline, formatReviewDate } from "@/components/seo/MedicalReviewByline";
-import { answers, getAnswer, ANSWERS_PUBLISHED, ANSWERS_REVIEWED, type AnswerPage } from "@/content/answers";
+import { answers, getAnswer, ANSWERS_PUBLISHED, type AnswerPage } from "@/content/answers";
 import { reviewerPersons } from "@/content/doctor-schema";
 import { breadcrumbJsonLd, canonical } from "@/content/seo";
 import { siteConfig } from "@/content/site";
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url,
       siteName: siteConfig.name,
       type: "article",
-      publishedTime: ANSWERS_PUBLISHED,
+      publishedTime: a.published,
       modifiedTime: ANSWERS_PUBLISHED,
       images: [
         {
@@ -122,7 +122,7 @@ export default async function AnswerPageRoute({ params }: { params: Promise<{ sl
       .filter((x): x is TocItem => x !== null),
     ...extraToc,
   ];
-  const published = formatReviewDate(ANSWERS_PUBLISHED);
+  const published = formatReviewDate(a.published);
   const relatedAnswers = a.related.filter((r) => r.kind === "answer");
   const relatedPages = a.related.filter((r) => r.kind === "page" && r.href !== a.primaryPage);
   const crumbs = [
@@ -152,7 +152,7 @@ export default async function AnswerPageRoute({ params }: { params: Promise<{ sl
               <p className="font-body-sm text-body-sm text-on-surface-variant mt-2">
                 Written by the {siteConfig.name} team
               </p>
-              <MedicalReviewByline reviewedBy={a.reviewedBy} reviewedOn={ANSWERS_REVIEWED} />
+              <MedicalReviewByline reviewedBy={a.reviewedBy} reviewedOn={a.reviewed} />
               <p className="font-body-sm text-body-sm text-on-surface-variant mt-2 mb-5">
                 Published {published} · {a.readMinutes} min read
               </p>

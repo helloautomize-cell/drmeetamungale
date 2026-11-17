@@ -43,6 +43,10 @@ export interface AnswerPage {
   readMinutes: number;
   reviewedBy: ReviewerKey[];
   reviewStatement: string;
+  /** Doctor approval date (YYYY-MM-DD) — shown as the publish date. */
+  published: string;
+  /** Last medical review (YYYY-MM-DD). */
+  reviewed: string;
   whoFor: string;
   directAnswer: string;
   directAnswerText: string;
@@ -60,8 +64,10 @@ export interface AnswerPage {
   schema: Record<string, unknown>[];
 }
 
+// Section went live / last reviewed. Per-page publish dates (the doctor
+// approval dates, 14 Oct 2026 onwards) live on each page as `published`.
 export const ANSWERS_PUBLISHED = "2026-11-17";
-export const ANSWERS_REVIEWED = "2026-11-14";
+export const ANSWERS_REVIEWED = "2026-11-17";
 
 export const answers: AnswerPage[] = data as unknown as AnswerPage[];
 

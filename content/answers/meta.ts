@@ -15,6 +15,7 @@ export interface AnswerMeta {
   primaryPage: string;
   supports: string[];
   reviewedBy: ReviewerKey[];
+  published: string;
 }
 
 export const answerMeta: AnswerMeta[] = meta as unknown as AnswerMeta[];
