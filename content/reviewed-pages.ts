@@ -1,6 +1,7 @@
 import { getTreatmentDetailSlugs, getTreatmentDetail } from "@/content/treatment-details";
 import { blogPosts } from "@/content/blog";
 import type { ReviewerKey } from "@/content/doctors";
+import { answerMeta } from "@/content/answers/meta";
 
 // ─── Reviewed-page mapping ────────────────────────────────────────────
 // Derived from the reviewedBy fields on each content entry plus the
@@ -34,6 +35,11 @@ export function pagesReviewedBy(key: ReviewerKey): ReviewedPage[] {
   for (const p of blogPosts) {
     if (reviewersOf(p.reviewedBy).includes(key)) {
       pages.push({ title: p.title, href: p.url });
+    }
+  }
+  for (const a of answerMeta) {
+    if (a.reviewedBy.includes(key)) {
+      pages.push({ title: a.shortTitle, href: a.url });
     }
   }
   return pages;

@@ -23,6 +23,7 @@ import { siteConfig } from "@/content/site";
 import { BlogToc, BlogTocCollapsible, type TocItem } from "@/components/sections/BlogToc";
 import { BlogContactCard, BlogDoctorCards } from "@/components/sections/BlogPostRail";
 import { TreatmentContactBand, TreatmentCtaBand } from "@/components/sections/TreatmentShell";
+import { answersFor } from "@/content/answers/meta";
 
 // ─── 6.6 /blog/[slug]/ ×26 ─────────────────────────────────────────────
 // Titles/slugs/URLs exact from REST; bodies VERBATIM from
@@ -222,6 +223,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const pillar = post.role === "support" && post.pillarSlug ? getPostBySlug(post.pillarSlug) : undefined;
   const clusterSupports = post.cluster ? supportsForCluster(post.cluster) : [];
   const related = relatedFor(post);
+  const patientAnswers = answersFor(post.url);
 
   // FAQPage JSON-LD one-to-one with the visible FAQ block (support posts).
   const faqItems = body.blocks
@@ -610,6 +612,29 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 <div>
                   {clusterSupports.map((s) => (
                     <ClusterLink key={s.slug} post={s} />
+                  ))}
+                </div>
+              </nav>
+            )}
+
+            {/* Doctor-reviewed answer pages that support this post. */}
+            {patientAnswers.length > 0 && (
+              <nav aria-label="Patient answers" className="mt-10 pt-8 border-t border-border-light">
+                <h2 className="font-headline-sm text-headline-sm text-on-surface font-bold mb-6">
+                  Patient answers
+                </h2>
+                <div>
+                  {patientAnswers.map((a) => (
+                    <Link
+                      key={a.url}
+                      href={a.url}
+                      className="group flex items-center justify-between gap-4 border-b border-secondary/10 py-4"
+                    >
+                      <span className="font-title-md text-title-md text-on-surface font-bold group-hover:text-primary transition-colors">
+                        {a.shortTitle}
+                      </span>
+                      <ArrowRight className="w-5 h-5 text-primary shrink-0 group-hover:translate-x-1 transition-transform" />
+                    </Link>
                   ))}
                 </div>
               </nav>

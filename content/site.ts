@@ -71,6 +71,7 @@ export const siteConfig = {
     { label: "Insurance", href: "/insurance-cashless/", subItems: [] },
     { label: "Resources", href: "#", subItems: [
       { label: "Blog", href: "/blog/" },
+      { label: "Patient Answers", href: "/answers/" },
       { label: "FAQs", href: "/faqs/" },
       { label: "Gallery", href: "/gallery/" },
     ]},

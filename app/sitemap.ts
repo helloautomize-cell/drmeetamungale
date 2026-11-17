@@ -3,6 +3,8 @@ import { siteConfig } from "@/content/site";
 import { getTreatmentDetailSlugs, getTreatmentDetail } from "@/content/treatment-details";
 import { blogPosts } from "@/content/blog";
 import { doctors, MEDICAL_REVIEW_DATE } from "@/content/doctors";
+import { answerMeta } from "@/content/answers/meta";
+import { ANSWERS_PUBLISHED } from "@/content/answers";
 
 // ─── Sitemap — all routes use canonical trailing-slash URLs ─────────────
 // lastmod reflects real content dates: posts use their publish/updated
@@ -19,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/treatments/",
     "/insurance-cashless/",
     "/blog/",
+    "/answers/",
     "/faqs/",
     "/gallery/",
     "/contact-us/",
@@ -40,12 +43,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: p.updatedAt ?? p.date,
   }));
 
+  const answerRoutes = answerMeta.map((a) => ({
+    path: a.url,
+    lastModified: ANSWERS_PUBLISHED,
+  }));
+
   return [
     ...staticRoutes.map((path) => ({
       url: base + path,
       lastModified: STATIC_LASTMOD,
     })),
-    ...[...doctorRoutes, ...treatmentRoutes, ...postRoutes].map((r) => ({
+    ...[...doctorRoutes, ...treatmentRoutes, ...postRoutes, ...answerRoutes].map((r) => ({
       url: base + r.path,
       lastModified: r.lastModified,
     })),

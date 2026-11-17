@@ -8,6 +8,7 @@ import {
   TreatmentCtaBand,
   TreatmentContactBand,
   RelatedArticles,
+  RelatedAnswers,
 } from "@/components/sections/TreatmentShell";
 import { supportSlugsForTreatment } from "@/content/blog-support";
 import { MedicalReviewByline } from "@/components/seo/MedicalReviewByline";
@@ -407,6 +408,7 @@ export function TreatmentCorneaEval() {
                 ]),
               ].slice(0, 3)}
             />
+            <RelatedAnswers path="/treatments/cornea-evaluation/" />
             <TreatmentContactBand />
             <PrevNext />
           </div>

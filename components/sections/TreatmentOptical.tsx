@@ -8,6 +8,7 @@ import {
   TreatmentCtaBand,
   TreatmentContactBand,
   RelatedArticles,
+  RelatedAnswers,
 } from "@/components/sections/TreatmentShell";
 import { MedicalReviewByline } from "@/components/seo/MedicalReviewByline";
 import { TreatmentDraftContent } from "@/components/sections/TreatmentDraftContent";
@@ -378,6 +379,7 @@ export function TreatmentOptical() {
                 ]),
               ].slice(0, 3)}
             />
+            <RelatedAnswers path="/treatments/optical-contact-lenses/" />
             <TreatmentContactBand />
             <PrevNext />
           </div>

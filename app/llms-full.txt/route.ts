@@ -5,6 +5,7 @@ import { getBlogBody } from "@/content/blog-bodies";
 import { doctors, getDoctorByKey, type ReviewerKey } from "@/content/doctors";
 import { GENERAL_REVIEWED_PAGES } from "@/content/reviewed-pages";
 import { buildLlmsTxt } from "@/content/llms";
+import { answers } from "@/content/answers";
 
 // ─── /llms-full.txt ─────────────────────────────────────────────────────
 // llms.txt + full doctor profiles + per-page medical reviewers +
@@ -84,6 +85,15 @@ export function GET() {
     const r = reviewerNames(d.reviewedBy);
     if (r) out.push(`Medically reviewed by ${r}`);
     out.push("");
+  }
+
+  out.push("## Patient answers", "");
+  const plain = (t: string) =>
+    t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "$1").replace(/\*\*(.+?)\*\*/g, "$1");
+  for (const a of answers) {
+    out.push(`### ${a.title}`, `URL: ${BASE}${a.url}`, `Direct answer: ${a.directAnswerText}`);
+    for (const f of a.faqs) out.push(`Q: ${f.q}`, `A: ${plain(f.a)}`);
+    out.push(`Medically reviewed by ${reviewerNames(a.reviewedBy)} · Last reviewed ${a.reviewStatement.match(/Last reviewed ([^·]+)/)?.[1]?.trim() ?? ""}`, "");
   }
 
   out.push("## Patient guides", "");

@@ -2,6 +2,7 @@ import { siteConfig } from "@/content/site";
 import { doctors } from "@/content/doctors";
 import { getTreatmentDetailSlugs, getTreatmentDetail } from "@/content/treatment-details";
 import { blogPosts } from "@/content/blog";
+import { answers } from "@/content/answers";
 
 // ─── llms.txt builder ────────────────────────────────────────────────────
 // Single source for the /llms.txt and /llms-full.txt routes. Generated
@@ -76,8 +77,16 @@ export function buildLlmsTxt(): string {
   out.push(`- [Treatments](${BASE}/treatments/): cataract, cornea, glaucoma, optical services`);
   out.push(`- [Insurance & cashless](${BASE}/insurance-cashless/): cashless hospitalisation and claims support`);
   out.push(`- [FAQs](${BASE}/faqs/): common patient questions`);
+  out.push(`- [Patient answers](${BASE}/answers/): doctor-reviewed answers to common eye questions`);
   out.push(`- [Health articles](${BASE}/blog/): eye-health guidance from the doctors`);
   out.push(`- [Contact & directions](${BASE}/contact-us/): appointments, hours, location`);
+  out.push("");
+
+  out.push("## Patient answers (doctor-reviewed)");
+  out.push("");
+  for (const a of answers) {
+    out.push(`- [${a.title}](${BASE}${a.url}): ${a.directAnswerText}`);
+  }
   out.push("");
 
   out.push("## Patient guides");

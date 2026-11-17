@@ -4,6 +4,7 @@ import { ArrowRight, Phone } from "lucide-react";
 import { getTreatmentDetail } from "@/content/treatment-details";
 import { getDoctorByKey, doctorHref, type ReviewerKey } from "@/content/doctors";
 import { blogPosts } from "@/content/blog";
+import { answersFor } from "@/content/answers/meta";
 import { siteConfig } from "@/content/site";
 import { telHref, waHref } from "@/lib/contact-links";
 import { bookingHref } from "@/lib/booking-links";
@@ -252,6 +253,34 @@ export function RelatedArticles({ slugs }: { slugs: string[] }) {
           >
             <span className="flex-1 font-display-hero text-[20px] lg:text-[24px] tracking-tight text-on-surface group-hover:text-primary-fixed transition-colors motion-reduce:transition-none">
               {p.title}
+            </span>
+            <span aria-hidden="true" className="text-primary-fixed">&rarr;</span>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+// Doctor-reviewed answer pages that support this treatment page — same
+// row styling as RelatedArticles directly above it.
+export function RelatedAnswers({ path }: { path: string }) {
+  const items = answersFor(path);
+  if (items.length === 0) return null;
+  return (
+    <section aria-label="Patient answers" className="border-t border-secondary/10 mt-10 lg:mt-14 pt-10 lg:pt-14">
+      <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
+        Patient answers
+      </p>
+      <div className="mt-4 border-t border-secondary/10">
+        {items.map((a) => (
+          <Link
+            key={a.url}
+            href={a.url}
+            className="group flex items-baseline gap-4 border-b border-secondary/10 py-5"
+          >
+            <span className="flex-1 font-display-hero text-[20px] lg:text-[24px] tracking-tight text-on-surface group-hover:text-primary-fixed transition-colors motion-reduce:transition-none">
+              {a.shortTitle}
             </span>
             <span aria-hidden="true" className="text-primary-fixed">&rarr;</span>
           </Link>
