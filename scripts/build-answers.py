@@ -142,7 +142,8 @@ SPOKE_OVERRIDES = {
          "/blog/cataract-surgery-recovery-week-by-week/", "/blog/phaco-vs-msics-cataract-surgery-difference/"],
 }
 # Spokes the file says to hold until scope is confirmed.
-HOLD_PATHS = {"/blog/ahmed-glaucoma-valve-surgery/"}
+# Ahmed valve post confirmed in scope by Dr. Sachin (17 Nov 2026).
+HOLD_PATHS = set()
 
 
 # ── Live routes and their titles (read from the repo) ────────────────────
@@ -212,6 +213,10 @@ for m in re.finditer(r"^## Page (\d+):.*?(?=^## Page \d+:|\Z)", notes_raw, re.M 
         "metaTitle": grab("Meta title"),
         "metaDescription": grab("Meta description"),
         "excerpt": grab("Excerpt"),
+        "gujarati": [
+            {"q": gm.group(1).strip(), "a": gm.group(2).strip()}
+            for gm in re.finditer(r"^#### ગુજરાતીમાં: (.+?)\n\n(.+?)\n", block, re.M)
+        ],
         "slugNotePaths": re.findall(r"(?:https://mungaleeyehospital\.com)?(/blog/[a-z0-9-]+/)", slug_note),
     }
 assert len(NOTES) == 30
@@ -230,6 +235,87 @@ def resolve_internal(path, own_n):
     if n is not None:
         return ANSWER_URL[n]
     return None
+
+
+
+# ── Doctor-requested edits after approval (17 Nov 2026, round 2) ─────────
+# (page, old, new). Applied to every visible string of the page before the
+# structured data is built. Each `old` must exist, or the build stops.
+EDITS = [
+    # Retina: treated at the hospital, not referred out.
+    (7, "Retinal changes are checked here with imaging; if treatment is needed, the doctor explains the next step, including referral to a retina specialist where required.",
+        "Retinal problems are checked with imaging and treated at the hospital."),
+    (6, "If retinal changes are found, the doctor explains whether they need watching or treatment by a retina specialist.",
+        "If retinal changes are found, the doctor explains whether they need watching or treatment, which is available at the hospital."),
+    # Glaucoma operations, all performed by Dr. Sachin Mungale.
+    (1, "He plans glaucoma treatment, including surgery when it is needed, follows patients over the years and gives second opinions.",
+        "He plans glaucoma treatment and performs glaucoma surgery himself, including trabeculectomy, Ahmed glaucoma valve (drainage implant) surgery, GATT and combined cataract and glaucoma surgery. He follows patients over the years and gives second opinions."),
+    (25, "The hospital's glaucoma service lists drainage surgery, drainage implants and minimally invasive procedures. Your specialist explains which, if any, suits your eye.",
+         "At Mungale Eye Hospital, Dr. Sachin Mungale performs these operations himself: trabeculectomy, [Ahmed glaucoma valve](/blog/ahmed-glaucoma-valve-surgery/) (drainage implant) surgery, GATT (gonioscopy-assisted transluminal trabeculotomy) and combined cataract and glaucoma surgery. He explains which, if any, suits your eye."),
+    # Donor tissue: no eye-bank registration lines.
+    (2, "replaced with donor tissue from a registered eye bank (keratoplasty)", "replaced with healthy donor tissue (keratoplasty)"),
+    (2, "The donor cornea comes from a registered eye bank, so timing depends on tissue availability.", "Timing depends on when suitable donor tissue is available."),
+    (13, "replaces the diseased part of the cornea with donor tissue from a registered eye bank.", "replaces the diseased part of the cornea with healthy donor tissue."),
+    (13, "with healthy donor tissue from a registered eye bank.", "with healthy donor tissue."),
+    (13, "Donor corneas are collected, tested and assessed by registered eye banks before they are released for surgery, following Indian transplantation law. The surgeon explains how tissue is selected for you and what follow-up you need. Buying or selling human tissue is illegal in India, and timing depends on tissue availability.",
+         "Donor corneas are screened and tested before they are released for surgery. The surgeon explains how tissue is selected for you and what follow-up you need. Timing depends on tissue availability."),
+    (14, "with donor tissue from a registered eye bank.", "with donor tissue."),
+    (15, "with donor tissue from a registered eye bank.", "with healthy donor tissue."),
+    (15, "Donor corneas come from people who chose eye donation, or whose families agreed, after death. In India they are collected, tested and assessed by eye banks registered under the Transplantation of Human Organs and Tissues Act, 1994 and its Rules, 2014. Buying or selling corneas is illegal, and there is no charge for the tissue itself.",
+         "Donor corneas come from people who chose eye donation, or whose families agreed, after death. Every donor cornea is screened and tested before it is used, and there is no charge for the tissue itself."),
+    (15, "In November 2024 the National Organ and Tissue Transplant Organisation (NOTTO) directed eye banks and hospitals to report cornea waiting lists and transplants to a national registry. ", ""),
+    (15, "the eye bank processing charges", "donor tissue processing charges"),
+    (15, "Donor corneas come only from registered eye banks; tissue is never bought or sold.", "Every donor cornea is screened and tested before surgery."),
+    (15, "when suitable tissue from a registered eye bank is available.", "when suitable donor tissue is available."),
+    (15, "Registered eye banks screen every donor's medical history and test the blood for infections such as HIV and hepatitis.",
+         "Every donor's medical history is screened and the blood is tested for infections such as HIV and hepatitis."),
+    (15, " These steps follow Indian transplantation rules.", ""),
+    # LASIK is done in-house.
+    (2, "She performs cataract surgery. In an eye with a weak or irregular cornea, she plans the operation around the cornea's condition.",
+        "She performs cataract surgery. In an eye with a weak or irregular cornea, she plans the operation around the cornea's condition. She also performs laser vision correction at the hospital: LASIK, Contoura Vision, SMILE and PRK. See [LASIK and laser vision correction](/treatments/lasik-laser-vision-correction/)."),
+]
+SOURCE_REMOVE = [
+    (13, "Transplantation of Human Organs and Tissues Act"),
+    (15, "Transplantation of Human Organs and Tissues Act"),
+    (15, "NOTTO"),
+]
+
+
+def apply_edits(page):
+    n = page["n"]
+    for en, old, new in EDITS:
+        if en != n:
+            continue
+        hit = [0]
+        def walk(o):
+            if isinstance(o, str):
+                if old in o:
+                    hit[0] += 1
+                    return o.replace(old, new)
+                return o
+            if isinstance(o, list):
+                return [walk(x) for x in o]
+            if isinstance(o, dict):
+                return {k: (v if k == "schema" else walk(v)) for k, v in o.items()}
+            return o
+        for k in list(page.keys()):
+            page[k] = walk(page[k])
+        assert hit[0], ("edit not found", n, old[:60])
+    # Emergency: both lines are real emergency numbers (Dr. Meeta, 17 Nov).
+    if n == 3:
+        done = False
+        for b in page["blocks"]:
+            if b["t"] == "table":
+                for row in b["rows"]:
+                    if row and row[0] == "Emergency":
+                        row[1] = "+91 97233 11209 or +91 81402 50055"
+                        done = True
+        assert done
+    for sn, frag in SOURCE_REMOVE:
+        if sn == n:
+            before = len(page["sources"])
+            page["sources"] = [x for x in page["sources"] if frag not in x]
+            assert len(page["sources"]) < before, ("source not found", n, frag)
 
 
 LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
@@ -386,6 +472,13 @@ def build_schema(n, page):
     # performer is not a schema.org property of SurgicalProcedure (file note p.27)
     for node in out:
         node.pop("performer", None)
+    # Round-2 edits: no legislation citations or eye-bank registration lines.
+    if isinstance(main.get("citation"), list):
+        main["citation"] = [c for c in main["citation"] if not (isinstance(c, dict) and c.get("@type") == "Legislation")]
+    for node in out:
+        for k, v in list(node.items()):
+            if isinstance(v, str) and "from a registered eye bank" in v:
+                node[k] = v.replace("donor tissue from a registered eye bank", "healthy donor tissue")
     return out
 
 
@@ -479,7 +572,9 @@ for j in range(1, len(chunks), 2):
             + spokes
         ) - HOLD_PATHS),
         "originalUrl": PROPOSED[n],
+        "gujarati": note["gujarati"],
     }
+    apply_edits(page)
     pages.append(page)
 
 # Fill labels for multi-P related lines (doctor pairs) from the answer titles.
@@ -496,8 +591,37 @@ for p in pages:
 for p in pages:
     p["schema"] = build_schema(p["n"], p)
 
+# Extra answer pages written outside the approved file (content/answers/extra/).
+for f in sorted((ROOT / "content/answers/extra").glob("*.json")):
+    x = json.loads(f.read_text())
+    x["directAnswerText"] = LINK_RE.sub(r"\1", x["directAnswer"])
+    url = BASE + x["url"]
+    x["schema"] = [{
+        "@type": "MedicalWebPage",
+        "@id": url + "#webpage",
+        "url": url,
+        "name": x["seoTitle"],
+        "headline": x["title"],
+        "description": x["metaDescription"],
+        "abstract": x["directAnswerText"],
+        "inLanguage": "en-IN",
+        "datePublished": x["published"],
+        "dateModified": x.get("updated", MODIFIED),
+        "lastReviewed": x["reviewed"],
+        "author": {"@id": BASE + "/#clinic"},
+        "publisher": {"@id": BASE + "/#clinic"},
+        "reviewedBy": [{"@id": BASE + "/doctors/%s-mungale/#physician" % k} for k in x["reviewedBy"]],
+        "about": [{"@type": "MedicalSpecialty", "name": "Ophthalmology"}, {"@id": BASE + "/#clinic"}],
+        "isPartOf": [{"@id": BASE + "/#website"}, {"@id": BASE + "/answers/#collection"}],
+        "breadcrumb": {"@id": url + "#breadcrumb"},
+        "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["#direct-answer"]},
+        "relatedLink": [BASE + x["primaryPage"]],
+        "audience": {"@type": "PatientsAudience"},
+    }]
+    pages.append(x)
+
 pages.sort(key=lambda p: p["n"])
-assert len(pages) == 30
+assert len(pages) >= 30
 out = ROOT / "content/answers/answers.json"
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(json.dumps(pages, ensure_ascii=False, indent=1) + "\n")

@@ -5,7 +5,6 @@
 // Do NOT add: dates of birth, personal mobiles, personal emails,
 // signatures, stamps, or personal interests.
 
-import { EXPERIENCE_CLAIM } from "@/content/site";
 
 export type ReviewerKey = "sachin" | "meeta";
 
@@ -53,7 +52,9 @@ export interface Doctor {
   honorificSuffix: string; // degrees for schema + bylines
   registration: string; // "Gujarat Medical Council Reg. No. G-XXXXX"
   registrationNumber: string;
-  experience: string; // always EXPERIENCE_CLAIM ("Over 19 years")
+  // Doctor-specific line consistent with the About page (hospital founded
+  // 24 June 2007). "Over 19 years" is the hospital's age, not a doctor's.
+  experience: string;
   role: string;
   bio: string;
   description: string; // short card description
@@ -108,7 +109,7 @@ export const doctors: Doctor[] = [
     honorificSuffix: "MBBS, MS (Ophthalmology)",
     registration: "Gujarat Medical Council Reg. No. G-12281",
     registrationNumber: "G-12281",
-    experience: EXPERIENCE_CLAIM,
+    experience: "At Mungale Eye Hospital since 2007",
     role: "Consultant Ophthalmic Surgeon & Glaucoma Specialist at Mungale Eye Hospital, Vadodara, 2007–present; heads the hospital's glaucoma department.",
     bio: "Dr. Sachin Mungale is an ophthalmic surgeon and glaucoma specialist who has led the glaucoma department at Mungale Eye Hospital since 2007. After his MS in Ophthalmology at Baroda Medical College, he completed a long-term glaucoma fellowship at the L V Prasad Eye Institute, Hyderabad. His work focuses on complex glaucoma, including cases combined with cataract, and he has published research in the Indian Journal of Ophthalmology.",
     description:
@@ -193,7 +194,7 @@ export const doctors: Doctor[] = [
     honorificSuffix: "MBBS, MS (Ophthalmology), DNB",
     registration: "Gujarat Medical Council Reg. No. G-39262",
     registrationNumber: "G-39262",
-    experience: EXPERIENCE_CLAIM,
+    experience: "Co-founder, Mungale Eye Hospital (est. 2007)",
     role: "Consultant, Cornea & Anterior Segment, in Vadodara since 2008; Mungale Eye Hospital.",
     bio: "Dr. Meeta Mungale is an ophthalmic surgeon and cornea specialist. She holds an MS and DNB in Ophthalmology and completed a fellowship in cornea and anterior segment at the L V Prasad Eye Institute, Hyderabad, where she later served as faculty. Her corneal transplant practice covers lamellar procedures such as Deep Anterior Lamellar Keratoplasty (DALK), Descemet's Stripping Endothelial Keratoplasty (DSEK) and Descemet Membrane Endothelial Keratoplasty (DMEK), and she treats keratoconus, ocular surface disease, cataract and refractive errors. Her primary focus is corneal infections (infectious keratitis), and her current interests include dry eye disease and Meibomian Gland Dysfunction, with newer diagnostics and treatments such as Dry Eye Analysis (IDRA) and E-Eye treatments.",
     description:

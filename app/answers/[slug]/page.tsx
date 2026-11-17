@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       siteName: siteConfig.name,
       type: "article",
       publishedTime: a.published,
-      modifiedTime: ANSWERS_PUBLISHED,
+      modifiedTime: a.updated ?? ANSWERS_PUBLISHED,
       images: [
         {
           url: "/images/mungale/og-default.jpg",
@@ -82,11 +82,19 @@ function answerJsonLd(a: AnswerPage) {
         "@id": url + "#faq",
         url,
         isPartOf: { "@id": url + "#webpage" },
-        mainEntity: a.faqs.map((f) => ({
-          "@type": "Question",
-          name: f.q,
-          acceptedAnswer: { "@type": "Answer", text: stripInline(f.a) },
-        })),
+        mainEntity: [
+          ...a.faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: stripInline(f.a) },
+          })),
+          ...a.gujarati.map((g) => ({
+            "@type": "Question",
+            inLanguage: "gu",
+            name: g.q,
+            acceptedAnswer: { "@type": "Answer", inLanguage: "gu", text: g.a },
+          })),
+        ],
       },
       {
         "@type": "BreadcrumbList",
@@ -115,6 +123,7 @@ export default async function AnswerPageRoute({ params }: { params: Promise<{ sl
   const headingIds = a.blocks.map((b) => (b.t === "h2" ? slugifyHeading(b.text, seen) : undefined));
   const extraToc: TocItem[] = [
     { id: "frequently-asked-questions", text: "Frequently asked questions" },
+    ...(a.gujarati.length > 0 ? [{ id: "gujarati", text: "ગુજરાતીમાં" }] : []),
   ];
   const tocItems: TocItem[] = [
     ...a.blocks
@@ -154,7 +163,8 @@ export default async function AnswerPageRoute({ params }: { params: Promise<{ sl
               </p>
               <MedicalReviewByline reviewedBy={a.reviewedBy} reviewedOn={a.reviewed} />
               <p className="font-body-sm text-body-sm text-on-surface-variant mt-2 mb-5">
-                Published {published} · {a.readMinutes} min read
+                Published {published}
+                {a.updated ? ` · Updated ${formatReviewDate(a.updated)}` : ""} · {a.readMinutes} min read
               </p>
             </div>
 
@@ -290,6 +300,24 @@ export default async function AnswerPageRoute({ params }: { params: Promise<{ sl
                   ))}
                 </div>
               </section>
+
+              {a.gujarati.length > 0 && (
+                <section aria-label="ગુજરાતીમાં" lang="gu" className="pt-4">
+                  <h2
+                    id="gujarati"
+                    className="font-headline-sm text-headline-sm text-on-surface font-bold pb-2 scroll-mt-28"
+                  >
+                    ગુજરાતીમાં
+                  </h2>
+                  <div className="border-t border-secondary/10">
+                    {a.gujarati.map((g, gi) => (
+                      <BlogFaqItem key={gi} title={g.q}>
+                        <p>{g.a}</p>
+                      </BlogFaqItem>
+                    ))}
+                  </div>
+                </section>
+              )}
 
               {a.relatedQuestions.length > 0 && (
                 <section aria-label="Related questions this page covers" className="pt-4">

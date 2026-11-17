@@ -47,6 +47,10 @@ export interface AnswerPage {
   published: string;
   /** Last medical review (YYYY-MM-DD). */
   reviewed: string;
+  /** Set when an older page was moved here and edited (shows "Updated"). */
+  updated?: string;
+  /** Gujarati questions and answers (Gujarati script). */
+  gujarati: { q: string; a: string }[];
   whoFor: string;
   directAnswer: string;
   directAnswerText: string;

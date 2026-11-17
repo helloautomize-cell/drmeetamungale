@@ -437,6 +437,7 @@
   "excerpt": "Glaucoma can be controlled, though not reversed. How drops, laser and surgery lower eye pressure, who each suits, how the choice is made and how progress is checked.",
   "primaryPage": "/treatments/glaucoma-treatments/",
   "supports": [
+   "/blog/ahmed-glaucoma-valve-surgery/",
    "/blog/glaucoma-treatment-options-drops-laser-surgery/",
    "/blog/glaucoma-treatment-options/",
    "/insurance-cashless/",
@@ -535,5 +536,23 @@
    "meeta"
   ],
   "published": "2026-11-12"
+ },
+ {
+  "n": 31,
+  "slug": "how-to-choose-eye-hospital-vadodara",
+  "url": "/answers/how-to-choose-eye-hospital-vadodara/",
+  "shortTitle": "How to Choose an Eye Hospital in Vadodara",
+  "topic": "Eye Care Guides",
+  "excerpt": "A practical checklist for choosing an eye hospital in Vadodara: specialists, tests on site, clear communication and costs, and the services to expect under one roof.",
+  "primaryPage": "/doctors/",
+  "supports": [
+   "/blog/best-eye-hospital-in-vadodara/",
+   "/doctors/"
+  ],
+  "reviewedBy": [
+   "sachin",
+   "meeta"
+  ],
+  "published": "2025-07-30"
  }
 ]

@@ -59,6 +59,14 @@ export const treatments: Treatment[] = [
     imageUrl: "/images/services/ophthalmology_4892551.webp",
     alt: "Ophthalmology examination for lenses",
   },
+  {
+    title: "LASIK & Laser Vision Correction",
+    slug: "lasik-laser-vision-correction",
+    description:
+      "LASIK, Contoura Vision, SMILE and PRK done in-house after a detailed pre-LASIK evaluation of the cornea and tear film",
+    imageUrl: "/images/services/laser_4937053.webp",
+    alt: "Laser vision correction",
+  },
 ];
 
 export function getTreatmentBySlug(slug: string): Treatment | undefined {

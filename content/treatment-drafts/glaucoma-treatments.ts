@@ -37,7 +37,7 @@ export const glaucomaTreatmentsDraft: TreatmentDraft = {
   ],
   costAndInsurance: [
     "The cost depends on which treatment your glaucoma needs — drops, laser or a particular surgery — and on your examination findings.",
-    "Glaucoma procedures are covered under many health-insurance policies. See /insurance-cashless/ for how claims work at Mungale Eye Hospital, or call the team before planning surgery.",
+    "Glaucoma procedures may be covered by health insurance, depending on your policy. See /insurance-cashless/ for how claims work at Mungale Eye Hospital, or call the team before planning surgery.",
   ],
   urgentHelp:
     "Sudden severe eye pain with headache, blurred vision, halos, a red eye or nausea can mean an acute pressure rise. Call Mungale Eye Hospital or visit the nearest emergency facility immediately — do not wait for the next appointment.",

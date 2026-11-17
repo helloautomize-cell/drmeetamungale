@@ -116,6 +116,7 @@ const nextConfig: NextConfig = {
         ["corneal-ulcer-treatment", "/blog/corneal-ulcer-keratitis-symptoms-treatment/"],
         ["best-eye-hospital-for-corneal-transplant", "/blog/corneal-transplant-surgery/"],
         ["5-easy-eye-care-tips-for-computer-geeks", "/blog/screen-time-dry-eyes-20-20-20-rule/"],
+        ["best-eye-hospital-in-vadodara", "/answers/how-to-choose-eye-hospital-vadodara/"],
       ] as const).map(([slug, destination]) => ({
         source: `/blog/${slug}/`,
         destination,

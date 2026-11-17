@@ -28,7 +28,7 @@ export const glaucomaEvaluationDraft: TreatmentDraft = {
   ],
   whatToExpect: [
     "The tests are done in the clinic and most take only a few minutes each. Some visits include dilating drops, which can blur near vision for a few hours, so it is wise not to drive yourself home and to bring your current glasses and medicine list.",
-    "Nothing about the tests is painful for most people. At the end, your doctor explains what each result means for your eye.",
+    "Numbing drops are used where a test touches the eye, so most people feel only light contact. At the end, your doctor explains what each result means for your eye.",
   ],
   recovery: [
     "These are clinic tests, not surgery — there is no recovery period. If dilating drops were used, the blurring fades on its own over a few hours.",

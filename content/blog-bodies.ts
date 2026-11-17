@@ -2725,7 +2725,7 @@ export const blogBodies: BlogBody[] = [
                   },
                   {
                         "type": "para",
-                        "text": "What you eat directly impacts your eye health. Research shows that proper nutrition can reduce cataract risk by 40% and slow age-related macular degeneration by 25%."
+                        "text": "What you eat affects your eye health. A diet rich in leafy greens, colourful fruit and vegetables, nuts and fish supports long-term eye health and may lower the risk of some age-related eye problems."
                   },
                   {
                         "type": "para",

@@ -588,6 +588,8 @@ export const RETIRED_POST_SLUGS = new Set<string>([
   "corneal-ulcer-treatment",
   "best-eye-hospital-for-corneal-transplant",
   "5-easy-eye-care-tips-for-computer-geeks",
+  // Moved to /answers/how-to-choose-eye-hospital-vadodara/ (17 Nov 2026).
+  "best-eye-hospital-in-vadodara",
 ]);
 
 export const blogPosts: BlogPostMeta[] = allBlogPosts.filter((p) => !RETIRED_POST_SLUGS.has(p.slug));

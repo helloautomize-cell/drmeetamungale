@@ -235,6 +235,38 @@ export const treatmentDetails: TreatmentDetail[] = [
       },
     ],
   },
+  // Added 17 Nov 2026 — in-house laser vision correction confirmed by
+  // Dr. Meeta Mungale. Pending doctor review before going live.
+  {
+    slug: "lasik-laser-vision-correction",
+    reviewedBy: "meeta",
+    reviewedOn: "2026-11-17",
+    title: "LASIK & Laser Vision Correction",
+    intro:
+      "LASIK, Contoura Vision, SMILE and PRK are done in-house at Mungale Eye Hospital, Kothi, Vadodara, after a detailed pre-LASIK evaluation of your cornea and tear film.",
+    sections: [
+      {
+        heading: "LASIK",
+        body: "A thin flap is made on the cornea, the laser reshapes the tissue underneath, and the flap is laid back. Vision usually clears within a day or two.",
+      },
+      {
+        heading: "Contoura Vision",
+        body: "Topography-guided LASIK that uses a detailed map of your cornea to plan the treatment for each eye.",
+      },
+      {
+        heading: "SMILE",
+        body: "Small Incision Lenticule Extraction: a thin disc of tissue is shaped inside the cornea and removed through a small keyhole opening, without a flap.",
+      },
+      {
+        heading: "PRK",
+        body: "Photorefractive Keratectomy treats the surface of the cornea without a flap. Recovery is slower, but it can suit some thinner corneas.",
+      },
+      {
+        heading: "Pre-LASIK evaluation",
+        body: "Corneal thickness (pachymetry), corneal tomography on the ANTERION, IDRA tear film analysis and a full eye examination decide whether laser vision correction is safe for your eyes and which type suits you.",
+      },
+    ],
+  },
 ];
 
 export function getTreatmentDetail(slug: string): TreatmentDetail | undefined {

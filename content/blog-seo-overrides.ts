@@ -129,6 +129,7 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
     seoTitle: "7 Eye Health Resolutions for 2026" + B,
     metaDescription:
       "Seven practical resolutions for healthier eyes this year — from the 20-20-20 rule to sunglasses, diet and timely check-ups.",
+    updatedAt: "2026-11-17",
   },
   "glaucoma-awareness-month-2026": {
     seoTitle: "Glaucoma Awareness Month 2026" + B,

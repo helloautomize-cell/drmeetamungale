@@ -26,6 +26,7 @@ import { cornealTreatmentsDraft } from "./corneal-treatments";
 import { glaucomaEvaluationDraft } from "./glaucoma-evaluation";
 import { glaucomaTreatmentsDraft } from "./glaucoma-treatments";
 import { opticalContactLensesDraft } from "./optical-contact-lenses";
+import { lasikLaserVisionCorrectionDraft } from "./lasik-laser-vision-correction";
 
 export const treatmentDrafts: Record<string, TreatmentDraft> = {
   "cataract-surgery": cataractSurgeryDraft,
@@ -34,4 +35,5 @@ export const treatmentDrafts: Record<string, TreatmentDraft> = {
   "glaucoma-evaluation": glaucomaEvaluationDraft,
   "glaucoma-treatments": glaucomaTreatmentsDraft,
   "optical-contact-lenses": opticalContactLensesDraft,
+  "lasik-laser-vision-correction": lasikLaserVisionCorrectionDraft,
 };

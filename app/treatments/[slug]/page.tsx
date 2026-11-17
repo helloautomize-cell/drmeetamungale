@@ -19,6 +19,10 @@ import {
 } from "@/content/treatment-details";
 import { procedureJsonLd, medicalWebPageJsonLd, breadcrumbJsonLd, canonical } from "@/content/seo";
 import { siteConfig } from "@/content/site";
+import { MedicalReviewByline } from "@/components/seo/MedicalReviewByline";
+import { TreatmentDraftContent } from "@/components/sections/TreatmentDraftContent";
+import { RelatedArticles, RelatedAnswers, TreatmentCtaBand } from "@/components/sections/TreatmentShell";
+import { supportSlugsForTreatment } from "@/content/blog-support";
 
 // ─── 6.3 /treatments/[slug]/ ×6 ─────────────────────────────────────────
 // Bodies VERBATIM from archive/content/pages/<slug>.md (equipment names kept
@@ -40,11 +44,22 @@ const TREATMENT_OG_IMAGES: Record<string, string> = {
 };
 
 // 120–160-char descriptions — city + call to action, no price claims.
+// Pillar and legacy posts to list on generic treatment pages.
+const EXTRA_ARTICLES: Record<string, string[]> = {
+  "lasik-laser-vision-correction": [
+    "lasik-eye-surgery-types-cost-benefits-candidacy",
+    "thinking-of-lasik-surgery",
+  ],
+};
+
 const TREATMENT_TITLES: Record<string, string> = {
   "cataract-surgery": "Cataract Surgery in Vadodara: Phaco, Lens Choice, Recovery",
+  "lasik-laser-vision-correction": "LASIK in Vadodara: Contoura, SMILE and PRK In-House",
 };
 
 const TREATMENT_DESCRIPTIONS: Record<string, string> = {
+  "lasik-laser-vision-correction":
+    "LASIK, Contoura Vision, SMILE and PRK at Mungale Eye Hospital, Kothi, Vadodara, after a detailed pre-LASIK check of your cornea and tear film. Book a test.",
   "cataract-surgery":
     "Day-care phaco cataract surgery in Kothi, Vadodara by Dr. Sachin and Dr. Meeta Mungale: tests before surgery, lens options, recovery and cashless cover.",
   "cornea-evaluation":
@@ -136,6 +151,9 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
       />
 
       <ContentSection>
+        <div className="mb-8">
+          <MedicalReviewByline reviewedBy={detail.reviewedBy} reviewedOn={detail.reviewedOn} />
+        </div>
         <div className="space-y-8">
           {detail.sections.map((s) => (
             <Card key={s.heading}>
@@ -150,6 +168,12 @@ export default async function TreatmentDetailPage({ params }: { params: Promise<
         </div>
       </ContentSection>
 
+      <TreatmentDraftContent slug={detail.slug} />
+      <div className="max-w-[1280px] mx-auto px-6 lg:px-12">
+        <RelatedArticles slugs={[...(EXTRA_ARTICLES[detail.slug] ?? []), ...supportSlugsForTreatment(detail.slug)]} />
+        <RelatedAnswers path={"/treatments/" + detail.slug + "/"} />
+        <TreatmentCtaBand />
+      </div>
       <RelatedTreatments currentSlug={detail.slug} treatments={treatments} />
     </>
   );

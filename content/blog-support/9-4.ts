@@ -13,7 +13,7 @@ export const article: SupportArticleMetaSource = {
   cluster: "lasik",
   pillarSlug: "lasik-eye-surgery-types-cost-benefits-candidacy",
   order: 4,
-  treatmentPage: "optical-contact-lenses",
+  treatmentPage: "lasik-laser-vision-correction",
   reviewedBy: "meeta",
   reviewConfirmed: true,
   date: "2026-10-19",

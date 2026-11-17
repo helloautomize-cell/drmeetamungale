@@ -35,7 +35,7 @@ export const cataractSurgeryDraft: TreatmentDraft = {
     "For the first days: do not rub or press the eye, keep soap and dirty water out of it, and avoid heavy lifting, bending and dusty surroundings until your doctor says otherwise.",
   ],
   risks: [
-    "Cataract surgery is one of the most commonly performed operations in the world, but like any surgery it carries some risk. Uncommon problems include infection or inflammation inside the eye, a rise in eye pressure, or — rarely — retinal complications.",
+    "Like any surgery, cataract surgery carries some risk. Uncommon problems include infection or inflammation inside the eye, a rise in eye pressure, or — rarely — retinal complications.",
     "Months or years after surgery, the thin membrane behind the artificial lens can sometimes cloud over. This is not the cataract returning; it can be treated with a short laser procedure at the hospital.",
   ],
   costAndInsurance: [
@@ -73,7 +73,7 @@ export const cataractSurgeryDraft: TreatmentDraft = {
     {
       question: "Is cataract surgery covered by insurance?",
       answer:
-        "Cataract surgery is covered under many health-insurance policies in India. Our insurance desk can check your policy and explain cashless or reimbursement options — see /insurance-cashless/.",
+        "Cataract surgery is covered under many health-insurance policies in India, depending on the policy. Our insurance desk can check your policy and explain cashless or reimbursement options — see /insurance-cashless/.",
     },
   ],
 };
