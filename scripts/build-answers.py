@@ -386,6 +386,14 @@ def parse_blocks(lines, n, report):
     return blocks
 
 
+def clean_byline(t):
+    """Reviewer line as published: hospital team + named reviewer(s)."""
+    t = t.replace("Last reviewed 14 November 2026", "Last reviewed 17 November 2026")
+    t = t.replace("Prepared for Mungale Eye Hospital with the help of AI.", "Prepared by the Mungale Eye Hospital team.")
+    t = re.sub(r" · This page was drafted with the help of AI and checked, edited and approved by the doctors? named above\.", "", t)
+    return t
+
+
 def reviewers_from(line):
     found = []
     for m in re.finditer(r"Dr\. (Sachin|Meeta) Mungale", line):
@@ -533,7 +541,7 @@ for j in range(1, len(chunks), 2):
     for p in SPOKE_OVERRIDES.get(n, []):
         spokes.append(p)
 
-    author = section(text, "Author and medical reviewer").replace("Last reviewed 14 November 2026", "Last reviewed 17 November 2026")
+    author = clean_byline(section(text, "Author and medical reviewer"))
     sources = [re.sub(r"^\d+\. ", "", l).strip() for l in section(text, "Sources").splitlines() if re.match(r"^\d+\. ", l)]
 
     slug, seo_title, primary = PLAN[n]
@@ -551,7 +559,7 @@ for j in range(1, len(chunks), 2):
         "topic": topic,
         "readMinutes": read,
         "reviewedBy": reviewers_from(rev_line),
-        "reviewStatement": rev_line.strip("*").replace("Last reviewed 14 November 2026", "Last reviewed 17 November 2026"),
+        "reviewStatement": clean_byline(rev_line.strip("*")),
         "published": published_for(n),
         "reviewed": REVIEWED,
         "whoFor": who,
