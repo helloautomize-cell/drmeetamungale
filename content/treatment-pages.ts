@@ -18,7 +18,7 @@ export interface TreatmentHeroImage {
 //   content/treatment-details.ts by heading (fail-fast at build if a
 //   heading drifts — never silently empty).
 // - `intro` + `summary` are DRAFT-COPY condensations of source facts for
-//   UI scannability. Owner sign-off required; see docs/CONTENT_GAPS.md.
+//   UI scannability. Owner sign-off required.
 // - Images reuse the verified atlas mappings (real media-library files,
 //   visually art-directed). No stock.
 // - Source superlatives stay inside detail bodies only — never badges.

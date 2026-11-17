@@ -8,7 +8,6 @@
 //   One fix: source heading "Visual Felid" [sic] → "Visual Field" (typo).
 // - `summary` + `topics` are DRAFT-COPY condensations of source facts —
 //   owner sign-off required before treating them as published claims.
-//   See docs/CONTENT_GAPS.md.
 // - Source superlatives ("gold standard", "very safe", "90% success rate")
 //   stay inside detail bodies only — never as badges or summaries.
 // - Images are the actual live media-library files, mirrored locally under

@@ -20,10 +20,11 @@ export const metadata: Metadata = {
 };
 
 // ─── /privacy-policy/ ────────────────────────────────────────────────────
-// Describes only what this site actually does: the appointment form sends
-// details to the hospital's Gmail inbox, Google Analytics 4 measures
-// anonymous usage (no names, phone numbers or health details), there is no
-// advertising or remarketing tooling and no patient database on the site.
+// Describes only what this site actually does: the appointment form hands
+// the request to the visitor's own WhatsApp to deliver, Google Analytics 4
+// measures anonymous usage (no names, phone numbers or health details),
+// there is no advertising or remarketing tooling and no patient database
+// on the site.
 // Flagged for owner review before relying on it legally.
 const sections: { heading: string; body: string[] }[] = [
   {
@@ -46,20 +47,20 @@ const sections: { heading: string; body: string[] }[] = [
     heading: "How we use it",
     body: [
       "The details you submit are used only to arrange your appointment and to contact you about it. If you opt in to updates, we may also send you appointment-related messages.",
-      "Appointment requests arrive as an email to the hospital's own mailbox. Your details are not stored in a website database, are not sold, and are not shared with advertisers.",
+      "Appointment requests are sent by you through WhatsApp (operated by WhatsApp LLC, part of Meta) to the hospital's WhatsApp number. The website itself does not store or email them, and your details are not sold or shared with advertisers.",
     ],
   },
   {
     heading: "Who sees your information",
     body: [
-      "Only the hospital team involved in scheduling and your care sees your details. The website's booking emails are delivered through Google's Gmail service, which processes the message to deliver it to the hospital.",
+      "Only the hospital team involved in scheduling and your care sees your details. Your appointment request is delivered by WhatsApp (operated by WhatsApp LLC, part of Meta), which processes the message to deliver it to the hospital.",
       "We do not share your information with any other third party unless required by law.",
     ],
   },
   {
     heading: "How long we keep it",
     body: [
-      "Appointment request emails are retained in the hospital's mailbox as part of normal clinic records. Medical records created during your visit are kept as required under applicable Indian regulations.",
+      "Appointment request messages are retained in the hospital's WhatsApp account as part of normal clinic records. Medical records created during your visit are kept as required under applicable Indian regulations.",
     ],
   },
   {

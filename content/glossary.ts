@@ -1,8 +1,7 @@
 // Patient-facing glossary. Every abbreviation on the site is written in
 // full at first use; these entries provide the plain-language explanations
 // shown under procedure/test names on treatment pages (and as tooltips
-// elsewhere). needsReview: wording is a DRAFT for doctor approval — see
-// content/review-needed.md.
+// elsewhere). needsReview: wording is a DRAFT for doctor approval.
 
 export interface GlossaryTerm {
   short: string;

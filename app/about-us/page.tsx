@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 // All body copy VERBATIM from archive/content/pages/about-us.md (page ID
 // 4319), condensed only for layout clarity. Stats use homepage-consistent
 // figures (Over 19 years verified; 40,000+/15,000+ website-claimed, NOT
-// independently verified — docs/CONTENT_GAPS.md #1).
+// independently verified).
 // The prompt's "14 Years / 25,000+" are stale old-site figures, NOT used.
 const breadcrumb = [
   { label: "Home", href: "/" },

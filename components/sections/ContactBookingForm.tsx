@@ -3,20 +3,29 @@
 import React, { Suspense } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
+import { MessageCircle } from "lucide-react";
 import {
   CONSENT_LABEL,
   CONSENT_UPDATES_LABEL,
   SUCCESS_TITLE,
   SUCCESS_BODY,
+  WHATSAPP_NOTE,
   contactDoctors,
   contactPhones,
   telOf,
 } from "@/content/contact";
 import { trackEvent } from "@/components/AnalyticsEvents";
+import {
+  readBookingValues,
+  validateBooking,
+  bookingWhatsappUrl,
+} from "@/lib/booking";
 
 // ─── ContactBookingForm ────────────────────────────────────────────────────
-// Single-page consultation request. Posts to /api/booking — the server
-// re-validates everything; success shows only when the email was sent.
+// Single-page consultation request. The browser validates, builds the wa.me
+// link (lib/booking.ts) and opens WhatsApp with the message prefilled —
+// nothing is emailed or stored server-side. Without JS the form posts to
+// /api/booking, which re-validates and redirects to the same wa.me link.
 // ?doctor=<slug> preselects the doctor (bookingHref links carry it).
 // Consent split: required appointment-contact checkbox + optional updates
 // opt-in, unchecked by default.
@@ -40,105 +49,49 @@ function BookingFormInner() {
   const initialDoctor = VALID_DOCTORS.has(doctorParam) ? doctorParam : "";
 
   const [sent, setSent] = React.useState(false);
-  const [sending, setSending] = React.useState(false);
+  const [waUrl, setWaUrl] = React.useState("");
   const [errors, setErrors] = React.useState<Record<string, string>>({});
-  const [formError, setFormError] = React.useState("");
-  const startedAt = React.useRef(0);
+  const sentTitleRef = React.useRef<HTMLParagraphElement>(null);
   React.useEffect(() => {
-    startedAt.current = Date.now();
-  }, []);
+    if (sent) sentTitleRef.current?.focus();
+  }, [sent]);
 
-  if (sent) {
-    return (
-      <div tabIndex={-1} className="py-4" aria-live="polite">
-        <p className="font-display-hero text-on-surface tracking-tight text-[28px] lg:text-[32px]">
-          {SUCCESS_TITLE}
-        </p>
-        <p className="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed">
-          {SUCCESS_BODY}
-        </p>
-        <p className="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed">
-          If it is urgent, please call{" "}
-          <a href={telOf(contactPhones.main)} className="font-bold text-on-surface underline decoration-primary-fixed/60 underline-offset-4">
-            {contactPhones.main}
-          </a>
-          .
-        </p>
-      </div>
-    );
-  }
-
-  const onSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
+  const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (sending) return;
     const data = new FormData(e.currentTarget);
-    const next: Record<string, string> = {};
-    const name = String(data.get("name") ?? "").trim();
-    const mobile = String(data.get("mobile") ?? "").replace(/[\s-]/g, "");
-    const email = String(data.get("email") ?? "").trim();
-    const doctor = String(data.get("doctor") ?? "");
-    const preferredDate = String(data.get("preferredDate") ?? "");
-    if (name.length < 2) next["name"] = "Please enter your full name.";
-    if (!/^[6-9]\d{9}$/.test(mobile))
-      next["mobile"] = "Please enter a valid 10-digit mobile number.";
-    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
-      next["email"] = "Please enter a valid email address.";
-    if (!doctor) next["doctor"] = "Please choose a doctor or no preference.";
-    if (preferredDate) {
-      if (preferredDate < todayLocal())
-        next["preferredDate"] = "Please choose today or a later date.";
-      else if (new Date(preferredDate + "T12:00:00").getDay() === 0)
-        next["preferredDate"] = "The hospital is closed on Sundays — please pick another day.";
-    }
-    if (data.get("consent") !== "on")
-      next["consent"] = "Please agree to be contacted about this appointment request.";
+    // Honeypot — bots fill the hidden field; ignore silently.
+    if (String(data.get("website") ?? "")) return;
+
+    const values = readBookingValues((k) => String(data.get(k) ?? ""));
+    const next = validateBooking(values, todayLocal());
     setErrors(next);
-    setFormError("");
     if (Object.keys(next).length) {
       const first = document.querySelector('[data-error="true"]');
       if (first instanceof HTMLElement) first.focus();
       return;
     }
 
-    data.set("formStartedAt", String(startedAt.current || Date.now()));
-    data.set("page", window.location.pathname + window.location.search);
-    setSending(true);
-    try {
-      const res = await fetch("/api/booking", { method: "POST", body: data });
-      const json = (await res.json().catch(() => ({}))) as {
-        ok?: boolean;
-        errors?: Record<string, string>;
-      };
-      if (res.ok && json.ok) {
-        // Conversion fires only on a confirmed 2xx — never on click,
-        // validation failure or send failure. No form data is sent.
-        trackEvent("appointment_submit", {
-          form_name: "appointment_form",
-          page_path: window.location.pathname,
-        });
-        setSent(true);
-        return;
-      }
-      if (json.errors) {
-        const { form: fe, ...fieldErrs } = json.errors;
-        setErrors(fieldErrs);
-        setFormError(
-          fe === "send_failed" || !fe
-            ? "We could not send your request."
-            : fe
-        );
-      } else {
-        setFormError("We could not send your request.");
-      }
-    } catch {
-      setFormError("We could not send your request.");
-    } finally {
-      setSending(false);
+    const url = bookingWhatsappUrl(values);
+    // No field values in analytics — event names and placement only.
+    trackEvent("whatsapp_click", { placement: "booking_form" });
+    trackEvent("generate_lead", { form_type: "booking_whatsapp" });
+    setWaUrl(url);
+    setSent(true);
+
+    // Open synchronously inside the handler so the user gesture carries
+    // through and popup blockers stay quiet. Phones take the link in place
+    // (the WhatsApp app intercepts it); desktops get a new tab, falling
+    // back to in-place navigation when window.open is blocked.
+    if (window.matchMedia("(pointer: coarse)").matches) {
+      window.location.href = url;
+    } else {
+      const w = window.open(url, "_blank", "noopener,noreferrer");
+      if (!w) window.location.href = url;
     }
   };
 
   return (
-    <form onSubmit={onSubmit} noValidate>
+    <form onSubmit={onSubmit} noValidate action="/api/booking/" method="post">
       {/* Honeypot — invisible to people, bots fill it and get a fake success. */}
       <div aria-hidden="true" className="absolute left-[-9999px] top-0 h-0 overflow-hidden">
         <label htmlFor="cf-website">Website</label>
@@ -281,25 +234,62 @@ function BookingFormInner() {
         .
       </p>
 
-      <div aria-live="polite">
-        {formError && (
-          <p role="alert" className="mt-4 font-body-sm text-body-sm font-semibold text-primary-fixed">
-            {formError}{" "}
-            <a href={telOf(contactPhones.main)} className="underline underline-offset-2">
-              Please call {contactPhones.main} to book.
-            </a>
+      {sent ? (
+        <div
+          role="status"
+          aria-live="polite"
+          className="mt-6 rounded-[20px] ring-1 ring-secondary/10 bg-surface-canvas p-6 sm:p-7"
+        >
+          <p
+            ref={sentTitleRef}
+            tabIndex={-1}
+            className="font-display-hero text-on-surface tracking-tight text-[24px] sm:text-[28px] focus:outline-none"
+          >
+            {SUCCESS_TITLE}
           </p>
-        )}
-      </div>
-
-      <button
-        type="submit"
-        disabled={sending}
-        className="mt-6 inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-primary text-on-primary font-semibold text-[16px] px-8 py-3.5 rounded-full hover:bg-primary-fixed transition-colors min-h-[52px] disabled:opacity-60 disabled:cursor-not-allowed"
-      >
-        {sending ? "Sending…" : "Request a consultation"}
-        {!sending && <span aria-hidden="true">&rarr;</span>}
-      </button>
+          <p className="mt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            {SUCCESS_BODY}
+          </p>
+          <div className="mt-5 flex flex-wrap items-center gap-x-8 gap-y-3">
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-semibold text-[15px] px-6 py-3 rounded-full hover:bg-primary-fixed transition-colors min-h-[44px]"
+            >
+              Open WhatsApp again
+            </a>
+            <button
+              type="button"
+              onClick={() => setSent(false)}
+              className="text-[15px] font-semibold text-on-surface min-h-[44px] border-b border-primary-fixed/60 pb-0.5 hover:border-primary-fixed transition-colors"
+            >
+              Edit details
+            </button>
+          </div>
+          <p className="mt-4 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            No WhatsApp? Call{" "}
+            <a href={telOf(contactPhones.main)} className="font-bold text-on-surface underline decoration-primary-fixed/60 underline-offset-4">
+              {contactPhones.main}
+            </a>
+            .
+          </p>
+        </div>
+      ) : (
+        <>
+          <button
+            type="submit"
+            className="mt-6 inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-primary text-on-primary font-semibold text-[16px] px-8 py-3.5 rounded-full hover:bg-primary-fixed transition-colors min-h-[52px]"
+          >
+            <MessageCircle className="w-5 h-5" aria-hidden="true" />
+            Send on WhatsApp
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+          <p className="mt-3 font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            {WHATSAPP_NOTE}
+          </p>
+        </>
+      )}
     </form>
   );
 }

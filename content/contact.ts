@@ -6,7 +6,7 @@ import { telHref } from "@/lib/contact-links";
 // SOURCE OF TRUTH: live WordPress /contact-us/, re-read via WPVibe/REST.
 // All phone numbers, address lines, hours and doctor names are VERBATIM
 // live values (or shared siteConfig values that match them exactly).
-// Consent/privacy copy was rewritten when submissions moved to email —
+// Consent/privacy copy was rewritten when submissions moved to WhatsApp —
 // nothing else invented: no response times, no availability, no schedules.
 // - Doctor order mirrors the live form: Dr. Meeta first, then Dr. Sachin.
 // - The file named Image_20241004_131842_773.jpeg is a location QR code,
@@ -64,18 +64,25 @@ export const visitPrepItems = [
 ];
 
 // Consent split: (a) required — appointment contact; (b) optional —
-// marketing/health updates, unchecked by default, reported as Yes/No in the
-// booking email.
+// marketing/health updates, unchecked by default, reported as a line in the
+// WhatsApp message only when ticked.
 export const CONSENT_LABEL =
   "I agree to be contacted by Mungale Eye Hospital about this appointment request.";
 export const CONSENT_UPDATES_LABEL =
   "Send me health updates by WhatsApp and SMS.";
 
-// Success copy: receipt only — never a confirmed appointment.
+// Under-button note: what pressing the button actually does.
+export const WHATSAPP_NOTE =
+  "WhatsApp opens with your details written for you. Press Send in WhatsApp to finish.";
+
+// Success copy: the message sits ready in WhatsApp — never a confirmed
+// appointment until the patient presses Send and the team confirms.
 // TODO(doctor): confirm the callback promise (for example within 2 working hours).
-export const SUCCESS_TITLE = "Request received.";
+export const SUCCESS_TITLE = "Your message is ready in WhatsApp";
 export const SUCCESS_BODY =
-  "Thank you. Our team will call you to confirm your appointment.";
+  "Press Send in WhatsApp to request your appointment. " +
+  siteConfig.name +
+  "'s team will confirm your time by WhatsApp or phone.";
 
 // TODO(doctor): confirm slot times and whether to show hours for the
 // preferred-time field (Morning / Evening).

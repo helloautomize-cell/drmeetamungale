@@ -66,8 +66,7 @@ export default function HomePage() {
       <PristineDevice />
       <SpecialtiesShowcase />
       {/* TODO(content): confirm exact visit sequence with the doctors —
-          step copy is generic process language, no source doc exists.
-          See docs/CONTENT_GAPS.md. */}
+          step copy is generic process language, no source doc exists. */}
       <PatientJourney />
       <DoctorsStory />
       <TeamBand />

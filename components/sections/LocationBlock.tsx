@@ -19,9 +19,9 @@ import { telHref } from "@/lib/contact-links";
 // - "What to expect →" points to /faqs/ (the only remaining guidance
 //   resource — the old FirstVisit homepage section was removed per owner,
 //   so no first-visit anchor exists anymore).
-// - Perf pass: the map iframe moved to a click-to-load facade
-//   (MapFacade.tsx — a small client island; this section stays a Server
-//   Component).
+// - Perf pass: the map iframe mounts on scroll via an IntersectionObserver
+//   facade (MapFacade.tsx — a small client island; this section stays a
+//   Server Component).
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Mungale+Eye+Hospital+Kothi+Vadodara";
 
@@ -139,7 +139,7 @@ export function LocationBlock() {
             </Reveal>
           </div>
 
-          {/* RIGHT (~58%) — map facade; iframe loads only on click */}
+          {/* RIGHT (~58%) — map facade; iframe loads itself on scroll */}
           <Reveal delay={0.1} className="lg:col-span-7">
             <MapFacade />
           </Reveal>

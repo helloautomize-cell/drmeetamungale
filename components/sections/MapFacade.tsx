@@ -6,8 +6,10 @@ import { ArrowUpRight } from "lucide-react";
 // ─── Map facade (perf pass) ────────────────────────────────────────────
 // The Google Maps iframe is a heavy third-party payload, so it no longer
 // loads on page load. A styled placeholder (same footprint, zero CLS)
-// carries the place card + "Load map" button; the iframe mounts only on
-// click. "Open live map" + directions links work in both states.
+// carries the place card; the iframe mounts itself when the map scrolls
+// near the viewport (IntersectionObserver), and the facade stays painted
+// underneath until the iframe loads so there is never a white flash.
+// "Open live map" + directions links work in both states.
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Mungale+Eye+Hospital+Kothi+Vadodara";
 const EMBED_URL =
@@ -17,8 +19,32 @@ const ADDRESS_SINGLE =
 
 export function MapFacade() {
   const [loaded, setLoaded] = React.useState(false);
+  const [frameReady, setFrameReady] = React.useState(false);
   const [copied, setCopied] = React.useState(false);
   const timer = React.useRef<ReturnType<typeof setTimeout> | null>(null);
+  const rootRef = React.useRef<HTMLDivElement>(null);
+
+  // Mount the iframe as the map approaches the viewport — the generous
+  // rootMargin starts the load just before it scrolls into view.
+  React.useEffect(() => {
+    const el = rootRef.current;
+    if (!el) return;
+    if (!("IntersectionObserver" in window)) {
+      setLoaded(true);
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setLoaded(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "400px 0px" }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   React.useEffect(
     () => () => {
@@ -44,8 +70,8 @@ export function MapFacade() {
   };
 
   return (
-    <div className="relative h-[300px] sm:h-[340px] lg:h-[430px] rounded-[20px] overflow-hidden ring-1 ring-secondary/10 bg-mist">
-      {loaded ? (
+    <div ref={rootRef} className="relative h-[300px] sm:h-[340px] lg:h-[430px] rounded-[20px] overflow-hidden ring-1 ring-secondary/10 bg-mist">
+      {loaded && (
         <iframe
           title="Mungale Eye Hospital on Google Maps"
           src={EMBED_URL}
@@ -53,11 +79,14 @@ export function MapFacade() {
           loading="lazy"
           allowFullScreen
           referrerPolicy="no-referrer-when-downgrade"
+          onLoad={() => setFrameReady(true)}
         />
-      ) : (
+      )}
+      {!frameReady && (
         /* Static facade — warm porcelain map texture, no network cost:
            a soft block grid, a few "roads", a river-ish curve, and the
-           red pin with a CSS pulse ring (static under reduced motion). */
+           red pin with a CSS pulse ring (static under reduced motion).
+           Stays painted under the iframe until it loads. */
         <div
           aria-hidden="true"
           className="absolute inset-0 bg-[radial-gradient(120%_90%_at_70%_30%,#faf8f4_0%,#f3efe8_55%,#e9e3d8_100%)]"
@@ -93,13 +122,6 @@ export function MapFacade() {
               <circle cx="17" cy="15.5" r="5.5" fill="#fff" />
             </svg>
           </div>
-          <button
-            type="button"
-            onClick={() => setLoaded(true)}
-            className="absolute left-1/2 top-[62%] -translate-x-1/2 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-white text-[13.5px] font-semibold shadow-[0_2px_10px_rgba(14,17,22,0.18)] hover:bg-primary-fixed transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
-          >
-            Load map
-          </button>
         </div>
       )}
 

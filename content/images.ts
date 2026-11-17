@@ -11,7 +11,7 @@ export interface ImageAsset {
 
 // src paths verified against public/images on disk.
 // facility-photo omitted: source file IMG_1146-1024x768.jpg not present in the
-// media-library download — see docs/CONTENT_GAPS.md. No invented substitute used.
+// media-library download. No invented substitute used.
 export const imageAssets: ImageAsset[] = [
   { id: "logo-svg", src: "/images/hero/httpsmungaleeyehospital-logo.svg", alt: "Mungale Eye Hospital logo", width: 205, height: 85, proposedUse: "header/logo", quality: "good" },
   { id: "hero-logo-banner", src: "/images/hero/cropped-logo-2.png", alt: "Mungale Eye Hospital logo", width: 300, height: 300, proposedUse: "hero/logo", quality: "good" },

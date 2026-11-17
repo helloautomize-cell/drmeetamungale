@@ -28,7 +28,7 @@ import { bookingHref } from "@/lib/booking-links";
 // Dr. Meeta's source is 285×331 (~7KB; identical in both project copies —
 // no higher-res version exists), so her portrait renders softer than
 // Dr. Sachin's 1200×1600. Displayed at a restrained width, never upscaled
-// beyond reason (see docs/CONTENT_GAPS.md image quality).
+// beyond reason.
 
 function DoctorPortrait({ doctor }: { doctor: Doctor }) {
   return (

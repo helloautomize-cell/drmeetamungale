@@ -21,8 +21,8 @@ import { useEffect } from "react";
 //   data-ga="appointment" elements               → appointment_click
 //   booking URL or CTA text (content fallback)   → appointment_click
 //
-// The booking-form success branch fires appointment_submit separately
-// (ContactBookingForm.tsx → trackEvent).
+// The booking form fires whatsapp_click + generate_lead itself when it
+// hands the request to WhatsApp (ContactBookingForm.tsx → trackEvent).
 
 const GA_ID = "G-XMGYEFNLY5";
 

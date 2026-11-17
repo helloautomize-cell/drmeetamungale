@@ -1,6 +1,6 @@
 // ─── Treatment page patient guides ────────────────────────────────────────
 // Patient-education copy for the six treatment pages — approved by the
-// doctors on 2026-10-17 (review checklist in REVIEW.md). Live by default;
+// doctors on 2026-10-17. Live by default;
 // NEXT_PUBLIC_SHOW_TREATMENT_DRAFTS=false hides it (lib/site-config.ts).
 // General patient-education phrasing only — no statistics, success rates,
 // drug names or prices.

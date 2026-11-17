@@ -6,13 +6,13 @@ import { telHref } from "@/lib/contact-links";
 // - `steps`, `checklist`, `cashlessDefinition`, `fallback`, partner names and
 //   FAQ answers are VERBATIM live source (FAQs live in insurance-faqs.ts).
 // - Section framing (decision answer, step titles, panel labels) follows the
-//   owner brief wording; logged as OWNER-PROVIDED in docs/PROGRESS.md.
+//   owner brief wording (owner-provided).
 // - Insurance desk phone comes from siteConfig.insurancePhone — the
 //   page's own line (NOT the site's main contact number).
 //   TODO(doctor): confirm role of 8140250055 (insurance desk vs emergency).
 //   Hours use the shared siteConfig truth (Mon–Sat
 //   09:00 AM–08:00 PM) — the insurance page's older "9 AM – 7 PM" is
-//   superseded; see docs/CONTENT_GAPS.md.
+//   superseded.
 // - Partner artwork is unaltered live media (2026/04 re-uploads), mirrored
 //   to /images/insurance/. Pairing verified visually: i1=IFFCO Tokio,
 //   i2=Navi, i3=Tata AIG, i4=HDFC ERGO.
