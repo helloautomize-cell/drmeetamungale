@@ -11,6 +11,7 @@ import { TrustPillars } from "@/components/sections/TrustPillars";
 import { PristineDevice } from "@/components/sections/PristineDevice";
 import { DoctorsStory } from "@/components/sections/DoctorsStory";
 import { HealthInsights } from "@/components/sections/HealthInsights";
+import { InstagramSection } from "@/components/sections/InstagramSection";
 import { LocationBlock } from "@/components/sections/LocationBlock";
 import { InsideMungale } from "@/components/sections/InsideMungale";
 import { TeamBand } from "@/components/sections/TeamBand";
@@ -109,6 +110,7 @@ export default function HomePage() {
           </Link>
         </div>
       </section>
+      <InstagramSection />
       <LocationBlock />
     </>
   );

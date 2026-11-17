@@ -73,6 +73,28 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      {
+        // Instagram covers + reel videos are versioned by filename
+        // (reel-NN.*) — new posts ship new files, so these cache
+        // immutably. Listed after /images/:path* so this Cache-Control
+        // wins for the instagram subtree.
+        source: "/images/instagram/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
+      {
+        source: "/videos/instagram/:path*",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=31536000, immutable",
+          },
+        ],
+      },
       // Preview/staging deployments (Vercel previews, dev servers) must
       // never be indexed — production stays fully indexable.
       ...(process.env["VERCEL_ENV"] && process.env["VERCEL_ENV"] !== "production"
