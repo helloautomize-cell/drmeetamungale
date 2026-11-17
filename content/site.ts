@@ -51,8 +51,7 @@ export const siteConfig = {
     yearsClaim: "Over 19 years", // Single source: EXPERIENCE_CLAIM. Update deliberately in 2027.
     // NOTE: patient/surgery counts are NOT rendered anywhere on the site —
     // unverified claims stay out of view until the client confirms exact
-    // figures (seo-audit issue CLAIM-021). Homepage chips now show only
-    // verified numbers only (NMC-03: surgery counts are not rendered).
+    // figures. Homepage chips show verified numbers only.
     patientsClaim: "40,000+",
     patientsVerifiedNote: "NOT VERIFIED — needs client confirmation; do not render until confirmed",
     surgeriesClaim: "15,000+",

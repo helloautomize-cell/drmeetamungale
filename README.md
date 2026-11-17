@@ -61,8 +61,6 @@ submissions to the same link. No mail service is configured.
 (`prebuild`) and converts files placed in `image-sources/` (a local-only,
 untracked directory) into optimised assets under `public/images/`; missing
 sources are skipped with a warning, not an error.
-`npm run process-images` runs the broader `scripts/process-images.ts`
-pipeline manually.
 
 ## SEO and crawling
 
@@ -83,9 +81,6 @@ pipeline manually.
 |---|---|
 | `npx tsx scripts/check-contact-links.ts` | Asserts every `tel:`/`wa.me` builder output (9 assertions) |
 | `npx tsx scripts/check-internal-links.ts` | Checks internal links |
-| `python scripts/scan-banned.py` | Scans copy for banned claims/words (NMC rules) |
-| `python scripts/scan-headings.py` | Audits heading structure |
-| `python scripts/sentencecase.py` | Sentence-case checker with project allow-list |
 
 ## Repository layout
 
@@ -94,8 +89,6 @@ pipeline manually.
 - `content/` — all copy and site data (see above)
 - `lib/` — link builders, booking, image manifest, misc helpers
 - `scripts/` — build-time and maintenance scripts
-- `docs/` — `ASSET_MANIFEST.json`, used by `scripts/process-images.ts`
-- `seo-audit/`, `nmc-audit/`, `audit/` — point-in-time audit reports
 - `public/` — images, icons, static assets
 
 ## Deployment

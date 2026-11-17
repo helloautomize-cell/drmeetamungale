@@ -9,8 +9,7 @@
     "prebuild": "tsx scripts/build-home-images.ts",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "process-images": "tsx scripts/process-images.ts"
+    "lint": "next lint"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.20",
