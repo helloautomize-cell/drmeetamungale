@@ -374,7 +374,7 @@ export function TreatmentOptical() {
                 ...new Set([
                   ...supportSlugsForTreatment("optical-contact-lenses"),
                   "eye-checkup-after-forty-tests-frequency-warning-signs",
-                  "the-benefits-of-regular-eye-check-ups",
+                  "what-happens-complete-eye-examination",
                   "when-should-you-see-an-eye-doctor",
                 ]),
               ].slice(0, 3)}

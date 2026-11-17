@@ -21,7 +21,7 @@ export const siteConfig = {
   // emergency number (emergencyPhone2) and as the insurance-desk /
   // appointment line (insurancePhone).
   phone: "+91 81400 50055", // CONFIRMED main number — printed on Dr. Meeta Mungale's letterhead.
-  landline: "+91 0265 2430101",
+  landline: "+91 265 243 0101",
   emergencyPhone: "+91 97233 11209",
   emergencyPhone2: "+91 81402 50055",
   whatsapp: "+91 81400 50055",

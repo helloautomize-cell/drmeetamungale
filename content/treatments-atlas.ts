@@ -215,12 +215,12 @@ export const atlasTreatments: AtlasTreatment[] = [
         body: "At Mungale Eye Hospital we have tonometers as shown below, which measures the eye pressure.",
       },
       {
-        title: "Goldmanns Applanation Tonometer",
+        title: "Goldmann Applanation Tonometer",
         body: "Goldmann applanation tonometry — the standard clinical method for measuring eye pressure.",
       },
       {
         title: "Perkins Hand Held Tonometer",
-        body: "Ideal tonometer for immobile pts/old patients/pediatric pts to be examined under general anesthesia.",
+        body: "Used for patients who cannot sit at the slit lamp, such as older or immobile patients, and for children examined under general anaesthesia.",
       },
       {
         title: "Tono-pen AVIA",
@@ -240,7 +240,7 @@ export const atlasTreatments: AtlasTreatment[] = [
       },
       {
         title: "iCare IC100 Tonometer",
-        body: "iCare IC100 is a reliable choice for all eye care professionals. With this tonometer, you can measure the intraocular pressure of patients in a sitting or standing position. Optometrists and ophthalmologists have successfully used IC100 for routine IOP measurement and glaucoma screenings, as measuring has never been more accessible \u2013 just load, align and measure.",
+        body: "With this tonometer, you can measure the intraocular pressure of patients in a sitting or standing position. Optometrists and ophthalmologists have successfully used IC100 for routine IOP measurement and glaucoma screenings, as measuring has never been more accessible \u2013 just load, align and measure.",
       },
       {
         title: "Pachymetry",
@@ -416,7 +416,7 @@ export const atlasTreatments: AtlasTreatment[] = [
       {
         title: "Ellips FXO",
         // TODO(doctor): approve any pricing statement — price claim reworded.
-        body: "Ellips FXO AMO Phaco Machine (Sovereign Compact System With Advanced Ellips FXO Technology): phacoemulsification is a short day-care procedure. A range of intraocular lenses is offered.",
+        body: "Ellips FXO AMO Phaco Machine (Sovereign Compact System With Advanced Ellips FXO Technology): phacoemulsification is a short day-care procedure.",
       },
       {
         title: "OERTLI CataRhex 3",

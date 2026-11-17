@@ -30,7 +30,7 @@ export const blogLinks: Record<string, BlogLink[]> = {
       "block": 11,
       "nth": 0,
       "text": "benchmark for glaucoma",
-      "href": "/blog/glaucoma-treatment-options/",
+      "href": "/treatments/glaucoma-treatments/",
       "external": false
     },
     {
@@ -96,28 +96,28 @@ export const blogLinks: Record<string, BlogLink[]> = {
   ],
   "corneal-treatment-recovery-process": [
     {
-      "block": 10,
+      "block": 11,
       "nth": 0,
       "text": "uncontrolled intraocular pressure (glaucoma)",
       "href": "/treatments/glaucoma-treatments/",
       "external": false
     },
     {
-      "block": 12,
+      "block": 13,
       "nth": 0,
       "text": "corneal treatment",
       "href": "https://www.nei.nih.gov/learn-about-eye-health/eye-conditions-and-diseases/corneal-conditions/corneal-transplants",
       "external": true
     },
     {
-      "block": 17,
+      "block": 18,
       "nth": 0,
       "text": "intraocular pressure (IOP) check",
       "href": "/treatments/glaucoma-evaluation/",
       "external": false
     },
     {
-      "block": 21,
+      "block": 22,
       "nth": 0,
       "text": "comprehensive diagnostic topography and endothelial cell count",
       "href": "/treatments/cornea-evaluation/",
@@ -257,21 +257,21 @@ export const blogLinks: Record<string, BlogLink[]> = {
   ],
   "best-foods-for-eye-health": [
     {
-      "block": 1,
+      "block": 2,
       "nth": 0,
       "text": "National Eye Institute",
       "href": "https://www.nei.nih.gov/",
       "external": true
     },
     {
-      "block": 3,
+      "block": 4,
       "nth": 0,
       "text": "eye health",
       "href": "/",
       "external": false
     },
     {
-      "block": 99,
+      "block": 100,
       "nth": 0,
       "text": "Mungale Eye Hospital",
       "href": "/",
@@ -358,28 +358,28 @@ export const blogLinks: Record<string, BlogLink[]> = {
   ],
   "thinking-of-lasik-surgery": [
     {
-      "block": 3,
+      "block": 4,
       "nth": 0,
       "text": "FDA",
       "href": "https://www.fda.gov/medical-devices/surgery-devices/lasik",
       "external": true
     },
     {
-      "block": 13,
+      "block": 14,
       "nth": 0,
       "text": "AAO",
       "href": "https://www.aao.org/",
       "external": true
     },
     {
-      "block": 28,
+      "block": 29,
       "nth": 0,
       "text": "Laser-Assisted In Situ Keratomileusis (LASIK) surgery",
       "href": "/",
       "external": false
     },
     {
-      "block": 1,
+      "block": 2,
       "nth": 0,
       "text": "Mungale Eye Hospita",
       "href": "/",
@@ -388,21 +388,21 @@ export const blogLinks: Record<string, BlogLink[]> = {
   ],
   "when-should-you-see-an-eye-doctor": [
     {
-      "block": 24,
+      "block": 25,
       "nth": 0,
       "text": "eye specialist near you",
       "href": "/",
       "external": false
     },
     {
-      "block": 26,
+      "block": 27,
       "nth": 0,
       "text": "Dr. Sachin",
       "href": "https://www.practo.com/vadodara/doctor/dr-sachin-mungale-ophthalmologist",
       "external": true
     },
     {
-      "block": 26,
+      "block": 27,
       "nth": 0,
       "text": "Dr. Meeta",
       "href": "https://www.practo.com/vadodara/doctor/dr-meeta-mungale-ophthalmologist",
@@ -752,59 +752,59 @@ export const blogLinks: Record<string, BlogLink[]> = {
     }
   ],
   "corneal-ulcer-keratitis-symptoms-treatment": [
-    {
-      "block": 31,
-      "nth": 0,
-      "text": "contact lens use",
-      "href": "/treatments/optical-contact-lenses/",
-      "external": false
-    },
-    {
-      "block": 167,
-      "nth": 0,
-      "text": "corneal transplantation",
-      "href": "/blog/corneal-transplant-surgery/",
-      "external": false
-    },
-    {
-      "block": 255,
-      "nth": 0,
-      "text": "cornea evaluation",
-      "href": "/treatments/cornea-evaluation/",
-      "external": false
-    },
-    {
-      "block": 287,
-      "nth": 0,
-      "text": "Mungale Eye Hospital provides",
-      "href": "/contact-us/",
-      "external": false
-    }
+      {
+          "block": 31,
+          "nth": 0,
+          "text": "contact lens use",
+          "href": "/treatments/optical-contact-lenses/",
+          "external": false
+      },
+      {
+          "block": 167,
+          "nth": 0,
+          "text": "corneal transplantation",
+          "href": "/blog/corneal-transplant-surgery/",
+          "external": false
+      },
+      {
+          "block": 253,
+          "nth": 0,
+          "text": "cornea evaluation",
+          "href": "/treatments/cornea-evaluation/",
+          "external": false
+      },
+      {
+          "block": 285,
+          "nth": 0,
+          "text": "Mungale Eye Hospital provides",
+          "href": "/contact-us/",
+          "external": false
+      }
   ],
   "cataract-surgery-guide": [
     {
-      "block": 1,
+      "block": 2,
       "nth": 0,
       "text": "Cataract surgery",
       "href": "/treatments/cataract-surgery/",
       "external": false
     },
     {
-      "block": 21,
+      "block": 22,
       "nth": 0,
       "text": "cataract surgery becomes necessary",
       "href": "/blog/when-cataract-needs-surgery-signs/",
       "external": false
     },
     {
-      "block": 80,
+      "block": 81,
       "nth": 0,
       "text": "Mungale Eye Hospital in Kothi Road",
       "href": "/contact-us/",
       "external": false
     },
     {
-      "block": 27,
+      "block": 28,
       "nth": 0,
       "text": "Phacoemulsification",
       "href": "/treatments/cataract-surgery/",
@@ -835,34 +835,27 @@ export const blogLinks: Record<string, BlogLink[]> = {
     }
   ],
   "dry-eye-disease-causes-symptoms-treatment": [
-    {
-      "block": 5,
-      "nth": 0,
-      "text": "meibomian",
-      "href": "/doctors/meeta-mungale/",
-      "external": false
-    },
-    {
-      "block": 147,
-      "nth": 0,
-      "text": "Mungale Eye Hospital",
-      "href": "/treatments/cornea-evaluation/",
-      "external": false
-    },
-    {
-      "block": 290,
-      "nth": 0,
-      "text": "having your eyes examined",
-      "href": "/blog/eye-checkup-after-forty-tests-frequency-warning-signs/",
-      "external": false
-    },
-    {
-      "block": 1,
-      "nth": 0,
-      "text": "contact lenses",
-      "href": "/treatments/optical-contact-lenses/",
-      "external": false
-    }
+      {
+          "block": 5,
+          "nth": 0,
+          "text": "meibomian",
+          "href": "/doctors/meeta-mungale/",
+          "external": false
+      },
+      {
+          "block": 287,
+          "nth": 0,
+          "text": "having your eyes examined",
+          "href": "/blog/eye-checkup-after-forty-tests-frequency-warning-signs/",
+          "external": false
+      },
+      {
+          "block": 1,
+          "nth": 0,
+          "text": "contact lenses",
+          "href": "/treatments/optical-contact-lenses/",
+          "external": false
+      }
   ],
   "glaucoma-symptoms-causes-treatment": [
     {

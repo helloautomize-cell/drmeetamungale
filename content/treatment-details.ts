@@ -32,6 +32,7 @@ export interface TreatmentDetail {
 export const treatmentDetails: TreatmentDetail[] = [
   {
     slug: "cataract-surgery",
+    reviewedOn: "2026-11-17", // doctor-approved edits, 17 Nov 2026
     reviewedBy: ["sachin", "meeta"],
     title: "Cataract Surgery",
     // TODO(doctor): approve any pricing statement — "very reasonable prices"
@@ -41,7 +42,7 @@ export const treatmentDetails: TreatmentDetail[] = [
     sections: [
       {
         heading: "Ellips FXO",
-        body: "Ellips FXO AMO Phaco Machine (Sovereign Compact System With Advanced Ellips FXO Technology): Phacoemulsification is a short day-care procedure. A range of intraocular lenses is offered.",
+        body: "Ellips FXO AMO Phaco Machine (Sovereign Compact System With Advanced Ellips FXO Technology), used for phacoemulsification cataract surgery.",
       },
       {
         heading: "OERTLI CataRhex 3",
@@ -128,6 +129,7 @@ export const treatmentDetails: TreatmentDetail[] = [
   },
   {
     slug: "glaucoma-evaluation",
+    reviewedOn: "2026-11-17", // doctor-approved edits, 17 Nov 2026
     reviewedBy: "sachin",
     title: "Glaucoma Evaluation",
     intro:
@@ -138,12 +140,12 @@ export const treatmentDetails: TreatmentDetail[] = [
         body: "At Mungale Eye Hospital we have tonometers as shown below, which measures the eye pressure.",
       },
       {
-        heading: "Goldmanns Applanation Tonometer",
+        heading: "Goldmann Applanation Tonometer",
         body: "Goldmann applanation tonometry — the standard clinical method for measuring eye pressure.",
       },
       {
         heading: "Perkins Hand Held Tonometer",
-        body: "Ideal tonometer for immobile pts/old patients/pediatric pts to be examined under general anesthesia.",
+        body: "Used for patients who cannot sit at the slit lamp, such as older or immobile patients, and for children examined under general anaesthesia.",
       },
       {
         heading: "Tono-pen AVIA",
@@ -163,7 +165,7 @@ export const treatmentDetails: TreatmentDetail[] = [
       },
       {
         heading: "iCare IC100 Tonometer",
-        body: "iCare IC100 is a reliable choice for all eye care professionals. With this tonometer, you can measure the intraocular pressure of patients in a sitting or standing position.",
+        body: "With this tonometer, you can measure the intraocular pressure of patients in a sitting or standing position.",
       },
       {
         heading: "Pachymetry",
@@ -182,6 +184,7 @@ export const treatmentDetails: TreatmentDetail[] = [
   },
   {
     slug: "glaucoma-treatments",
+    reviewedOn: "2026-11-17", // doctor-approved edits, 17 Nov 2026
     reviewedBy: "sachin",
     title: "Glaucoma Treatments",
     intro:

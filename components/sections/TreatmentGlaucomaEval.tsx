@@ -371,7 +371,7 @@ export function TreatmentGlaucomaEval() {
                 // remaining slots (max 3 total).
                 ...new Set([
                   ...supportSlugsForTreatment("glaucoma-evaluation"),
-                  "how-is-glaucoma-diagnosed-evaluated",
+                  "glaucoma-eye-tests-tonometry-oct-visual-field",
                   "glaucoma-symptoms-causes-treatment",
                   "eye-checkup-after-forty-tests-frequency-warning-signs",
                 ]),

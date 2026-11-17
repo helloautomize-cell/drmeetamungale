@@ -589,6 +589,16 @@ export const blogBodies: BlogBody[] = [
             "url": "/blog/corneal-treatment-recovery-process/",
             "blocks": [
                   {
+                        "type": "callout",
+                        "text": "Quick answer",
+                        "blocks": [
+                              {
+                                    "type": "para",
+                                    "text": "Recovery after a corneal transplant happens in stages. In the first few days the eye may water, feel gritty and be sensitive to light. Over weeks two and three the inflammation settles. Vision then improves over weeks after DSEK or DMEK, and over months after a full-thickness (PK) or DALK graft. Using the drops as prescribed, wearing the shield at night and attending every follow-up visit matter most. Redness, light sensitivity, falling vision or pain after a transplant needs a same-day review."
+                              }
+                        ]
+                  },
+                  {
                         "type": "heading",
                         "text": "How does the week-by-week recovery timeline unfold after a cornea transplant?"
                   },
@@ -1715,12 +1725,22 @@ export const blogBodies: BlogBody[] = [
             "url": "/blog/best-foods-for-eye-health/",
             "blocks": [
                   {
+                        "type": "callout",
+                        "text": "Quick answer",
+                        "blocks": [
+                              {
+                                    "type": "para",
+                                    "text": "Leafy greens such as palak and methi, orange and yellow foods such as gajar and amla, nuts and seeds, eggs and oily fish supply the nutrients the eyes use most: lutein and zeaxanthin, vitamin A, vitamins C and E, zinc and omega-3 fats. A varied Indian diet with these foods supports eye health. Food cannot treat cataract, glaucoma or other eye diseases, so regular eye check-ups are still needed."
+                              }
+                        ]
+                  },
+                  {
                         "type": "para",
                         "text": "Your eyes need food just as much as your body does. And what you eat every single day—at breakfast, lunch, and dinner—is either protecting your vision or slowly eroding it."
                   },
                   {
                         "type": "para",
-                        "text": "The science is compelling: research shows that proper nutrition can reduce cataract risk by up to 40% and slow the progression of age-related macular degeneration (AMD) by 25%. (Source: Age-Related Eye Disease Study, AREDS2, National Eye Institute)"
+                        "text": "The science is clear on one point: a nutrient-rich diet supports long-term eye health. (Source: National Eye Institute)"
                   },
                   {
                         "type": "para",
@@ -2163,7 +2183,7 @@ export const blogBodies: BlogBody[] = [
                                     "a": [
                                           {
                                                 "type": "para",
-                                                "text": "Diet alone cannot guarantee cataract prevention age, UV exposure, diabetes, and genetics all play significant roles. However, research clearly shows that people with high intakes of Vitamin C, Vitamin E, lutein, and zeaxanthin develop cataracts significantly later in life and with less severity. The AREDS2 study demonstrated that specific nutrient combinations reduce cataract risk by up to 40%. Think of a good diet as significantly delaying and reducing the severity of cataracts—combined with UV-protective sunglasses, avoiding smoking, and controlling diabetes, you can meaningfully reduce your cataract risk."
+                                                "text": "Diet alone cannot guarantee cataract prevention age, UV exposure, diabetes, and genetics all play significant roles. However, research clearly shows that people with high intakes of Vitamin C, Vitamin E, lutein, and zeaxanthin develop cataracts significantly later in life and with less severity. Think of a good diet as significantly delaying and reducing the severity of cataracts—combined with UV-protective sunglasses, avoiding smoking, and controlling diabetes, you can meaningfully reduce your cataract risk."
                                           }
                                     ]
                               },
@@ -3758,6 +3778,16 @@ export const blogBodies: BlogBody[] = [
             "url": "/blog/thinking-of-lasik-surgery/",
             "blocks": [
                   {
+                        "type": "callout",
+                        "text": "Quick answer",
+                        "blocks": [
+                              {
+                                    "type": "para",
+                                    "text": "LASIK reshapes the cornea with a laser to reduce dependence on glasses. It suits adults whose glasses power has been stable and whose corneas are healthy and thick enough. A thin or irregular cornea, such as in keratoconus, or significant dry eye can make it unsafe. A pre-LASIK evaluation with corneal thickness, corneal mapping and tear film tests decides whether it is right for you."
+                              }
+                        ]
+                  },
+                  {
                         "type": "para",
                         "text": "If you live in Vadodara you probably know at least one friend or colleague who has gone for LASIK eye surgery. People from Ahmedabad and other parts of Gujarat also travel to Vadodara because they want a clear opinion from a doctor who will not push them into something. Some even come from Maharashtra Madhya Pradesh and Rajasthan because they want the comfort of a patient first approach."
                   },
@@ -3994,6 +4024,16 @@ export const blogBodies: BlogBody[] = [
             "title": "When Should You See an Eye Doctor? Let’s Talk About It Honestly",
             "url": "/blog/when-should-you-see-an-eye-doctor/",
             "blocks": [
+                  {
+                        "type": "callout",
+                        "text": "Quick answer",
+                        "blocks": [
+                              {
+                                    "type": "para",
+                                    "text": "See an eye doctor within days if your vision is blurred or changing, your glasses no longer help, lights look foggy or glare at night, or your eyes stay red, watery or uncomfortable. Go the same day for sudden loss of vision, eye pain with redness, an eye injury or chemical splash, or flashes of light with a shadow over your vision. Adults should also have a full eye check-up at 40, even without symptoms."
+                              }
+                        ]
+                  },
                   {
                         "type": "para",
                         "text": "Ignore small eye problems. Rub them. Splash water. Move on."
@@ -6131,6 +6171,16 @@ export const blogBodies: BlogBody[] = [
             "url": "/blog/cataract-surgery-guide/",
             "blocks": [
                   {
+                        "type": "callout",
+                        "text": "Quick answer",
+                        "blocks": [
+                              {
+                                    "type": "para",
+                                    "text": "Cataract surgery removes the cloudy natural lens of the eye and replaces it with a clear artificial lens (IOL). It is advised when the cataract starts to affect daily life, such as reading, driving or work, or for a specific medical reason, not because of age alone. Modern phacoemulsification is usually a day-care procedure under local anaesthesia. Most people see more clearly within days, and the eye settles over about a month."
+                              }
+                        ]
+                  },
+                  {
                         "type": "heading",
                         "text": "Introduction"
                   },
@@ -7987,1292 +8037,1280 @@ export const blogBodies: BlogBody[] = [
             ]
       },
       {
-            "slug": "dry-eye-disease-causes-symptoms-treatment",
-            "title": "Dry Eye Disease: Causes, Symptoms, Diagnosis & Treatment",
-            "url": "/blog/dry-eye-disease-causes-symptoms-treatment/",
-            "blocks": [
-                  {
-                        "type": "para",
-                        "text": "Dry eye disease is a common condition in which the tear film does not keep the surface of the eye adequately lubricated and protected. It can cause burning, grittiness, redness, watering and periods of blurred or fluctuating vision."
-                  },
-                  {
-                        "type": "para",
-                        "text": "For some people, symptoms appear mainly after several hours of computer work. For others, dryness is linked to contact lenses, eyelid problems, medicines, environmental conditions or reduced tear production."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The important point is that dry eye is not the same in everyone. Finding out why the eyes are becoming dry is often the first step towards getting better and more lasting relief."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Quick answer"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Dry eye disease develops when the tears on the surface of the eye are either insufficient, evaporate too quickly, or become unstable. The condition can cause irritation, burning, redness, watering, light sensitivity, a gritty feeling and fluctuating vision."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Common contributors include prolonged screen use, reduced blinking, air conditioning, dry or dusty surroundings, contact lenses, certain medicines, eyelid or meibomian gland problems and some systemic conditions."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Treatment depends on the cause. It may involve lubricating eye drops, changes to screen and environmental habits, treatment of eyelid or meibomian gland problems, prescription medicines or, in selected patients, punctal plugs."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Why does dry eye matter?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "It is easy to think of dry eye as nothing more than a temporary feeling of dryness."
-                  },
-                  {
-                        "type": "para",
-                        "text": "That is not always the case."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The tear film has an important job. It keeps the front surface of the eye smooth, helps maintain comfortable vision and protects the ocular surface."
-                  },
-                  {
-                        "type": "para",
-                        "text": "When the tear film becomes unstable, even the quality of vision can change. Some people notice that things look slightly blurred while reading or working on a computer, then become clearer after they blink."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Persistent dryness can also make contact lenses uncomfortable and may interfere with reading, driving, computer work or other everyday activities."
-                  },
-                  {
-                        "type": "para",
-                        "text": "That does not mean every case of dry eye is serious. It means that recurrent symptoms deserve to be understood rather than repeatedly ignored."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What is dry eye disease?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Dry eye disease is a condition affecting the tear film and ocular surface."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The tear film is the thin layer of tears covering the front of the eye. It is made up of different components that work together to keep the eye surface healthy and reduce evaporation."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Every time you blink, this tear film spreads across the cornea."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The cornea is the clear front part of the eye and contributes significantly to focusing light. A smooth, well-lubricated corneal surface is therefore important for comfortable and clear vision."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Dry eye can develop when:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The eyes do not produce enough tears."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Tears evaporate too quickly."
-                  },
-                  {
-                        "type": "item",
-                        "text": "The tear film becomes unstable."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Several of these problems occur together."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This is why someone can have dry eye symptoms even when their eyes appear watery."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Excess watering can sometimes be the eye's response to irritation. Those reflex tears do not necessarily provide the stable tear film needed for normal lubrication."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What causes dry eye disease?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is rarely one explanation that fits every patient."
-                  },
-                  {
-                        "type": "para",
-                        "text": "An ophthalmologist will usually consider several possible contributors."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Evaporative dry eye"
-                  },
-                  {
-                        "type": "para",
-                        "text": "One common form of dry eye occurs when tears evaporate from the eye surface too quickly."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The outer oily component of the tear film helps slow evaporation. This oil is produced by tiny glands in the eyelids called meibomian glands."
-                  },
-                  {
-                        "type": "para",
-                        "text": "When these glands do not function properly, the tear film can become less stable."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This is one reason an examination of the eyelids and meibomian glands can be useful in someone with persistent dry-eye symptoms."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Reduced tear production"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The lacrimal glands produce the watery component of tears."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If tear production decreases, the eye may not receive enough lubrication."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Age, certain medicines, systemic conditions and other factors can contribute to reduced tear production."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The symptoms can range from mild irritation to significant discomfort, depending on the individual."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Screen use"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Long periods of screen work are a familiar trigger for many people with dry-eye symptoms."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The problem is not simply that a person has spent a particular number of hours looking at a screen."
-                  },
-                  {
-                        "type": "para",
-                        "text": "When people concentrate on text, spreadsheets, videos or games, they may blink less often. Some people also blink incompletely."
-                  },
-                  {
-                        "type": "para",
-                        "text": "As a result, the tear film may break up more quickly."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This is why the eyes can start feeling dry, tired or gritty after several hours of computer work even when they felt completely normal earlier in the day."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Air conditioning, fans and dry air"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Indoor air can also make symptoms worse."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Air conditioners and fans can increase evaporation, especially when air is blowing directly towards the face."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Dry environments, dust and wind may have a similar effect."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Someone who notices that symptoms are worse in a particular room or workplace may be dealing with an environmental trigger as well as an underlying tendency towards dry eye."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Contact lenses"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Contact lenses can contribute to dryness in some people."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Long wearing times, poor lens hygiene, an unsuitable lens or an already-irritated ocular surface can make symptoms more noticeable."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If contact lenses that were previously comfortable suddenly become difficult to wear, it is worth having the eyes examined rather than simply pushing through the discomfort."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Medicines and other medical conditions"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Certain medicines can contribute to dry-eye symptoms."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Some systemic medical conditions can also affect tear production, the eyelids or the ocular surface."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This is why your ophthalmologist may ask about medicines you take regularly and about your general medical history."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What are the symptoms of dry eye?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Dry eye does not always feel the way people expect."
-                  },
-                  {
-                        "type": "para",
-                        "text": "You may notice:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Burning or stinging"
-                  },
-                  {
-                        "type": "item",
-                        "text": "A gritty or sandy feeling"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Redness"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Irritation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Itching or discomfort"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Light sensitivity"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Excessive watering"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Eye fatigue"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Difficulty wearing contact lenses"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Fluctuating vision"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Temporary blurred vision"
-                  },
-                  {
-                        "type": "item",
-                        "text": "A sensation that something is stuck in the eye"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Symptoms may affect one eye or both."
-                  },
-                  {
-                        "type": "para",
-                        "text": "They may also change during the day. Someone might feel relatively comfortable in the morning and become increasingly uncomfortable after several hours of screen use."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Can dry eye cause blurry vision?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Yes, dry eye can cause temporary or fluctuating blurred vision."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The tear film forms part of the optical surface of the eye. When it becomes uneven or breaks up between blinks, vision can temporarily become less clear."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A common pattern is blurred vision that improves after blinking."
-                  },
-                  {
-                        "type": "para",
-                        "text": "However, this does not mean every episode of blurred vision is caused by dry eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If vision remains blurred, is getting worse, or changes suddenly, it should be assessed by an ophthalmologist."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "When should you see an ophthalmologist?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Not every dry or tired eye requires an immediate appointment."
-                  },
-                  {
-                        "type": "para",
-                        "text": "But an examination is worth considering when symptoms:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Keep returning"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Continue despite simple measures"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Interfere with work or reading"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Make contact lenses uncomfortable"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Cause repeated episodes of blurred vision"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Are associated with persistent redness"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Require frequent use of eye drops"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Affect everyday activities"
-                  },
-                  {
-                        "type": "heading",
-                        "text": "When is urgent eye care needed?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Sudden loss of vision, severe eye pain, significant eye injury, or an abrupt and unusual change in vision should not be assumed to be dry eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "These symptoms require prompt medical assessment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "How is dry eye diagnosed?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Dry eye is diagnosed using a combination of symptoms, medical history and examination findings."
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no single test that explains every case."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A detailed evaluation can help determine whether the problem is mainly related to tear production, tear evaporation, the eyelids, the ocular surface or a combination of factors."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Tear-film assessment"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The ophthalmologist may assess how stable the tear film remains over the eye surface."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A tear film that breaks up too quickly can contribute to fluctuating vision and irritation."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Understanding this behaviour can help guide treatment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Meibomian gland examination"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The meibomian glands are located within the eyelids and produce oils that help reduce evaporation of tears."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If these glands become blocked or do not function normally, the tear film may become unstable."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Examining the eyelid margins and glands can therefore be an important part of a dry-eye evaluation."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Examination of the cornea and ocular surface"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The cornea and conjunctiva can show signs of irritation associated with dry eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A slit lamp is a specialised microscope used by ophthalmologists to examine these structures in detail."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The examination can also help identify other eye conditions that might be causing similar symptoms."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Other dry-eye tests"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Depending on the patient's symptoms and examination findings, additional tests may be used to evaluate:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Tear production"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Tear-film stability"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The ocular surface"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Meibomian gland function"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal health"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The purpose is not simply to label an eye as \"dry.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "The more useful question is why the tear film is not functioning properly and what needs to be addressed."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "How is dry eye treated?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Treatment depends on what is causing the dryness."
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no single dry-eye treatment that is appropriate for everyone."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A patient with screen-related symptoms may need a different approach from someone with meibomian gland dysfunction or significantly reduced tear production."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Artificial tears"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Lubricating eye drops, commonly called artificial tears, can replace or supplement the tear film."
-                  },
-                  {
-                        "type": "para",
-                        "text": "They may reduce:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Burning"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Grittiness"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Irritation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Mild discomfort"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Temporary dryness"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Different formulations are available, and the most suitable option depends on the individual's symptoms."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If someone needs drops very frequently and still does not get adequate relief, it is worth discussing the situation with an ophthalmologist rather than simply continuing to change brands."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Treating eyelid and Meibomian gland problems"
-                  },
-                  {
-                        "type": "para",
-                        "text": "When evaporative dry eye is related to meibomian gland dysfunction, treatment may focus on the eyelids as well as the tear film."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Appropriate eyelid care may form part of the treatment plan."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The exact approach depends on what the ophthalmologist finds during examination."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Prescription treatment"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Some patients require prescription treatment to address ocular-surface inflammation or other underlying problems."
-                  },
-                  {
-                        "type": "para",
-                        "text": "These medicines are not interchangeable, and they should be used according to professional advice."
-                  },
-                  {
-                        "type": "para",
-                        "text": "In particular, steroid eye drops should not be started or continued without ophthalmic supervision because inappropriate or prolonged use can cause complications."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Punctal plugs"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Punctal plugs are tiny devices placed into the small tear-drainage openings called puncta."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Their purpose is to reduce tear drainage so that tears remain on the surface of the eye for longer."
-                  },
-                  {
-                        "type": "para",
-                        "text": "They may be considered for selected patients with particular patterns of dry eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "They are not a routine solution for every person with dryness."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The Mungale Eye Hospital content strategy specifically includes punctal plugs as a dedicated treatment topic and recommends explaining patient selection rather than presenting them as a universal treatment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Can lifestyle changes help dry eye?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Yes. Daily habits can make a noticeable difference for some people."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The most useful changes depend on what is triggering the symptoms."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Take regular screen breaks"
-                  },
-                  {
-                        "type": "para",
-                        "text": "During prolonged computer work, step away from the screen regularly."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The commonly discussed 20-20-20 rule involves looking approximately 20 feet away for 20 seconds every 20 minutes."
-                  },
-                  {
-                        "type": "para",
-                        "text": "It is best viewed as a practical screen-break habit rather than a guarantee against dry eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no universal number of screen hours that causes dry eye. Individual factors such as blinking, tear-film stability and the surrounding environment matter."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Remember to blink"
-                  },
-                  {
-                        "type": "para",
-                        "text": "People tend to blink less while concentrating on a screen."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Making a conscious effort to blink fully and regularly can help spread the tear film across the eye."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Reduce direct airflow"
-                  },
-                  {
-                        "type": "para",
-                        "text": "If a fan or air conditioner is blowing directly towards your face, changing its direction may reduce evaporation."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This is a simple adjustment but can be useful for people whose symptoms are strongly linked to their environment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Be careful with contact lenses"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Follow the recommended wearing schedule and lens-care instructions."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If your eyes become persistently uncomfortable while wearing lenses, have them assessed rather than assuming that discomfort is normal."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Protect the eyes from dust and wind"
-                  },
-                  {
-                        "type": "para",
-                        "text": "People who spend considerable time outdoors in dusty or windy conditions may benefit from suitable protective eyewear."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The aim is to reduce exposure to factors that aggravate the ocular surface."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The Dry Eye content cluster specifically includes screen use, environmental factors and contact lenses as important patient-level causes and management considerations."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Does the 20-20-20 rule really help?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "It can be a useful habit for people who develop eye discomfort during prolonged screen work."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The idea is simple: every 20 minutes, look away from the screen at something roughly 20 feet away for about 20 seconds."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This gives your eyes a short break from continuous near-screen viewing."
-                  },
-                  {
-                        "type": "para",
-                        "text": "It also creates an opportunity to blink normally."
-                  },
-                  {
-                        "type": "para",
-                        "text": "But the 20-20-20 rule is not a treatment for every form of dry eye. If symptoms continue despite better screen habits, the underlying cause should be investigated."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The content strategy for this pillar also specifically advises against claiming a universal screen-time threshold for dry eye."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Can dry eye be cured permanently?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Sometimes the contributing cause can be reduced or removed, and symptoms may improve considerably."
-                  },
-                  {
-                        "type": "para",
-                        "text": "For other people, dry eye is a long-term condition that needs ongoing management."
-                  },
-                  {
-                        "type": "para",
-                        "text": "For example, if environmental exposure is a major trigger, changing the environment may make a significant difference. If eyelid gland dysfunction or another chronic factor is involved, longer-term management may be necessary."
-                  },
-                  {
-                        "type": "para",
-                        "text": "So there is no single answer to the question, \"Will dry eye go away permanently?\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "The better question is:"
-                  },
-                  {
-                        "type": "para",
-                        "text": "What is causing my dry eye, and can that cause be treated or controlled?"
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What happens if dry eye is not treated?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The effect varies from person to person."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Mild occasional dryness may remain a temporary nuisance. Persistent or more significant dry eye, however, can continue to affect comfort, visual quality and contact-lens tolerance."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The ocular surface may also become increasingly irritated."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Another concern is that people sometimes assume every episode of redness, burning or blurred vision is simply dry eye. Other eye conditions can produce similar symptoms."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If the symptoms keep coming back, an examination is more useful than repeatedly guessing at the cause."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Can dry eye affect LASIK candidacy?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "It can be relevant to a LASIK evaluation."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The tear film and ocular surface are important considerations before refractive surgery. A person with significant dry-eye symptoms may need the ocular surface assessed and managed before proceeding."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This does not mean that everyone with dry eye is automatically excluded from LASIK."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Suitability depends on several factors, including the condition of the cornea, tear film, refractive error and overall eye health."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The Mungale content strategy specifically recommends connecting the Dry Eye pillar with the LASIK/Refractive Surgery cluster because pre-LASIK dry-eye assessment is an important part of refractive-surgery evaluation."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Which dry eye treatment is right for you?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no single \"best\" treatment."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The appropriate approach depends on the underlying problem."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This is a general framework, not a treatment prescription."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Two people can have almost identical symptoms and still need different treatment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Common myths about dry eye"
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"If my eyes are watering, I cannot have dry eye.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "Not necessarily."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Irritation can trigger reflex tearing. Those extra tears may not remain on the eye surface in the same way as a stable tear film."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"Dry eye only happens to older people.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "No."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Age can be a factor, but younger people can also develop dry-eye symptoms due to screen habits, contact lenses, environmental conditions, medicines and other causes."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"Artificial tears fix every case.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "Artificial tears can provide useful relief, but they may not address the reason the eye is becoming dry."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Persistent symptoms deserve an assessment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"There is a fixed number of screen hours that causes dry eye.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no universal threshold."
-                  },
-                  {
-                        "type": "para",
-                        "text": "How a person's eyes respond to screen use depends on blinking, tear-film stability, environment and other individual factors."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"Dry eye is too minor to see an eye doctor about.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "Occasional mild dryness may not require extensive investigation."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Persistent symptoms are different. If dryness repeatedly affects comfort, vision, contact-lens use or daily activities, an eye examination can help identify the cause."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Mistakes to avoid when managing dry eye"
-                  },
-                  {
-                        "type": "table",
-                        "text": "",
-                        "head": [
-                              "Situation",
-                              "Possible approach"
+      "slug": "dry-eye-disease-causes-symptoms-treatment",
+      "title": "Dry Eye Disease: Causes, Symptoms, Diagnosis & Treatment",
+      "url": "/blog/dry-eye-disease-causes-symptoms-treatment/",
+      "blocks": [
+            {
+                  "type": "para",
+                  "text": "Dry eye disease is a common condition in which the tear film does not keep the surface of the eye adequately lubricated and protected. It can cause burning, grittiness, redness, watering and periods of blurred or fluctuating vision."
+            },
+            {
+                  "type": "para",
+                  "text": "For some people, symptoms appear mainly after several hours of computer work. For others, dryness is linked to contact lenses, eyelid problems, medicines, environmental conditions or reduced tear production."
+            },
+            {
+                  "type": "para",
+                  "text": "The important point is that dry eye is not the same in everyone. Finding out why the eyes are becoming dry is often the first step towards getting better and more lasting relief."
+            },
+            {
+                  "type": "heading",
+                  "text": "Quick answer"
+            },
+            {
+                  "type": "para",
+                  "text": "Dry eye disease develops when the tears on the surface of the eye are either insufficient, evaporate too quickly, or become unstable. The condition can cause irritation, burning, redness, watering, light sensitivity, a gritty feeling and fluctuating vision."
+            },
+            {
+                  "type": "para",
+                  "text": "Common contributors include prolonged screen use, reduced blinking, air conditioning, dry or dusty surroundings, contact lenses, certain medicines, eyelid or meibomian gland problems and some systemic conditions."
+            },
+            {
+                  "type": "para",
+                  "text": "Treatment depends on the cause. It may involve lubricating eye drops, changes to screen and environmental habits, treatment of eyelid or meibomian gland problems, prescription medicines or, in selected patients, punctal plugs."
+            },
+            {
+                  "type": "heading",
+                  "text": "Why does dry eye matter?"
+            },
+            {
+                  "type": "para",
+                  "text": "It is easy to think of dry eye as nothing more than a temporary feeling of dryness."
+            },
+            {
+                  "type": "para",
+                  "text": "That is not always the case."
+            },
+            {
+                  "type": "para",
+                  "text": "The tear film has an important job. It keeps the front surface of the eye smooth, helps maintain comfortable vision and protects the ocular surface."
+            },
+            {
+                  "type": "para",
+                  "text": "When the tear film becomes unstable, even the quality of vision can change. Some people notice that things look slightly blurred while reading or working on a computer, then become clearer after they blink."
+            },
+            {
+                  "type": "para",
+                  "text": "Persistent dryness can also make contact lenses uncomfortable and may interfere with reading, driving, computer work or other everyday activities."
+            },
+            {
+                  "type": "para",
+                  "text": "That does not mean every case of dry eye is serious. It means that recurrent symptoms deserve to be understood rather than repeatedly ignored."
+            },
+            {
+                  "type": "heading",
+                  "text": "What is dry eye disease?"
+            },
+            {
+                  "type": "para",
+                  "text": "Dry eye disease is a condition affecting the tear film and ocular surface."
+            },
+            {
+                  "type": "para",
+                  "text": "The tear film is the thin layer of tears covering the front of the eye. It is made up of different components that work together to keep the eye surface healthy and reduce evaporation."
+            },
+            {
+                  "type": "para",
+                  "text": "Every time you blink, this tear film spreads across the cornea."
+            },
+            {
+                  "type": "para",
+                  "text": "The cornea is the clear front part of the eye and contributes significantly to focusing light. A smooth, well-lubricated corneal surface is therefore important for comfortable and clear vision."
+            },
+            {
+                  "type": "para",
+                  "text": "Dry eye can develop when:"
+            },
+            {
+                  "type": "item",
+                  "text": "The eyes do not produce enough tears."
+            },
+            {
+                  "type": "item",
+                  "text": "Tears evaporate too quickly."
+            },
+            {
+                  "type": "item",
+                  "text": "The tear film becomes unstable."
+            },
+            {
+                  "type": "item",
+                  "text": "Several of these problems occur together."
+            },
+            {
+                  "type": "para",
+                  "text": "This is why someone can have dry eye symptoms even when their eyes appear watery."
+            },
+            {
+                  "type": "para",
+                  "text": "Excess watering can sometimes be the eye's response to irritation. Those reflex tears do not necessarily provide the stable tear film needed for normal lubrication."
+            },
+            {
+                  "type": "heading",
+                  "text": "What causes dry eye disease?"
+            },
+            {
+                  "type": "para",
+                  "text": "There is rarely one explanation that fits every patient."
+            },
+            {
+                  "type": "para",
+                  "text": "An ophthalmologist will usually consider several possible contributors."
+            },
+            {
+                  "type": "heading",
+                  "text": "Evaporative dry eye"
+            },
+            {
+                  "type": "para",
+                  "text": "One common form of dry eye occurs when tears evaporate from the eye surface too quickly."
+            },
+            {
+                  "type": "para",
+                  "text": "The outer oily component of the tear film helps slow evaporation. This oil is produced by tiny glands in the eyelids called meibomian glands."
+            },
+            {
+                  "type": "para",
+                  "text": "When these glands do not function properly, the tear film can become less stable."
+            },
+            {
+                  "type": "para",
+                  "text": "This is one reason an examination of the eyelids and meibomian glands can be useful in someone with persistent dry-eye symptoms."
+            },
+            {
+                  "type": "heading",
+                  "text": "Reduced tear production"
+            },
+            {
+                  "type": "para",
+                  "text": "The lacrimal glands produce the watery component of tears."
+            },
+            {
+                  "type": "para",
+                  "text": "If tear production decreases, the eye may not receive enough lubrication."
+            },
+            {
+                  "type": "para",
+                  "text": "Age, certain medicines, systemic conditions and other factors can contribute to reduced tear production."
+            },
+            {
+                  "type": "para",
+                  "text": "The symptoms can range from mild irritation to significant discomfort, depending on the individual."
+            },
+            {
+                  "type": "heading",
+                  "text": "Screen use"
+            },
+            {
+                  "type": "para",
+                  "text": "Long periods of screen work are a familiar trigger for many people with dry-eye symptoms."
+            },
+            {
+                  "type": "para",
+                  "text": "The problem is not simply that a person has spent a particular number of hours looking at a screen."
+            },
+            {
+                  "type": "para",
+                  "text": "When people concentrate on text, spreadsheets, videos or games, they may blink less often. Some people also blink incompletely."
+            },
+            {
+                  "type": "para",
+                  "text": "As a result, the tear film may break up more quickly."
+            },
+            {
+                  "type": "para",
+                  "text": "This is why the eyes can start feeling dry, tired or gritty after several hours of computer work even when they felt completely normal earlier in the day."
+            },
+            {
+                  "type": "heading",
+                  "text": "Air conditioning, fans and dry air"
+            },
+            {
+                  "type": "para",
+                  "text": "Indoor air can also make symptoms worse."
+            },
+            {
+                  "type": "para",
+                  "text": "Air conditioners and fans can increase evaporation, especially when air is blowing directly towards the face."
+            },
+            {
+                  "type": "para",
+                  "text": "Dry environments, dust and wind may have a similar effect."
+            },
+            {
+                  "type": "para",
+                  "text": "Someone who notices that symptoms are worse in a particular room or workplace may be dealing with an environmental trigger as well as an underlying tendency towards dry eye."
+            },
+            {
+                  "type": "heading",
+                  "text": "Contact lenses"
+            },
+            {
+                  "type": "para",
+                  "text": "Contact lenses can contribute to dryness in some people."
+            },
+            {
+                  "type": "para",
+                  "text": "Long wearing times, poor lens hygiene, an unsuitable lens or an already-irritated ocular surface can make symptoms more noticeable."
+            },
+            {
+                  "type": "para",
+                  "text": "If contact lenses that were previously comfortable suddenly become difficult to wear, it is worth having the eyes examined rather than simply pushing through the discomfort."
+            },
+            {
+                  "type": "heading",
+                  "text": "Medicines and other medical conditions"
+            },
+            {
+                  "type": "para",
+                  "text": "Certain medicines can contribute to dry-eye symptoms."
+            },
+            {
+                  "type": "para",
+                  "text": "Some systemic medical conditions can also affect tear production, the eyelids or the ocular surface."
+            },
+            {
+                  "type": "para",
+                  "text": "This is why your ophthalmologist may ask about medicines you take regularly and about your general medical history."
+            },
+            {
+                  "type": "heading",
+                  "text": "What are the symptoms of dry eye?"
+            },
+            {
+                  "type": "para",
+                  "text": "Dry eye does not always feel the way people expect."
+            },
+            {
+                  "type": "para",
+                  "text": "You may notice:"
+            },
+            {
+                  "type": "item",
+                  "text": "Burning or stinging"
+            },
+            {
+                  "type": "item",
+                  "text": "A gritty or sandy feeling"
+            },
+            {
+                  "type": "item",
+                  "text": "Redness"
+            },
+            {
+                  "type": "item",
+                  "text": "Irritation"
+            },
+            {
+                  "type": "item",
+                  "text": "Itching or discomfort"
+            },
+            {
+                  "type": "item",
+                  "text": "Light sensitivity"
+            },
+            {
+                  "type": "item",
+                  "text": "Excessive watering"
+            },
+            {
+                  "type": "item",
+                  "text": "Eye fatigue"
+            },
+            {
+                  "type": "item",
+                  "text": "Difficulty wearing contact lenses"
+            },
+            {
+                  "type": "item",
+                  "text": "Fluctuating vision"
+            },
+            {
+                  "type": "item",
+                  "text": "Temporary blurred vision"
+            },
+            {
+                  "type": "item",
+                  "text": "A sensation that something is stuck in the eye"
+            },
+            {
+                  "type": "para",
+                  "text": "Symptoms may affect one eye or both."
+            },
+            {
+                  "type": "para",
+                  "text": "They may also change during the day. Someone might feel relatively comfortable in the morning and become increasingly uncomfortable after several hours of screen use."
+            },
+            {
+                  "type": "heading",
+                  "text": "Can dry eye cause blurry vision?"
+            },
+            {
+                  "type": "para",
+                  "text": "Yes, dry eye can cause temporary or fluctuating blurred vision."
+            },
+            {
+                  "type": "para",
+                  "text": "The tear film forms part of the optical surface of the eye. When it becomes uneven or breaks up between blinks, vision can temporarily become less clear."
+            },
+            {
+                  "type": "para",
+                  "text": "A common pattern is blurred vision that improves after blinking."
+            },
+            {
+                  "type": "para",
+                  "text": "However, this does not mean every episode of blurred vision is caused by dry eye."
+            },
+            {
+                  "type": "para",
+                  "text": "If vision remains blurred, is getting worse, or changes suddenly, it should be assessed by an ophthalmologist."
+            },
+            {
+                  "type": "heading",
+                  "text": "When should you see an ophthalmologist?"
+            },
+            {
+                  "type": "para",
+                  "text": "Not every dry or tired eye requires an immediate appointment."
+            },
+            {
+                  "type": "para",
+                  "text": "But an examination is worth considering when symptoms:"
+            },
+            {
+                  "type": "item",
+                  "text": "Keep returning"
+            },
+            {
+                  "type": "item",
+                  "text": "Continue despite simple measures"
+            },
+            {
+                  "type": "item",
+                  "text": "Interfere with work or reading"
+            },
+            {
+                  "type": "item",
+                  "text": "Make contact lenses uncomfortable"
+            },
+            {
+                  "type": "item",
+                  "text": "Cause repeated episodes of blurred vision"
+            },
+            {
+                  "type": "item",
+                  "text": "Are associated with persistent redness"
+            },
+            {
+                  "type": "item",
+                  "text": "Require frequent use of eye drops"
+            },
+            {
+                  "type": "item",
+                  "text": "Affect everyday activities"
+            },
+            {
+                  "type": "heading",
+                  "text": "When is urgent eye care needed?"
+            },
+            {
+                  "type": "para",
+                  "text": "Sudden loss of vision, severe eye pain, significant eye injury, or an abrupt and unusual change in vision should not be assumed to be dry eye."
+            },
+            {
+                  "type": "para",
+                  "text": "These symptoms require prompt medical assessment."
+            },
+            {
+                  "type": "heading",
+                  "text": "How is dry eye diagnosed?"
+            },
+            {
+                  "type": "para",
+                  "text": "Dry eye is diagnosed using a combination of symptoms, medical history and examination findings."
+            },
+            {
+                  "type": "para",
+                  "text": "There is no single test that explains every case."
+            },
+            {
+                  "type": "para",
+                  "text": "A detailed evaluation can help determine whether the problem is mainly related to tear production, tear evaporation, the eyelids, the ocular surface or a combination of factors."
+            },
+            {
+                  "type": "heading",
+                  "text": "Tear-film assessment"
+            },
+            {
+                  "type": "para",
+                  "text": "The ophthalmologist may assess how stable the tear film remains over the eye surface."
+            },
+            {
+                  "type": "para",
+                  "text": "A tear film that breaks up too quickly can contribute to fluctuating vision and irritation."
+            },
+            {
+                  "type": "para",
+                  "text": "Understanding this behaviour can help guide treatment."
+            },
+            {
+                  "type": "heading",
+                  "text": "Meibomian gland examination"
+            },
+            {
+                  "type": "para",
+                  "text": "The meibomian glands are located within the eyelids and produce oils that help reduce evaporation of tears."
+            },
+            {
+                  "type": "para",
+                  "text": "If these glands become blocked or do not function normally, the tear film may become unstable."
+            },
+            {
+                  "type": "para",
+                  "text": "Examining the eyelid margins and glands can therefore be an important part of a dry-eye evaluation."
+            },
+            {
+                  "type": "heading",
+                  "text": "Examination of the cornea and ocular surface"
+            },
+            {
+                  "type": "para",
+                  "text": "The cornea and conjunctiva can show signs of irritation associated with dry eye."
+            },
+            {
+                  "type": "para",
+                  "text": "A slit lamp is a specialised microscope used by ophthalmologists to examine these structures in detail."
+            },
+            {
+                  "type": "para",
+                  "text": "The examination can also help identify other eye conditions that might be causing similar symptoms."
+            },
+            {
+                  "type": "heading",
+                  "text": "Other dry-eye tests"
+            },
+            {
+                  "type": "para",
+                  "text": "Depending on the patient's symptoms and examination findings, additional tests may be used to evaluate:"
+            },
+            {
+                  "type": "item",
+                  "text": "Tear production"
+            },
+            {
+                  "type": "item",
+                  "text": "Tear-film stability"
+            },
+            {
+                  "type": "item",
+                  "text": "The ocular surface"
+            },
+            {
+                  "type": "item",
+                  "text": "Meibomian gland function"
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal health"
+            },
+            {
+                  "type": "para",
+                  "text": "The purpose is not simply to label an eye as \"dry.\""
+            },
+            {
+                  "type": "para",
+                  "text": "The more useful question is why the tear film is not functioning properly and what needs to be addressed."
+            },
+            {
+                  "type": "heading",
+                  "text": "How is dry eye treated?"
+            },
+            {
+                  "type": "para",
+                  "text": "Treatment depends on what is causing the dryness."
+            },
+            {
+                  "type": "para",
+                  "text": "There is no single dry-eye treatment that is appropriate for everyone."
+            },
+            {
+                  "type": "para",
+                  "text": "A patient with screen-related symptoms may need a different approach from someone with meibomian gland dysfunction or significantly reduced tear production."
+            },
+            {
+                  "type": "heading",
+                  "text": "Artificial tears"
+            },
+            {
+                  "type": "para",
+                  "text": "Lubricating eye drops, commonly called artificial tears, can replace or supplement the tear film."
+            },
+            {
+                  "type": "para",
+                  "text": "They may reduce:"
+            },
+            {
+                  "type": "item",
+                  "text": "Burning"
+            },
+            {
+                  "type": "item",
+                  "text": "Grittiness"
+            },
+            {
+                  "type": "item",
+                  "text": "Irritation"
+            },
+            {
+                  "type": "item",
+                  "text": "Mild discomfort"
+            },
+            {
+                  "type": "item",
+                  "text": "Temporary dryness"
+            },
+            {
+                  "type": "para",
+                  "text": "Different formulations are available, and the most suitable option depends on the individual's symptoms."
+            },
+            {
+                  "type": "para",
+                  "text": "If someone needs drops very frequently and still does not get adequate relief, it is worth discussing the situation with an ophthalmologist rather than simply continuing to change brands."
+            },
+            {
+                  "type": "heading",
+                  "text": "Treating eyelid and Meibomian gland problems"
+            },
+            {
+                  "type": "para",
+                  "text": "When evaporative dry eye is related to meibomian gland dysfunction, treatment may focus on the eyelids as well as the tear film."
+            },
+            {
+                  "type": "para",
+                  "text": "Appropriate eyelid care may form part of the treatment plan."
+            },
+            {
+                  "type": "para",
+                  "text": "The exact approach depends on what the ophthalmologist finds during examination."
+            },
+            {
+                  "type": "heading",
+                  "text": "Prescription treatment"
+            },
+            {
+                  "type": "para",
+                  "text": "Some patients require prescription treatment to address ocular-surface inflammation or other underlying problems."
+            },
+            {
+                  "type": "para",
+                  "text": "These medicines are not interchangeable, and they should be used according to professional advice."
+            },
+            {
+                  "type": "para",
+                  "text": "In particular, steroid eye drops should not be started or continued without ophthalmic supervision because inappropriate or prolonged use can cause complications."
+            },
+            {
+                  "type": "heading",
+                  "text": "Punctal plugs"
+            },
+            {
+                  "type": "para",
+                  "text": "Punctal plugs are tiny devices placed into the small tear-drainage openings called puncta."
+            },
+            {
+                  "type": "para",
+                  "text": "Their purpose is to reduce tear drainage so that tears remain on the surface of the eye for longer."
+            },
+            {
+                  "type": "para",
+                  "text": "They may be considered for selected patients with particular patterns of dry eye."
+            },
+            {
+                  "type": "para",
+                  "text": "They are not a routine solution for every person with dryness."
+            },
+            {
+                  "type": "heading",
+                  "text": "Can lifestyle changes help dry eye?"
+            },
+            {
+                  "type": "para",
+                  "text": "Yes. Daily habits can make a noticeable difference for some people."
+            },
+            {
+                  "type": "para",
+                  "text": "The most useful changes depend on what is triggering the symptoms."
+            },
+            {
+                  "type": "heading",
+                  "text": "Take regular screen breaks"
+            },
+            {
+                  "type": "para",
+                  "text": "During prolonged computer work, step away from the screen regularly."
+            },
+            {
+                  "type": "para",
+                  "text": "The commonly discussed 20-20-20 rule involves looking approximately 20 feet away for 20 seconds every 20 minutes."
+            },
+            {
+                  "type": "para",
+                  "text": "It is best viewed as a practical screen-break habit rather than a guarantee against dry eye."
+            },
+            {
+                  "type": "para",
+                  "text": "There is no universal number of screen hours that causes dry eye. Individual factors such as blinking, tear-film stability and the surrounding environment matter."
+            },
+            {
+                  "type": "heading",
+                  "text": "Remember to blink"
+            },
+            {
+                  "type": "para",
+                  "text": "People tend to blink less while concentrating on a screen."
+            },
+            {
+                  "type": "para",
+                  "text": "Making a conscious effort to blink fully and regularly can help spread the tear film across the eye."
+            },
+            {
+                  "type": "heading",
+                  "text": "Reduce direct airflow"
+            },
+            {
+                  "type": "para",
+                  "text": "If a fan or air conditioner is blowing directly towards your face, changing its direction may reduce evaporation."
+            },
+            {
+                  "type": "para",
+                  "text": "This is a simple adjustment but can be useful for people whose symptoms are strongly linked to their environment."
+            },
+            {
+                  "type": "heading",
+                  "text": "Be careful with contact lenses"
+            },
+            {
+                  "type": "para",
+                  "text": "Follow the recommended wearing schedule and lens-care instructions."
+            },
+            {
+                  "type": "para",
+                  "text": "If your eyes become persistently uncomfortable while wearing lenses, have them assessed rather than assuming that discomfort is normal."
+            },
+            {
+                  "type": "heading",
+                  "text": "Protect the eyes from dust and wind"
+            },
+            {
+                  "type": "para",
+                  "text": "People who spend considerable time outdoors in dusty or windy conditions may benefit from suitable protective eyewear."
+            },
+            {
+                  "type": "para",
+                  "text": "The aim is to reduce exposure to factors that aggravate the ocular surface."
+            },
+            {
+                  "type": "para",
+                  "text": "The Dry Eye content cluster specifically includes screen use, environmental factors and contact lenses as important patient-level causes and management considerations."
+            },
+            {
+                  "type": "heading",
+                  "text": "Does the 20-20-20 rule really help?"
+            },
+            {
+                  "type": "para",
+                  "text": "It can be a useful habit for people who develop eye discomfort during prolonged screen work."
+            },
+            {
+                  "type": "para",
+                  "text": "The idea is simple: every 20 minutes, look away from the screen at something roughly 20 feet away for about 20 seconds."
+            },
+            {
+                  "type": "para",
+                  "text": "This gives your eyes a short break from continuous near-screen viewing."
+            },
+            {
+                  "type": "para",
+                  "text": "It also creates an opportunity to blink normally."
+            },
+            {
+                  "type": "para",
+                  "text": "But the 20-20-20 rule is not a treatment for every form of dry eye. If symptoms continue despite better screen habits, the underlying cause should be investigated."
+            },
+            {
+                  "type": "heading",
+                  "text": "Can dry eye be cured permanently?"
+            },
+            {
+                  "type": "para",
+                  "text": "Sometimes the contributing cause can be reduced or removed, and symptoms may improve considerably."
+            },
+            {
+                  "type": "para",
+                  "text": "For other people, dry eye is a long-term condition that needs ongoing management."
+            },
+            {
+                  "type": "para",
+                  "text": "For example, if environmental exposure is a major trigger, changing the environment may make a significant difference. If eyelid gland dysfunction or another chronic factor is involved, longer-term management may be necessary."
+            },
+            {
+                  "type": "para",
+                  "text": "So there is no single answer to the question, \"Will dry eye go away permanently?\""
+            },
+            {
+                  "type": "para",
+                  "text": "The better question is:"
+            },
+            {
+                  "type": "para",
+                  "text": "What is causing my dry eye, and can that cause be treated or controlled?"
+            },
+            {
+                  "type": "heading",
+                  "text": "What happens if dry eye is not treated?"
+            },
+            {
+                  "type": "para",
+                  "text": "The effect varies from person to person."
+            },
+            {
+                  "type": "para",
+                  "text": "Mild occasional dryness may remain a temporary nuisance. Persistent or more significant dry eye, however, can continue to affect comfort, visual quality and contact-lens tolerance."
+            },
+            {
+                  "type": "para",
+                  "text": "The ocular surface may also become increasingly irritated."
+            },
+            {
+                  "type": "para",
+                  "text": "Another concern is that people sometimes assume every episode of redness, burning or blurred vision is simply dry eye. Other eye conditions can produce similar symptoms."
+            },
+            {
+                  "type": "para",
+                  "text": "If the symptoms keep coming back, an examination is more useful than repeatedly guessing at the cause."
+            },
+            {
+                  "type": "heading",
+                  "text": "Can dry eye affect LASIK candidacy?"
+            },
+            {
+                  "type": "para",
+                  "text": "It can be relevant to a LASIK evaluation."
+            },
+            {
+                  "type": "para",
+                  "text": "The tear film and ocular surface are important considerations before refractive surgery. A person with significant dry-eye symptoms may need the ocular surface assessed and managed before proceeding."
+            },
+            {
+                  "type": "para",
+                  "text": "This does not mean that everyone with dry eye is automatically excluded from LASIK."
+            },
+            {
+                  "type": "para",
+                  "text": "Suitability depends on several factors, including the condition of the cornea, tear film, refractive error and overall eye health."
+            },
+            {
+                  "type": "heading",
+                  "text": "Which dry eye treatment is right for you?"
+            },
+            {
+                  "type": "para",
+                  "text": "There is no single \"best\" treatment."
+            },
+            {
+                  "type": "para",
+                  "text": "The appropriate approach depends on the underlying problem."
+            },
+            {
+                  "type": "para",
+                  "text": "This is a general framework, not a treatment prescription."
+            },
+            {
+                  "type": "para",
+                  "text": "Two people can have almost identical symptoms and still need different treatment."
+            },
+            {
+                  "type": "heading",
+                  "text": "Common myths about dry eye"
+            },
+            {
+                  "type": "heading",
+                  "text": "\"If my eyes are watering, I cannot have dry eye.\""
+            },
+            {
+                  "type": "para",
+                  "text": "Not necessarily."
+            },
+            {
+                  "type": "para",
+                  "text": "Irritation can trigger reflex tearing. Those extra tears may not remain on the eye surface in the same way as a stable tear film."
+            },
+            {
+                  "type": "heading",
+                  "text": "\"Dry eye only happens to older people.\""
+            },
+            {
+                  "type": "para",
+                  "text": "No."
+            },
+            {
+                  "type": "para",
+                  "text": "Age can be a factor, but younger people can also develop dry-eye symptoms due to screen habits, contact lenses, environmental conditions, medicines and other causes."
+            },
+            {
+                  "type": "heading",
+                  "text": "\"Artificial tears fix every case.\""
+            },
+            {
+                  "type": "para",
+                  "text": "Artificial tears can provide useful relief, but they may not address the reason the eye is becoming dry."
+            },
+            {
+                  "type": "para",
+                  "text": "Persistent symptoms deserve an assessment."
+            },
+            {
+                  "type": "heading",
+                  "text": "\"There is a fixed number of screen hours that causes dry eye.\""
+            },
+            {
+                  "type": "para",
+                  "text": "There is no universal threshold."
+            },
+            {
+                  "type": "para",
+                  "text": "How a person's eyes respond to screen use depends on blinking, tear-film stability, environment and other individual factors."
+            },
+            {
+                  "type": "heading",
+                  "text": "\"Dry eye is too minor to see an eye doctor about.\""
+            },
+            {
+                  "type": "para",
+                  "text": "Occasional mild dryness may not require extensive investigation."
+            },
+            {
+                  "type": "para",
+                  "text": "Persistent symptoms are different. If dryness repeatedly affects comfort, vision, contact-lens use or daily activities, an eye examination can help identify the cause."
+            },
+            {
+                  "type": "heading",
+                  "text": "Mistakes to avoid when managing dry eye"
+            },
+            {
+                  "type": "table",
+                  "text": "",
+                  "head": [
+                        "Situation",
+                        "Possible approach"
+                  ],
+                  "rows": [
+                        [
+                              "Occasional mild dryness",
+                              "Environmental changes and lubricating drops"
                         ],
-                        "rows": [
-                              [
-                                    "Occasional mild dryness",
-                                    "Environmental changes and lubricating drops"
-                              ],
-                              [
-                                    "Screen-related symptoms",
-                                    "Regular breaks, blinking and appropriate lubrication"
-                              ],
-                              [
-                                    "Evaporative dry eye",
-                                    "Assessment and management of eyelid/meibomian gland problems"
-                              ],
-                              [
-                                    "Reduced tear production",
-                                    "Lubrication and, where appropriate, prescription treatment"
-                              ],
-                              [
-                                    "Persistent symptoms",
-                                    "Detailed ocular-surface and tear-film evaluation"
-                              ],
-                              [
-                                    "Selected patients with poor tear retention",
-                                    "Punctal plugs may be considered"
-                              ],
-                              [
-                                    "Dry eye associated with another eye condition",
-                                    "Treatment directed at the underlying condition"
+                        [
+                              "Screen-related symptoms",
+                              "Regular breaks, blinking and appropriate lubrication"
+                        ],
+                        [
+                              "Evaporative dry eye",
+                              "Assessment and management of eyelid/meibomian gland problems"
+                        ],
+                        [
+                              "Reduced tear production",
+                              "Lubrication and, where appropriate, prescription treatment"
+                        ],
+                        [
+                              "Persistent symptoms",
+                              "Detailed ocular-surface and tear-film evaluation"
+                        ],
+                        [
+                              "Selected patients with poor tear retention",
+                              "Punctal plugs may be considered"
+                        ],
+                        [
+                              "Dry eye associated with another eye condition",
+                              "Treatment directed at the underlying condition"
+                        ]
+                  ]
+            },
+            {
+                  "type": "para",
+                  "text": "One of the most common mistakes is assuming that every irritated eye needs the same treatment."
+            },
+            {
+                  "type": "para",
+                  "text": "Another is repeatedly buying different eye drops without investigating why the symptoms keep returning."
+            },
+            {
+                  "type": "para",
+                  "text": "Contact-lens users may also continue wearing lenses despite persistent discomfort."
+            },
+            {
+                  "type": "para",
+                  "text": "Some people overlook their environment. Direct air from an air conditioner or fan can make symptoms worse, particularly in someone already prone to tear evaporation."
+            },
+            {
+                  "type": "para",
+                  "text": "Self-medicating with steroid eye drops is another mistake to avoid. These medicines have legitimate uses, but they need appropriate ophthalmic supervision."
+            },
+            {
+                  "type": "para",
+                  "text": "Perhaps the biggest mistake is ignoring persistent symptoms simply because dry eye is common."
+            },
+            {
+                  "type": "para",
+                  "text": "Common does not mean identical."
+            },
+            {
+                  "type": "heading",
+                  "text": "How can you manage dry eye over the long term?"
+            },
+            {
+                  "type": "para",
+                  "text": "A practical long-term approach starts with understanding the underlying cause."
+            },
+            {
+                  "type": "heading",
+                  "text": "Keep track of your triggers"
+            },
+            {
+                  "type": "para",
+                  "text": "Notice whether symptoms are worse:"
+            },
+            {
+                  "type": "item",
+                  "text": "During computer work"
+            },
+            {
+                  "type": "item",
+                  "text": "In air-conditioned rooms"
+            },
+            {
+                  "type": "item",
+                  "text": "Outdoors in wind or dust"
+            },
+            {
+                  "type": "item",
+                  "text": "While wearing contact lenses"
+            },
+            {
+                  "type": "item",
+                  "text": "At particular times of day"
+            },
+            {
+                  "type": "para",
+                  "text": "This information can be useful during an eye consultation."
+            },
+            {
+                  "type": "heading",
+                  "text": "Follow your treatment consistently"
+            },
+            {
+                  "type": "para",
+                  "text": "If your ophthalmologist recommends regular lubrication or another treatment, use it according to the prescribed instructions."
+            },
+            {
+                  "type": "heading",
+                  "text": "Take care of your screen habits"
+            },
+            {
+                  "type": "para",
+                  "text": "Break up long periods of uninterrupted screen viewing and remember to blink normally."
+            },
+            {
+                  "type": "heading",
+                  "text": "Review contact-lens use"
+            },
+            {
+                  "type": "para",
+                  "text": "Persistent discomfort while wearing lenses deserves professional assessment."
+            },
+            {
+                  "type": "heading",
+                  "text": "Do not ignore changing symptoms"
+            },
+            {
+                  "type": "para",
+                  "text": "If your symptoms change significantly or your vision becomes suddenly worse, do not simply assume that the dry eye has become more severe."
+            },
+            {
+                  "type": "para",
+                  "text": "A different eye problem may need to be ruled out."
+            },
+            {
+                  "type": "heading",
+                  "text": "When does dry eye need a corneal assessment?"
+            },
+            {
+                  "type": "para",
+                  "text": "Persistent dry-eye symptoms sometimes need a closer look at the cornea and ocular surface."
+            },
+            {
+                  "type": "para",
+                  "text": "This may be particularly relevant when a person has:"
+            },
+            {
+                  "type": "item",
+                  "text": "Persistent visual fluctuation"
+            },
+            {
+                  "type": "item",
+                  "text": "Significant ocular discomfort"
+            },
+            {
+                  "type": "item",
+                  "text": "Difficulty tolerating contact lenses"
+            },
+            {
+                  "type": "item",
+                  "text": "Ongoing ocular-surface irritation"
+            },
+            {
+                  "type": "item",
+                  "text": "Symptoms that do not respond as expected to basic treatment"
+            },
+            {
+                  "type": "item",
+                  "text": "Another known or suspected corneal condition"
+            },
+            {
+                  "type": "para",
+                  "text": "The cornea is central to clear vision, so persistent surface problems should be evaluated carefully."
+            },
+            {
+                  "type": "para",
+                  "text": "Mungale Eye Hospital's documented ophthalmic services include corneal evaluation and treatment, along with areas such as corneal infections, keratoconus, corneal collagen cross-linking, scleral lenses and punctal plug insertion."
+            },
+            {
+                  "type": "heading",
+                  "text": "Choosing an eye Hospital for dry eye treatment"
+            },
+            {
+                  "type": "para",
+                  "text": "If dry-eye symptoms have become persistent, the useful question is not simply whether a clinic can prescribe artificial tears."
+            },
+            {
+                  "type": "para",
+                  "text": "A proper evaluation should consider the whole ocular surface."
+            },
+            {
+                  "type": "para",
+                  "text": "This may include:"
+            },
+            {
+                  "type": "item",
+                  "text": "Your symptoms and when they occur"
+            },
+            {
+                  "type": "item",
+                  "text": "Previous eye problems"
+            },
+            {
+                  "type": "item",
+                  "text": "Medicines you take"
+            },
+            {
+                  "type": "item",
+                  "text": "Contact-lens use"
+            },
+            {
+                  "type": "item",
+                  "text": "Screen habits"
+            },
+            {
+                  "type": "item",
+                  "text": "Environmental exposure"
+            },
+            {
+                  "type": "item",
+                  "text": "Tear-film behaviour"
+            },
+            {
+                  "type": "item",
+                  "text": "Tear production"
+            },
+            {
+                  "type": "item",
+                  "text": "Eyelid and meibomian gland function"
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal health"
+            },
+            {
+                  "type": "item",
+                  "text": "Other conditions that could produce similar symptoms"
+            },
+            {
+                  "type": "para",
+                  "text": "Treatment can then be matched to the findings."
+            },
+            {
+                  "type": "para",
+                  "text": "Mungale Eye Hospital in Vadodara provides ophthalmic care across cornea, glaucoma, cataract and general eye-care services. Its documented corneal capabilities include evaluation and treatment of ocular-surface and corneal conditions."
+            },
+            {
+                  "type": "heading",
+                  "text": "Key takeaways"
+            },
+            {
+                  "type": "item",
+                  "text": "Dry eye disease affects the tear film and surface of the eye."
+            },
+            {
+                  "type": "item",
+                  "text": "It can occur because of inadequate tear production, excessive evaporation or both."
+            },
+            {
+                  "type": "item",
+                  "text": "Screen use can contribute, particularly when blinking becomes less frequent."
+            },
+            {
+                  "type": "item",
+                  "text": "Air conditioning, fans, wind, dust and contact lenses may aggravate symptoms."
+            },
+            {
+                  "type": "item",
+                  "text": "Burning, grittiness, redness, watering and fluctuating vision are common symptoms."
+            },
+            {
+                  "type": "item",
+                  "text": "Watery eyes do not necessarily rule out dry eye."
+            },
+            {
+                  "type": "item",
+                  "text": "Diagnosis may include assessment of the tear film, ocular surface, tear production and meibomian glands."
+            },
+            {
+                  "type": "item",
+                  "text": "Treatment depends on the underlying cause."
+            },
+            {
+                  "type": "item",
+                  "text": "Artificial tears, lifestyle changes, prescription treatment and punctal plugs may all have a role in selected patients."
+            },
+            {
+                  "type": "item",
+                  "text": "Persistent or recurrent symptoms should be evaluated rather than repeatedly self-treated."
+            },
+            {
+                  "type": "item",
+                  "text": "Sudden vision loss, severe eye pain or significant eye injury require prompt medical attention."
+            },
+            {
+                  "type": "item",
+                  "text": "Some people need long-term dry-eye management rather than a one-time treatment."
+            },
+            {
+                  "type": "heading",
+                  "text": "Final thoughts"
+            },
+            {
+                  "type": "para",
+                  "text": "Dry eye can be surprisingly disruptive."
+            },
+            {
+                  "type": "para",
+                  "text": "For one person, it may be a little irritation after a long day at the computer. For another, it can mean persistent burning, difficulty wearing contact lenses or vision that repeatedly goes in and out of focus."
+            },
+            {
+                  "type": "para",
+                  "text": "The symptoms may look similar, but the reasons behind them can be quite different."
+            },
+            {
+                  "type": "para",
+                  "text": "That is why identifying the cause matters. A proper examination can show whether the main issue is tear production, rapid evaporation, meibomian gland dysfunction, the ocular surface or another eye condition altogether."
+            },
+            {
+                  "type": "para",
+                  "text": "If your dry-eye symptoms keep returning or are affecting your vision and everyday activities, consider having your eyes examined by a qualified ophthalmologist."
+            },
+            {
+                  "type": "para",
+                  "text": "Medical note: This article is intended for general education and does not replace an individual eye examination. Dry-eye symptoms can overlap with other eye conditions. Treatment, including prescription eye drops and procedures such as punctal plug insertion, should be recommended according to the patient's examination findings."
+            },
+            {
+                  "type": "faq",
+                  "text": "Frequently asked questions",
+                  "items": [
+                        {
+                              "q": "What is the main cause of dry eye disease?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Dry eye can result from insufficient tear production, excessive tear evaporation or a combination of both. Screen use, reduced blinking, contact lenses, dry environments, eyelid gland problems, certain medicines and some systemic conditions can contribute. The underlying cause is best determined through an eye examination rather than from symptoms alone."
+                                    }
                               ]
-                        ]
-                  },
-                  {
-                        "type": "para",
-                        "text": "One of the most common mistakes is assuming that every irritated eye needs the same treatment."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Another is repeatedly buying different eye drops without investigating why the symptoms keep returning."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Contact-lens users may also continue wearing lenses despite persistent discomfort."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Some people overlook their environment. Direct air from an air conditioner or fan can make symptoms worse, particularly in someone already prone to tear evaporation."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Self-medicating with steroid eye drops is another mistake to avoid. These medicines have legitimate uses, but they need appropriate ophthalmic supervision."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Perhaps the biggest mistake is ignoring persistent symptoms simply because dry eye is common."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Common does not mean identical."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "How can you manage dry eye over the long term?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "A practical long-term approach starts with understanding the underlying cause."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Keep track of your triggers"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Notice whether symptoms are worse:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "During computer work"
-                  },
-                  {
-                        "type": "item",
-                        "text": "In air-conditioned rooms"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Outdoors in wind or dust"
-                  },
-                  {
-                        "type": "item",
-                        "text": "While wearing contact lenses"
-                  },
-                  {
-                        "type": "item",
-                        "text": "At particular times of day"
-                  },
-                  {
-                        "type": "para",
-                        "text": "This information can be useful during an eye consultation."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Follow your treatment consistently"
-                  },
-                  {
-                        "type": "para",
-                        "text": "If your ophthalmologist recommends regular lubrication or another treatment, use it according to the prescribed instructions."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Take care of your screen habits"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Break up long periods of uninterrupted screen viewing and remember to blink normally."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Review contact-lens use"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Persistent discomfort while wearing lenses deserves professional assessment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Do not ignore changing symptoms"
-                  },
-                  {
-                        "type": "para",
-                        "text": "If your symptoms change significantly or your vision becomes suddenly worse, do not simply assume that the dry eye has become more severe."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A different eye problem may need to be ruled out."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "When does dry eye need a corneal assessment?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Persistent dry-eye symptoms sometimes need a closer look at the cornea and ocular surface."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This may be particularly relevant when a person has:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Persistent visual fluctuation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Significant ocular discomfort"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Difficulty tolerating contact lenses"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Ongoing ocular-surface irritation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Symptoms that do not respond as expected to basic treatment"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Another known or suspected corneal condition"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The cornea is central to clear vision, so persistent surface problems should be evaluated carefully."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Mungale Eye Hospital's documented ophthalmic services include corneal evaluation and treatment, along with areas such as corneal infections, keratoconus, corneal collagen cross-linking, scleral lenses and punctal plug insertion."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Choosing an eye Hospital for dry eye treatment"
-                  },
-                  {
-                        "type": "para",
-                        "text": "If dry-eye symptoms have become persistent, the useful question is not simply whether a clinic can prescribe artificial tears."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A proper evaluation should consider the whole ocular surface."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This may include:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Your symptoms and when they occur"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Previous eye problems"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Medicines you take"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Contact-lens use"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Screen habits"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Environmental exposure"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Tear-film behaviour"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Tear production"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Eyelid and meibomian gland function"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal health"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Other conditions that could produce similar symptoms"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Treatment can then be matched to the findings."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Mungale Eye Hospital in Vadodara provides ophthalmic care across cornea, glaucoma, cataract and general eye-care services. Its documented corneal capabilities include evaluation and treatment of ocular-surface and corneal conditions."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Key takeaways"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Dry eye disease affects the tear film and surface of the eye."
-                  },
-                  {
-                        "type": "item",
-                        "text": "It can occur because of inadequate tear production, excessive evaporation or both."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Screen use can contribute, particularly when blinking becomes less frequent."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Air conditioning, fans, wind, dust and contact lenses may aggravate symptoms."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Burning, grittiness, redness, watering and fluctuating vision are common symptoms."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Watery eyes do not necessarily rule out dry eye."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Diagnosis may include assessment of the tear film, ocular surface, tear production and meibomian glands."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Treatment depends on the underlying cause."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Artificial tears, lifestyle changes, prescription treatment and punctal plugs may all have a role in selected patients."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Persistent or recurrent symptoms should be evaluated rather than repeatedly self-treated."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Sudden vision loss, severe eye pain or significant eye injury require prompt medical attention."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Some people need long-term dry-eye management rather than a one-time treatment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Final thoughts"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Dry eye can be surprisingly disruptive."
-                  },
-                  {
-                        "type": "para",
-                        "text": "For one person, it may be a little irritation after a long day at the computer. For another, it can mean persistent burning, difficulty wearing contact lenses or vision that repeatedly goes in and out of focus."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The symptoms may look similar, but the reasons behind them can be quite different."
-                  },
-                  {
-                        "type": "para",
-                        "text": "That is why identifying the cause matters. A proper examination can show whether the main issue is tear production, rapid evaporation, meibomian gland dysfunction, the ocular surface or another eye condition altogether."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If your dry-eye symptoms keep returning or are affecting your vision and everyday activities, consider having your eyes examined by a qualified ophthalmologist."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Medical note: This article is intended for general education and does not replace an individual eye examination. Dry-eye symptoms can overlap with other eye conditions. Treatment, including prescription eye drops and procedures such as punctal plug insertion, should be recommended according to the patient's examination findings."
-                  },
-                  {
-                        "type": "faq",
-                        "text": "Frequently asked questions",
-                        "items": [
-                              {
-                                    "q": "What is the main cause of dry eye disease?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Dry eye can result from insufficient tear production, excessive tear evaporation or a combination of both. Screen use, reduced blinking, contact lenses, dry environments, eyelid gland problems, certain medicines and some systemic conditions can contribute. The underlying cause is best determined through an eye examination rather than from symptoms alone."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "Can dry eye cause blurry vision?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Yes. An unstable tear film can temporarily affect the smooth optical surface of the cornea, resulting in fluctuating or blurred vision. Some people notice that their vision becomes clearer after blinking. Persistent or sudden changes in vision should not automatically be attributed to dry eye and should be assessed by an ophthalmologist."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "Can dry eye be cured permanently?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "That depends on the cause. Some people improve considerably after an environmental trigger or contributing factor is addressed. Other forms of dry eye are chronic and need ongoing management. The aim is to identify the cause, control symptoms and maintain a healthy ocular surface rather than assuming that every case can be permanently eliminated."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "How is dry eye diagnosed?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Diagnosis usually involves a discussion of symptoms and medical history followed by an examination of the ocular surface and tear film. Depending on the patient's symptoms, an ophthalmologist may assess tear production, tear-film stability, the cornea, conjunctiva and meibomian glands. More than one assessment may be needed."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "Do punctal plugs help with dry eye?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Punctal plugs can help selected patients by reducing drainage of tears from the eye surface. This allows tears to remain available for longer. They are not appropriate for every type of dry eye, so an ophthalmologist needs to assess the underlying tear-film problem before recommending them."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "Does screen time cause dry eyes?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Prolonged screen use can contribute to dry-eye symptoms because people often blink less while concentrating. The effect varies between individuals. There is no universal number of screen hours that causes dry eye. Taking regular breaks and consciously blinking can help, but persistent symptoms may require an eye examination."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "Can I use artificial tears every day?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Artificial tears are commonly used to relieve dry-eye symptoms, and some people use them regularly. However, the appropriate product and frequency vary. If you need drops very frequently or continue to have significant symptoms despite using them, an ophthalmologist can assess whether another cause needs treatment."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "When should I see an ophthalmologist for dry eye?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Arrange an eye examination if dryness keeps returning, interferes with work or reading, makes contact lenses uncomfortable, causes recurrent blurred vision or does not improve with basic measures. Sudden vision loss, severe eye pain, significant trauma or other acute visual changes require prompt medical assessment."
-                                          }
-                                    ]
-                              }
-                        ]
-                  }
-            ]
-      },
+                        },
+                        {
+                              "q": "Can dry eye cause blurry vision?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Yes. An unstable tear film can temporarily affect the smooth optical surface of the cornea, resulting in fluctuating or blurred vision. Some people notice that their vision becomes clearer after blinking. Persistent or sudden changes in vision should not automatically be attributed to dry eye and should be assessed by an ophthalmologist."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "Can dry eye be cured permanently?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "That depends on the cause. Some people improve considerably after an environmental trigger or contributing factor is addressed. Other forms of dry eye are chronic and need ongoing management. The aim is to identify the cause, control symptoms and maintain a healthy ocular surface rather than assuming that every case can be permanently eliminated."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "How is dry eye diagnosed?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Diagnosis usually involves a discussion of symptoms and medical history followed by an examination of the ocular surface and tear film. Depending on the patient's symptoms, an ophthalmologist may assess tear production, tear-film stability, the cornea, conjunctiva and meibomian glands. More than one assessment may be needed."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "Do punctal plugs help with dry eye?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Punctal plugs can help selected patients by reducing drainage of tears from the eye surface. This allows tears to remain available for longer. They are not appropriate for every type of dry eye, so an ophthalmologist needs to assess the underlying tear-film problem before recommending them."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "Does screen time cause dry eyes?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Prolonged screen use can contribute to dry-eye symptoms because people often blink less while concentrating. The effect varies between individuals. There is no universal number of screen hours that causes dry eye. Taking regular breaks and consciously blinking can help, but persistent symptoms may require an eye examination."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "Can I use artificial tears every day?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Artificial tears are commonly used to relieve dry-eye symptoms, and some people use them regularly. However, the appropriate product and frequency vary. If you need drops very frequently or continue to have significant symptoms despite using them, an ophthalmologist can assess whether another cause needs treatment."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "When should I see an ophthalmologist for dry eye?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Arrange an eye examination if dryness keeps returning, interferes with work or reading, makes contact lenses uncomfortable, causes recurrent blurred vision or does not improve with basic measures. Sudden vision loss, severe eye pain, significant trauma or other acute visual changes require prompt medical assessment."
+                                    }
+                              ]
+                        }
+                  ]
+            }
+      ]
+},
       {
             "slug": "glaucoma-symptoms-causes-treatment",
             "title": "Glaucoma: Symptoms, Causes, Eye Pressure Tests & Treatment",
@@ -11040,1310 +11078,1302 @@ export const blogBodies: BlogBody[] = [
             ]
       },
       {
-            "slug": "corneal-ulcer-keratitis-symptoms-treatment",
-            "title": "Corneal Ulcer & Keratitis: Symptoms & Treatment",
-            "url": "/blog/corneal-ulcer-keratitis-symptoms-treatment/",
-            "blocks": [
-                  {
-                        "type": "para",
-                        "text": "A corneal ulcer is an open defect on the cornea, usually associated with infection and inflammation. Keratitis is a broader term for inflammation of the cornea and can have infectious or non-infectious causes. Both conditions can cause pain, redness, light sensitivity and blurred vision."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A painful red eye should not automatically be assumed to be conjunctivitis. If vision has become blurred, light is uncomfortable, or a white or grey spot has appeared on the cornea, an ophthalmologist should examine the eye promptly. This is especially important for people who wear contact lenses."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Quick answer"
-                  },
-                  {
-                        "type": "para",
-                        "text": "A corneal ulcer is a defect in the surface of the cornea that is commonly caused by infection. Keratitis means inflammation of the cornea and may be caused by bacteria, fungi, viruses, Acanthamoeba, injury or other conditions affecting the eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The symptoms can look similar at first. Pain, redness, excessive watering, sensitivity to light and blurred vision are common. Some patients also notice discharge or a small white spot on the cornea."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Treatment depends on the underlying cause. Bacterial, fungal, viral and Acanthamoeba infections are treated differently, which is why using leftover eye drops or someone else's medication can be risky."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If there is significant pain, reduced vision, marked light sensitivity or a visible spot on the cornea, arrange an urgent eye examination rather than waiting for the symptoms to settle on their own."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What is a corneal ulcer?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The cornea is the transparent layer covering the front of the eye. It allows light to enter the eye and plays a major role in focusing that light."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A corneal ulcer develops when part of the corneal surface breaks down and an area of tissue becomes inflamed or infected. The ulcer may be small or extensive, and it may affect only the surface or extend deeper into the cornea."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The appearance of an ulcer can vary. Some are visible as a white or grey spot, while others are easier to detect with a slit-lamp examination."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Because the cornea is directly involved in vision, inflammation or scarring in the wrong location can affect visual clarity."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What is keratitis?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Keratitis simply means inflammation of the cornea."
-                  },
-                  {
-                        "type": "para",
-                        "text": "It is not one single disease. There are several possible causes."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Infectious keratitis can be caused by microorganisms such as:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Bacteria"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Fungi"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Viruses"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Acanthamoeba"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Keratitis can also occur without an active infection. Trauma, severe ocular-surface problems, contact lens-related irritation and certain inflammatory conditions can all contribute to corneal inflammation."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A corneal ulcer is therefore closely related to keratitis, but the two terms do not mean exactly the same thing."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What is the difference between a corneal ulcer and keratitis?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The simplest way to remember the distinction is that keratitis describes inflammation, while a corneal ulcer describes a defect or loss of corneal tissue associated with inflammation."
-                  },
-                  {
-                        "type": "table",
-                        "text": "",
-                        "head": [
-                              "Condition",
-                              "Meaning",
-                              "What patients may notice"
+      "slug": "corneal-ulcer-keratitis-symptoms-treatment",
+      "title": "Corneal Ulcer & Keratitis: Symptoms & Treatment",
+      "url": "/blog/corneal-ulcer-keratitis-symptoms-treatment/",
+      "blocks": [
+            {
+                  "type": "para",
+                  "text": "A corneal ulcer is an open defect on the cornea, usually associated with infection and inflammation. Keratitis is a broader term for inflammation of the cornea and can have infectious or non-infectious causes. Both conditions can cause pain, redness, light sensitivity and blurred vision."
+            },
+            {
+                  "type": "para",
+                  "text": "A painful red eye should not automatically be assumed to be conjunctivitis. If vision has become blurred, light is uncomfortable, or a white or grey spot has appeared on the cornea, an ophthalmologist should examine the eye promptly. This is especially important for people who wear contact lenses."
+            },
+            {
+                  "type": "heading",
+                  "text": "Quick answer"
+            },
+            {
+                  "type": "para",
+                  "text": "A corneal ulcer is a defect in the surface of the cornea that is commonly caused by infection. Keratitis means inflammation of the cornea and may be caused by bacteria, fungi, viruses, Acanthamoeba, injury or other conditions affecting the eye."
+            },
+            {
+                  "type": "para",
+                  "text": "The symptoms can look similar at first. Pain, redness, excessive watering, sensitivity to light and blurred vision are common. Some patients also notice discharge or a small white spot on the cornea."
+            },
+            {
+                  "type": "para",
+                  "text": "Treatment depends on the underlying cause. Bacterial, fungal, viral and Acanthamoeba infections are treated differently, which is why using leftover eye drops or someone else's medication can be risky."
+            },
+            {
+                  "type": "para",
+                  "text": "If there is significant pain, reduced vision, marked light sensitivity or a visible spot on the cornea, arrange an urgent eye examination rather than waiting for the symptoms to settle on their own."
+            },
+            {
+                  "type": "heading",
+                  "text": "What is a corneal ulcer?"
+            },
+            {
+                  "type": "para",
+                  "text": "The cornea is the transparent layer covering the front of the eye. It allows light to enter the eye and plays a major role in focusing that light."
+            },
+            {
+                  "type": "para",
+                  "text": "A corneal ulcer develops when part of the corneal surface breaks down and an area of tissue becomes inflamed or infected. The ulcer may be small or extensive, and it may affect only the surface or extend deeper into the cornea."
+            },
+            {
+                  "type": "para",
+                  "text": "The appearance of an ulcer can vary. Some are visible as a white or grey spot, while others are easier to detect with a slit-lamp examination."
+            },
+            {
+                  "type": "para",
+                  "text": "Because the cornea is directly involved in vision, inflammation or scarring in the wrong location can affect visual clarity."
+            },
+            {
+                  "type": "heading",
+                  "text": "What is keratitis?"
+            },
+            {
+                  "type": "para",
+                  "text": "Keratitis simply means inflammation of the cornea."
+            },
+            {
+                  "type": "para",
+                  "text": "It is not one single disease. There are several possible causes."
+            },
+            {
+                  "type": "para",
+                  "text": "Infectious keratitis can be caused by microorganisms such as:"
+            },
+            {
+                  "type": "item",
+                  "text": "Bacteria"
+            },
+            {
+                  "type": "item",
+                  "text": "Fungi"
+            },
+            {
+                  "type": "item",
+                  "text": "Viruses"
+            },
+            {
+                  "type": "item",
+                  "text": "Acanthamoeba"
+            },
+            {
+                  "type": "para",
+                  "text": "Keratitis can also occur without an active infection. Trauma, severe ocular-surface problems, contact lens-related irritation and certain inflammatory conditions can all contribute to corneal inflammation."
+            },
+            {
+                  "type": "para",
+                  "text": "A corneal ulcer is therefore closely related to keratitis, but the two terms do not mean exactly the same thing."
+            },
+            {
+                  "type": "heading",
+                  "text": "What is the difference between a corneal ulcer and keratitis?"
+            },
+            {
+                  "type": "para",
+                  "text": "The simplest way to remember the distinction is that keratitis describes inflammation, while a corneal ulcer describes a defect or loss of corneal tissue associated with inflammation."
+            },
+            {
+                  "type": "table",
+                  "text": "",
+                  "head": [
+                        "Condition",
+                        "Meaning",
+                        "What patients may notice"
+                  ],
+                  "rows": [
+                        [
+                              "Keratitis",
+                              "Inflammation of the cornea",
+                              "Pain, redness, watering, light sensitivity or blurred vision"
                         ],
-                        "rows": [
-                              [
-                                    "Keratitis",
-                                    "Inflammation of the cornea",
-                                    "Pain, redness, watering, light sensitivity or blurred vision"
-                              ],
-                              [
-                                    "Infectious keratitis",
-                                    "Corneal inflammation caused by a microorganism",
-                                    "Pain, redness, blurred vision and sometimes discharge"
-                              ],
-                              [
-                                    "Corneal ulcer",
-                                    "A corneal surface defect with inflammation and often infection",
-                                    "Pain, photophobia, blurred vision and sometimes a white or grey corneal spot"
-                              ],
-                              [
-                                    "Non-infectious keratitis",
-                                    "Corneal inflammation without an active microbial infection",
-                                    "Irritation, pain or visual symptoms depending on the cause"
-                              ]
-                        ]
-                  },
-                  {
-                        "type": "para",
-                        "text": "An examination is needed to tell these conditions apart. Symptoms alone are not enough to identify the organism responsible."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What causes corneal ulcers and keratitis?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no single cause."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The risk of infectious keratitis increases when the protective surface of the cornea is damaged or when microorganisms gain an opportunity to remain on the eye."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Bacterial keratitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Bacteria are a common cause of infectious corneal disease."
-                  },
-                  {
-                        "type": "para",
-                        "text": "It can occur after a corneal injury or in association with contact lens use. Problems with the ocular surface can also make infection more likely."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Bacterial infections may progress quickly, so a painful red eye with visual symptoms should be assessed rather than observed for several days."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Fungal keratitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Fungal keratitis has different risk factors and requires different treatment."
-                  },
-                  {
-                        "type": "para",
-                        "text": "It can occur after certain eye injuries, particularly when the eye has been exposed to plant material or soil. Other forms of corneal damage can also create an opportunity for fungal infection."
-                  },
-                  {
-                        "type": "para",
-                        "text": "An antibacterial eye drop cannot treat a fungal infection. Correctly identifying the cause is therefore important."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Viral keratitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Viruses can cause inflammation of the cornea. Herpes simplex virus is one recognised cause of viral keratitis."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Viral keratitis may recur in some patients because the virus can remain dormant in the body after an earlier infection."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The treatment depends on the clinical pattern and the particular virus involved."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Acanthamoeba keratitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Acanthamoeba is a microscopic organism found in environments such as water and soil."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Acanthamoeba keratitis is uncommon, but it is an important diagnosis to consider, particularly in contact lens users. Exposure to contaminated water can increase the risk."
-                  },
-                  {
-                        "type": "para",
-                        "text": "It can be difficult to distinguish from other forms of keratitis during the early stages, which is one reason specialist examination matters."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Non-infectious keratitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Not every inflamed cornea has an infection."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Other possible causes include:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Eye trauma"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Severe dry eye or ocular-surface disease"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Chemical exposure"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Certain inflammatory disorders"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Problems with eyelid closure"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Contact lens-related corneal problems"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The treatment is very different when there is no active infection, so identifying the underlying problem is the first step."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Can contact lenses cause a corneal ulcer?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Yes. Contact lens wear is an important risk factor for infectious keratitis."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The risk is influenced not simply by wearing lenses, but by how they are worn and cared for."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Problems that can increase risk include:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Sleeping in contact lenses when overnight wear has not been prescribed"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Wearing lenses for longer than recommended"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Poor hand hygiene"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Reusing old lens solution"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Inadequately cleaning the lens case"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Allowing contact lenses to come into contact with tap water"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Swimming while wearing lenses"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Continuing to wear lenses despite redness or pain"
-                  },
-                  {
-                        "type": "para",
-                        "text": "A contact lens wearer who develops eye pain, increasing redness, light sensitivity or blurred vision should remove the lens and arrange an eye examination."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Putting a fresh lens into the eye does not solve the underlying problem."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What are the symptoms of a corneal ulcer?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The symptoms can vary according to the cause and severity."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Common symptoms include:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Eye pain"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Redness"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Excessive watering"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Sensitivity to light"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Blurred vision"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Reduced vision"
-                  },
-                  {
-                        "type": "item",
-                        "text": "A gritty or foreign-body sensation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Burning or irritation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Eye discharge"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Difficulty opening the eye because of discomfort"
-                  },
-                  {
-                        "type": "item",
-                        "text": "A white or grey spot on the cornea"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Pain and light sensitivity can be particularly noticeable when the cornea is involved."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A visible spot is not present in every case, so a person should not use the absence of a white spot as reassurance."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Why is my eye red and painful?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "There are many reasons for a red eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Conjunctivitis, dry eye, allergies and minor irritation are common causes. But a painful red eye can also occur with corneal disease, uveitis, glaucoma, trauma and other conditions that require medical attention."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The combination of pain, sensitivity to light and reduced or blurred vision deserves particular attention."
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no reliable way to determine the cause simply by looking at the eye in a mirror."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "When does a red or painful eye need urgent care?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "A painful eye with visual symptoms should be assessed promptly."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Seek same-day ophthalmic care if you have:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Significant or worsening eye pain"
-                  },
-                  {
-                        "type": "item",
-                        "text": "New blurred or reduced vision"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Strong sensitivity to light"
-                  },
-                  {
-                        "type": "item",
-                        "text": "A white, grey or cloudy area on the cornea"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Increasing redness accompanied by pain"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Unusual or pus-like discharge"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Symptoms after an eye injury"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Symptoms that started while wearing contact lenses"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Rapidly worsening symptoms"
-                  },
-                  {
-                        "type": "para",
-                        "text": "A chemical injury, penetrating eye injury or sudden major loss of vision requires immediate medical attention."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What should you do before seeing an eye doctor?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "If you think you may have a corneal infection, there are a few sensible precautions."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Remove contact lenses if you are wearing them. Do not put them back in."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Avoid rubbing the eye, even if it feels irritated."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Do not use another person's eye drops. Also avoid using an old prescription simply because the symptoms seem similar to a previous eye problem."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Steroid-containing eye drops deserve particular caution. They can be useful in selected situations, but they are not appropriate for every red or infected eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If a chemical has entered the eye, begin flushing the eye with clean running water or sterile saline immediately and seek emergency medical care."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "How is a corneal ulcer diagnosed?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The ophthalmologist will first ask about the symptoms and circumstances surrounding them."
-                  },
-                  {
-                        "type": "para",
-                        "text": "This may include questions about:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Contact lens use"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Recent injuries"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Exposure to dust, soil or plant material"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Swimming or water exposure"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Previous eye infections"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Previous corneal problems"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Recent eye surgery"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Eye drops already being used"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The speed at which symptoms have changed"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The examination then helps determine whether the cornea is involved and how extensive the problem is."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Slit-lamp examination"
-                  },
-                  {
-                        "type": "para",
-                        "text": "A slit lamp is a specialised microscope used by ophthalmologists to examine the front of the eye in detail."
-                  },
-                  {
-                        "type": "para",
-                        "text": "It allows the doctor to look closely at the cornea and assess:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The surface of the cornea"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The location of an ulcer or epithelial defect"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal inflammation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The depth and extent of corneal involvement"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The surrounding eye structures"
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Fluorescein staining"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Fluorescein is a diagnostic dye used to highlight damage to the corneal surface."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The dye makes certain surface defects easier to see during examination. This can help the ophthalmologist identify areas that might not be obvious under ordinary room lighting."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Corneal scraping and microbiology"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Some cases require a sample from the affected cornea."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A corneal scraping may be examined in the laboratory to look for evidence of an infectious organism. Depending on the situation, testing may include microscopy or culture."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Microbiological testing can be particularly useful when the ulcer is severe, unusual, does not respond as expected or when identifying the organism will influence treatment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "How is a corneal ulcer treated?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Treatment is based on what is causing the corneal problem."
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no universal eye drop for every corneal ulcer."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The ophthalmologist considers the appearance of the cornea, the severity of the infection, the patient's history and, when necessary, laboratory findings."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Treatment for bacterial keratitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Bacterial infections are treated with appropriate antimicrobial medication."
-                  },
-                  {
-                        "type": "para",
-                        "text": "In more significant infections, medication may initially need to be used very frequently. Follow-up examinations allow the ophthalmologist to see whether the cornea is responding."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The medication can be changed if the clinical picture or laboratory results suggest another organism."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Treatment for fungal keratitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Fungal keratitis requires antifungal treatment."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Treatment can be prolonged and needs close monitoring. The choice of medication depends on the suspected or confirmed organism and the clinical response."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Treatment for viral keratitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Viral keratitis may be treated with antiviral medication when indicated."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The exact approach depends on the type of viral infection and the pattern of corneal involvement."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Treatment for Acanthamoeba keratitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Acanthamoeba requires specific treatment aimed at the organism."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Because the condition can be difficult to diagnose and may require prolonged treatment, follow-up is particularly important."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What about pain and inflammation?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Additional medication may sometimes be prescribed to control discomfort or manage inflammation."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The choice should be made after examining the eye. Treating inflammation without first considering infection can sometimes make a corneal infection worse."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Why should you avoid self-medicating with steroid eye drops?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Steroid eye drops reduce inflammation. That sounds helpful when an eye is red, but inflammation is not always the main problem."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If an infection is present, suppressing the inflammatory response at the wrong stage can allow certain infections to worsen or make the clinical picture harder to interpret."
-                  },
-                  {
-                        "type": "para",
-                        "text": "That is why a steroid-containing eye drop should not be started independently for an unexplained painful red eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "There are situations in which an ophthalmologist may deliberately use a steroid as part of treatment. The decision depends on the diagnosis, the stage of infection and the response to antimicrobial treatment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Does every corneal ulcer need surgery?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "No."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Many corneal infections are treated medically with appropriate medication and close follow-up."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Surgery becomes a consideration when the cornea has suffered significant structural damage or when medical treatment is not enough."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Depending on the situation, treatment may involve procedures to support the cornea or, in severe cases, corneal transplantation."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Possible reasons for surgical treatment include:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Severe corneal thinning"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal perforation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Significant tissue damage"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Infection that is not responding adequately to medical treatment"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Dense corneal scarring affecting vision after the infection has been controlled"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The type of procedure depends on how much of the cornea has been affected."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Mungale Eye Hospital's corneal services include treatment of corneal infections and other corneal disorders, with procedures including amniotic membrane grafting and corneal transplantation techniques such as DALK, DSEK and DMEK."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "How long does a corneal ulcer take to heal?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no reliable one-size-fits-all healing time."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A small bacterial infection that responds well to treatment may behave very differently from fungal or Acanthamoeba keratitis."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Healing depends on factors such as:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The organism causing the infection"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The size and depth of the ulcer"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Its location on the cornea"
-                  },
-                  {
-                        "type": "item",
-                        "text": "How early treatment began"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Response to medication"
-                  },
-                  {
-                        "type": "item",
-                        "text": "The health of the ocular surface"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Whether thinning or scarring has developed"
-                  },
-                  {
-                        "type": "item",
-                        "text": "How closely the treatment and follow-up plan can be followed"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Symptoms may improve before the cornea has completely recovered."
-                  },
-                  {
-                        "type": "para",
-                        "text": "That is why follow-up matters even when the eye starts feeling better."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The content calendar deliberately avoids giving patients a fixed healing promise because recovery varies between cases."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Can a corneal ulcer leave a scar?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Yes."
-                  },
-                  {
-                        "type": "para",
-                        "text": "When the cornea heals after significant inflammation or infection, scar tissue may remain."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The effect on vision depends largely on where the scar is located."
-                  },
-                  {
-                        "type": "para",
-                        "text": "A scar away from the centre of the cornea may have relatively little effect on vision. A scar close to the central visual axis can interfere more significantly with the passage of light and therefore affect clarity."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Not every corneal scar causes major visual problems. Its significance has to be assessed during an eye examination."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What happens if a corneal ulcer is not treated?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "An untreated corneal infection can become progressively more serious."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Possible complications include:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Persistent corneal inflammation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal scarring"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal thinning"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal perforation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Deeper spread of infection"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Long-term visual impairment"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Need for surgical treatment"
-                  },
-                  {
-                        "type": "para",
-                        "text": "The exact risk depends on the cause, severity and location of the infection."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The important point is not to assume that a painful red eye will necessarily settle without treatment."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The content strategy specifically identifies scarring, thinning, perforation and vision-related complications as key issues that the pillar should explain."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Corneal ulcer vs conjunctivitis"
-                  },
-                  {
-                        "type": "para",
-                        "text": "These conditions are often confused because both can cause a red eye."
-                  },
-                  {
-                        "type": "table",
-                        "text": "",
-                        "head": [
-                              "Feature",
-                              "Corneal ulcer / keratitis",
-                              "Conjunctivitis"
+                        [
+                              "Infectious keratitis",
+                              "Corneal inflammation caused by a microorganism",
+                              "Pain, redness, blurred vision and sometimes discharge"
                         ],
-                        "rows": [
-                              [
-                                    "Main area affected",
-                                    "Cornea",
-                                    "Conjunctiva"
-                              ],
-                              [
-                                    "Pain",
-                                    "Can be significant",
-                                    "Often milder"
-                              ],
-                              [
-                                    "Light sensitivity",
-                                    "Common with corneal involvement",
-                                    "Usually less prominent"
-                              ],
-                              [
-                                    "Vision",
-                                    "Can be reduced or blurred",
-                                    "Usually remains largely intact"
-                              ],
-                              [
-                                    "White spot on cornea",
-                                    "May occur",
-                                    "Not typical"
-                              ],
-                              [
-                                    "Urgency",
-                                    "Prompt assessment may be required",
-                                    "Depends on the cause and symptoms"
+                        [
+                              "Corneal ulcer",
+                              "A corneal surface defect with inflammation and often infection",
+                              "Pain, photophobia, blurred vision and sometimes a white or grey corneal spot"
+                        ],
+                        [
+                              "Non-infectious keratitis",
+                              "Corneal inflammation without an active microbial infection",
+                              "Irritation, pain or visual symptoms depending on the cause"
+                        ]
+                  ]
+            },
+            {
+                  "type": "para",
+                  "text": "An examination is needed to tell these conditions apart. Symptoms alone are not enough to identify the organism responsible."
+            },
+            {
+                  "type": "heading",
+                  "text": "What causes corneal ulcers and keratitis?"
+            },
+            {
+                  "type": "para",
+                  "text": "There is no single cause."
+            },
+            {
+                  "type": "para",
+                  "text": "The risk of infectious keratitis increases when the protective surface of the cornea is damaged or when microorganisms gain an opportunity to remain on the eye."
+            },
+            {
+                  "type": "heading",
+                  "text": "Bacterial keratitis"
+            },
+            {
+                  "type": "para",
+                  "text": "Bacteria are a common cause of infectious corneal disease."
+            },
+            {
+                  "type": "para",
+                  "text": "It can occur after a corneal injury or in association with contact lens use. Problems with the ocular surface can also make infection more likely."
+            },
+            {
+                  "type": "para",
+                  "text": "Bacterial infections may progress quickly, so a painful red eye with visual symptoms should be assessed rather than observed for several days."
+            },
+            {
+                  "type": "heading",
+                  "text": "Fungal keratitis"
+            },
+            {
+                  "type": "para",
+                  "text": "Fungal keratitis has different risk factors and requires different treatment."
+            },
+            {
+                  "type": "para",
+                  "text": "It can occur after certain eye injuries, particularly when the eye has been exposed to plant material or soil. Other forms of corneal damage can also create an opportunity for fungal infection."
+            },
+            {
+                  "type": "para",
+                  "text": "An antibacterial eye drop cannot treat a fungal infection. Correctly identifying the cause is therefore important."
+            },
+            {
+                  "type": "heading",
+                  "text": "Viral keratitis"
+            },
+            {
+                  "type": "para",
+                  "text": "Viruses can cause inflammation of the cornea. Herpes simplex virus is one recognised cause of viral keratitis."
+            },
+            {
+                  "type": "para",
+                  "text": "Viral keratitis may recur in some patients because the virus can remain dormant in the body after an earlier infection."
+            },
+            {
+                  "type": "para",
+                  "text": "The treatment depends on the clinical pattern and the particular virus involved."
+            },
+            {
+                  "type": "heading",
+                  "text": "Acanthamoeba keratitis"
+            },
+            {
+                  "type": "para",
+                  "text": "Acanthamoeba is a microscopic organism found in environments such as water and soil."
+            },
+            {
+                  "type": "para",
+                  "text": "Acanthamoeba keratitis is uncommon, but it is an important diagnosis to consider, particularly in contact lens users. Exposure to contaminated water can increase the risk."
+            },
+            {
+                  "type": "para",
+                  "text": "It can be difficult to distinguish from other forms of keratitis during the early stages, which is one reason specialist examination matters."
+            },
+            {
+                  "type": "heading",
+                  "text": "Non-infectious keratitis"
+            },
+            {
+                  "type": "para",
+                  "text": "Not every inflamed cornea has an infection."
+            },
+            {
+                  "type": "para",
+                  "text": "Other possible causes include:"
+            },
+            {
+                  "type": "item",
+                  "text": "Eye trauma"
+            },
+            {
+                  "type": "item",
+                  "text": "Severe dry eye or ocular-surface disease"
+            },
+            {
+                  "type": "item",
+                  "text": "Chemical exposure"
+            },
+            {
+                  "type": "item",
+                  "text": "Certain inflammatory disorders"
+            },
+            {
+                  "type": "item",
+                  "text": "Problems with eyelid closure"
+            },
+            {
+                  "type": "item",
+                  "text": "Contact lens-related corneal problems"
+            },
+            {
+                  "type": "para",
+                  "text": "The treatment is very different when there is no active infection, so identifying the underlying problem is the first step."
+            },
+            {
+                  "type": "heading",
+                  "text": "Can contact lenses cause a corneal ulcer?"
+            },
+            {
+                  "type": "para",
+                  "text": "Yes. Contact lens wear is an important risk factor for infectious keratitis."
+            },
+            {
+                  "type": "para",
+                  "text": "The risk is influenced not simply by wearing lenses, but by how they are worn and cared for."
+            },
+            {
+                  "type": "para",
+                  "text": "Problems that can increase risk include:"
+            },
+            {
+                  "type": "item",
+                  "text": "Sleeping in contact lenses when overnight wear has not been prescribed"
+            },
+            {
+                  "type": "item",
+                  "text": "Wearing lenses for longer than recommended"
+            },
+            {
+                  "type": "item",
+                  "text": "Poor hand hygiene"
+            },
+            {
+                  "type": "item",
+                  "text": "Reusing old lens solution"
+            },
+            {
+                  "type": "item",
+                  "text": "Inadequately cleaning the lens case"
+            },
+            {
+                  "type": "item",
+                  "text": "Allowing contact lenses to come into contact with tap water"
+            },
+            {
+                  "type": "item",
+                  "text": "Swimming while wearing lenses"
+            },
+            {
+                  "type": "item",
+                  "text": "Continuing to wear lenses despite redness or pain"
+            },
+            {
+                  "type": "para",
+                  "text": "A contact lens wearer who develops eye pain, increasing redness, light sensitivity or blurred vision should remove the lens and arrange an eye examination."
+            },
+            {
+                  "type": "para",
+                  "text": "Putting a fresh lens into the eye does not solve the underlying problem."
+            },
+            {
+                  "type": "heading",
+                  "text": "What are the symptoms of a corneal ulcer?"
+            },
+            {
+                  "type": "para",
+                  "text": "The symptoms can vary according to the cause and severity."
+            },
+            {
+                  "type": "para",
+                  "text": "Common symptoms include:"
+            },
+            {
+                  "type": "item",
+                  "text": "Eye pain"
+            },
+            {
+                  "type": "item",
+                  "text": "Redness"
+            },
+            {
+                  "type": "item",
+                  "text": "Excessive watering"
+            },
+            {
+                  "type": "item",
+                  "text": "Sensitivity to light"
+            },
+            {
+                  "type": "item",
+                  "text": "Blurred vision"
+            },
+            {
+                  "type": "item",
+                  "text": "Reduced vision"
+            },
+            {
+                  "type": "item",
+                  "text": "A gritty or foreign-body sensation"
+            },
+            {
+                  "type": "item",
+                  "text": "Burning or irritation"
+            },
+            {
+                  "type": "item",
+                  "text": "Eye discharge"
+            },
+            {
+                  "type": "item",
+                  "text": "Difficulty opening the eye because of discomfort"
+            },
+            {
+                  "type": "item",
+                  "text": "A white or grey spot on the cornea"
+            },
+            {
+                  "type": "para",
+                  "text": "Pain and light sensitivity can be particularly noticeable when the cornea is involved."
+            },
+            {
+                  "type": "para",
+                  "text": "A visible spot is not present in every case, so a person should not use the absence of a white spot as reassurance."
+            },
+            {
+                  "type": "heading",
+                  "text": "Why is my eye red and painful?"
+            },
+            {
+                  "type": "para",
+                  "text": "There are many reasons for a red eye."
+            },
+            {
+                  "type": "para",
+                  "text": "Conjunctivitis, dry eye, allergies and minor irritation are common causes. But a painful red eye can also occur with corneal disease, uveitis, glaucoma, trauma and other conditions that require medical attention."
+            },
+            {
+                  "type": "para",
+                  "text": "The combination of pain, sensitivity to light and reduced or blurred vision deserves particular attention."
+            },
+            {
+                  "type": "para",
+                  "text": "There is no reliable way to determine the cause simply by looking at the eye in a mirror."
+            },
+            {
+                  "type": "heading",
+                  "text": "When does a red or painful eye need urgent care?"
+            },
+            {
+                  "type": "para",
+                  "text": "A painful eye with visual symptoms should be assessed promptly."
+            },
+            {
+                  "type": "para",
+                  "text": "Seek same-day ophthalmic care if you have:"
+            },
+            {
+                  "type": "item",
+                  "text": "Significant or worsening eye pain"
+            },
+            {
+                  "type": "item",
+                  "text": "New blurred or reduced vision"
+            },
+            {
+                  "type": "item",
+                  "text": "Strong sensitivity to light"
+            },
+            {
+                  "type": "item",
+                  "text": "A white, grey or cloudy area on the cornea"
+            },
+            {
+                  "type": "item",
+                  "text": "Increasing redness accompanied by pain"
+            },
+            {
+                  "type": "item",
+                  "text": "Unusual or pus-like discharge"
+            },
+            {
+                  "type": "item",
+                  "text": "Symptoms after an eye injury"
+            },
+            {
+                  "type": "item",
+                  "text": "Symptoms that started while wearing contact lenses"
+            },
+            {
+                  "type": "item",
+                  "text": "Rapidly worsening symptoms"
+            },
+            {
+                  "type": "para",
+                  "text": "A chemical injury, penetrating eye injury or sudden major loss of vision requires immediate medical attention."
+            },
+            {
+                  "type": "heading",
+                  "text": "What should you do before seeing an eye doctor?"
+            },
+            {
+                  "type": "para",
+                  "text": "If you think you may have a corneal infection, there are a few sensible precautions."
+            },
+            {
+                  "type": "para",
+                  "text": "Remove contact lenses if you are wearing them. Do not put them back in."
+            },
+            {
+                  "type": "para",
+                  "text": "Avoid rubbing the eye, even if it feels irritated."
+            },
+            {
+                  "type": "para",
+                  "text": "Do not use another person's eye drops. Also avoid using an old prescription simply because the symptoms seem similar to a previous eye problem."
+            },
+            {
+                  "type": "para",
+                  "text": "Steroid-containing eye drops deserve particular caution. They can be useful in selected situations, but they are not appropriate for every red or infected eye."
+            },
+            {
+                  "type": "para",
+                  "text": "If a chemical has entered the eye, begin flushing the eye with clean running water or sterile saline immediately and seek emergency medical care."
+            },
+            {
+                  "type": "heading",
+                  "text": "How is a corneal ulcer diagnosed?"
+            },
+            {
+                  "type": "para",
+                  "text": "The ophthalmologist will first ask about the symptoms and circumstances surrounding them."
+            },
+            {
+                  "type": "para",
+                  "text": "This may include questions about:"
+            },
+            {
+                  "type": "item",
+                  "text": "Contact lens use"
+            },
+            {
+                  "type": "item",
+                  "text": "Recent injuries"
+            },
+            {
+                  "type": "item",
+                  "text": "Exposure to dust, soil or plant material"
+            },
+            {
+                  "type": "item",
+                  "text": "Swimming or water exposure"
+            },
+            {
+                  "type": "item",
+                  "text": "Previous eye infections"
+            },
+            {
+                  "type": "item",
+                  "text": "Previous corneal problems"
+            },
+            {
+                  "type": "item",
+                  "text": "Recent eye surgery"
+            },
+            {
+                  "type": "item",
+                  "text": "Eye drops already being used"
+            },
+            {
+                  "type": "item",
+                  "text": "The speed at which symptoms have changed"
+            },
+            {
+                  "type": "para",
+                  "text": "The examination then helps determine whether the cornea is involved and how extensive the problem is."
+            },
+            {
+                  "type": "heading",
+                  "text": "Slit-lamp examination"
+            },
+            {
+                  "type": "para",
+                  "text": "A slit lamp is a specialised microscope used by ophthalmologists to examine the front of the eye in detail."
+            },
+            {
+                  "type": "para",
+                  "text": "It allows the doctor to look closely at the cornea and assess:"
+            },
+            {
+                  "type": "item",
+                  "text": "The surface of the cornea"
+            },
+            {
+                  "type": "item",
+                  "text": "The location of an ulcer or epithelial defect"
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal inflammation"
+            },
+            {
+                  "type": "item",
+                  "text": "The depth and extent of corneal involvement"
+            },
+            {
+                  "type": "item",
+                  "text": "The surrounding eye structures"
+            },
+            {
+                  "type": "heading",
+                  "text": "Fluorescein staining"
+            },
+            {
+                  "type": "para",
+                  "text": "Fluorescein is a diagnostic dye used to highlight damage to the corneal surface."
+            },
+            {
+                  "type": "para",
+                  "text": "The dye makes certain surface defects easier to see during examination. This can help the ophthalmologist identify areas that might not be obvious under ordinary room lighting."
+            },
+            {
+                  "type": "heading",
+                  "text": "Corneal scraping and microbiology"
+            },
+            {
+                  "type": "para",
+                  "text": "Some cases require a sample from the affected cornea."
+            },
+            {
+                  "type": "para",
+                  "text": "A corneal scraping may be examined in the laboratory to look for evidence of an infectious organism. Depending on the situation, testing may include microscopy or culture."
+            },
+            {
+                  "type": "para",
+                  "text": "Microbiological testing can be particularly useful when the ulcer is severe, unusual, does not respond as expected or when identifying the organism will influence treatment."
+            },
+            {
+                  "type": "heading",
+                  "text": "How is a corneal ulcer treated?"
+            },
+            {
+                  "type": "para",
+                  "text": "Treatment is based on what is causing the corneal problem."
+            },
+            {
+                  "type": "para",
+                  "text": "There is no universal eye drop for every corneal ulcer."
+            },
+            {
+                  "type": "para",
+                  "text": "The ophthalmologist considers the appearance of the cornea, the severity of the infection, the patient's history and, when necessary, laboratory findings."
+            },
+            {
+                  "type": "heading",
+                  "text": "Treatment for bacterial keratitis"
+            },
+            {
+                  "type": "para",
+                  "text": "Bacterial infections are treated with appropriate antimicrobial medication."
+            },
+            {
+                  "type": "para",
+                  "text": "In more significant infections, medication may initially need to be used very frequently. Follow-up examinations allow the ophthalmologist to see whether the cornea is responding."
+            },
+            {
+                  "type": "para",
+                  "text": "The medication can be changed if the clinical picture or laboratory results suggest another organism."
+            },
+            {
+                  "type": "heading",
+                  "text": "Treatment for fungal keratitis"
+            },
+            {
+                  "type": "para",
+                  "text": "Fungal keratitis requires antifungal treatment."
+            },
+            {
+                  "type": "para",
+                  "text": "Treatment can be prolonged and needs close monitoring. The choice of medication depends on the suspected or confirmed organism and the clinical response."
+            },
+            {
+                  "type": "heading",
+                  "text": "Treatment for viral keratitis"
+            },
+            {
+                  "type": "para",
+                  "text": "Viral keratitis may be treated with antiviral medication when indicated."
+            },
+            {
+                  "type": "para",
+                  "text": "The exact approach depends on the type of viral infection and the pattern of corneal involvement."
+            },
+            {
+                  "type": "heading",
+                  "text": "Treatment for Acanthamoeba keratitis"
+            },
+            {
+                  "type": "para",
+                  "text": "Acanthamoeba requires specific treatment aimed at the organism."
+            },
+            {
+                  "type": "para",
+                  "text": "Because the condition can be difficult to diagnose and may require prolonged treatment, follow-up is particularly important."
+            },
+            {
+                  "type": "heading",
+                  "text": "What about pain and inflammation?"
+            },
+            {
+                  "type": "para",
+                  "text": "Additional medication may sometimes be prescribed to control discomfort or manage inflammation."
+            },
+            {
+                  "type": "para",
+                  "text": "The choice should be made after examining the eye. Treating inflammation without first considering infection can sometimes make a corneal infection worse."
+            },
+            {
+                  "type": "heading",
+                  "text": "Why should you avoid self-medicating with steroid eye drops?"
+            },
+            {
+                  "type": "para",
+                  "text": "Steroid eye drops reduce inflammation. That sounds helpful when an eye is red, but inflammation is not always the main problem."
+            },
+            {
+                  "type": "para",
+                  "text": "If an infection is present, suppressing the inflammatory response at the wrong stage can allow certain infections to worsen or make the clinical picture harder to interpret."
+            },
+            {
+                  "type": "para",
+                  "text": "That is why a steroid-containing eye drop should not be started independently for an unexplained painful red eye."
+            },
+            {
+                  "type": "para",
+                  "text": "There are situations in which an ophthalmologist may deliberately use a steroid as part of treatment. The decision depends on the diagnosis, the stage of infection and the response to antimicrobial treatment."
+            },
+            {
+                  "type": "heading",
+                  "text": "Does every corneal ulcer need surgery?"
+            },
+            {
+                  "type": "para",
+                  "text": "No."
+            },
+            {
+                  "type": "para",
+                  "text": "Many corneal infections are treated medically with appropriate medication and close follow-up."
+            },
+            {
+                  "type": "para",
+                  "text": "Surgery becomes a consideration when the cornea has suffered significant structural damage or when medical treatment is not enough."
+            },
+            {
+                  "type": "para",
+                  "text": "Depending on the situation, treatment may involve procedures to support the cornea or, in severe cases, corneal transplantation."
+            },
+            {
+                  "type": "para",
+                  "text": "Possible reasons for surgical treatment include:"
+            },
+            {
+                  "type": "item",
+                  "text": "Severe corneal thinning"
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal perforation"
+            },
+            {
+                  "type": "item",
+                  "text": "Significant tissue damage"
+            },
+            {
+                  "type": "item",
+                  "text": "Infection that is not responding adequately to medical treatment"
+            },
+            {
+                  "type": "item",
+                  "text": "Dense corneal scarring affecting vision after the infection has been controlled"
+            },
+            {
+                  "type": "para",
+                  "text": "The type of procedure depends on how much of the cornea has been affected."
+            },
+            {
+                  "type": "para",
+                  "text": "Mungale Eye Hospital's corneal services include treatment of corneal infections and other corneal disorders, with procedures including amniotic membrane grafting and corneal transplantation techniques such as DALK, DSEK and DMEK."
+            },
+            {
+                  "type": "heading",
+                  "text": "How long does a corneal ulcer take to heal?"
+            },
+            {
+                  "type": "para",
+                  "text": "There is no reliable one-size-fits-all healing time."
+            },
+            {
+                  "type": "para",
+                  "text": "A small bacterial infection that responds well to treatment may behave very differently from fungal or Acanthamoeba keratitis."
+            },
+            {
+                  "type": "para",
+                  "text": "Healing depends on factors such as:"
+            },
+            {
+                  "type": "item",
+                  "text": "The organism causing the infection"
+            },
+            {
+                  "type": "item",
+                  "text": "The size and depth of the ulcer"
+            },
+            {
+                  "type": "item",
+                  "text": "Its location on the cornea"
+            },
+            {
+                  "type": "item",
+                  "text": "How early treatment began"
+            },
+            {
+                  "type": "item",
+                  "text": "Response to medication"
+            },
+            {
+                  "type": "item",
+                  "text": "The health of the ocular surface"
+            },
+            {
+                  "type": "item",
+                  "text": "Whether thinning or scarring has developed"
+            },
+            {
+                  "type": "item",
+                  "text": "How closely the treatment and follow-up plan can be followed"
+            },
+            {
+                  "type": "para",
+                  "text": "Symptoms may improve before the cornea has completely recovered."
+            },
+            {
+                  "type": "para",
+                  "text": "That is why follow-up matters even when the eye starts feeling better."
+            },
+            {
+                  "type": "heading",
+                  "text": "Can a corneal ulcer leave a scar?"
+            },
+            {
+                  "type": "para",
+                  "text": "Yes."
+            },
+            {
+                  "type": "para",
+                  "text": "When the cornea heals after significant inflammation or infection, scar tissue may remain."
+            },
+            {
+                  "type": "para",
+                  "text": "The effect on vision depends largely on where the scar is located."
+            },
+            {
+                  "type": "para",
+                  "text": "A scar away from the centre of the cornea may have relatively little effect on vision. A scar close to the central visual axis can interfere more significantly with the passage of light and therefore affect clarity."
+            },
+            {
+                  "type": "para",
+                  "text": "Not every corneal scar causes major visual problems. Its significance has to be assessed during an eye examination."
+            },
+            {
+                  "type": "heading",
+                  "text": "What happens if a corneal ulcer is not treated?"
+            },
+            {
+                  "type": "para",
+                  "text": "An untreated corneal infection can become progressively more serious."
+            },
+            {
+                  "type": "para",
+                  "text": "Possible complications include:"
+            },
+            {
+                  "type": "item",
+                  "text": "Persistent corneal inflammation"
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal scarring"
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal thinning"
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal perforation"
+            },
+            {
+                  "type": "item",
+                  "text": "Deeper spread of infection"
+            },
+            {
+                  "type": "item",
+                  "text": "Long-term visual impairment"
+            },
+            {
+                  "type": "item",
+                  "text": "Need for surgical treatment"
+            },
+            {
+                  "type": "para",
+                  "text": "The exact risk depends on the cause, severity and location of the infection."
+            },
+            {
+                  "type": "para",
+                  "text": "The important point is not to assume that a painful red eye will necessarily settle without treatment."
+            },
+            {
+                  "type": "heading",
+                  "text": "Corneal ulcer vs conjunctivitis"
+            },
+            {
+                  "type": "para",
+                  "text": "These conditions are often confused because both can cause a red eye."
+            },
+            {
+                  "type": "table",
+                  "text": "",
+                  "head": [
+                        "Feature",
+                        "Corneal ulcer / keratitis",
+                        "Conjunctivitis"
+                  ],
+                  "rows": [
+                        [
+                              "Main area affected",
+                              "Cornea",
+                              "Conjunctiva"
+                        ],
+                        [
+                              "Pain",
+                              "Can be significant",
+                              "Often milder"
+                        ],
+                        [
+                              "Light sensitivity",
+                              "Common with corneal involvement",
+                              "Usually less prominent"
+                        ],
+                        [
+                              "Vision",
+                              "Can be reduced or blurred",
+                              "Usually remains largely intact"
+                        ],
+                        [
+                              "White spot on cornea",
+                              "May occur",
+                              "Not typical"
+                        ],
+                        [
+                              "Urgency",
+                              "Prompt assessment may be required",
+                              "Depends on the cause and symptoms"
+                        ]
+                  ]
+            },
+            {
+                  "type": "para",
+                  "text": "This table is useful for understanding the difference, but it should not be used to diagnose yourself. Several eye conditions can produce overlapping symptoms."
+            },
+            {
+                  "type": "heading",
+                  "text": "Common myths about corneal ulcers"
+            },
+            {
+                  "type": "heading",
+                  "text": "\"Every red eye is conjunctivitis.\""
+            },
+            {
+                  "type": "para",
+                  "text": "No. Redness can come from many conditions. Pain, photophobia and reduced vision make a corneal or other internal eye problem more important to rule out."
+            },
+            {
+                  "type": "heading",
+                  "text": "\"Antibiotic drops treat all corneal infections.\""
+            },
+            {
+                  "type": "para",
+                  "text": "They do not. Antibiotics work against bacteria. Fungal, viral and Acanthamoeba infections require different treatment."
+            },
+            {
+                  "type": "heading",
+                  "text": "\"If the pain is gone, the ulcer is healed.\""
+            },
+            {
+                  "type": "para",
+                  "text": "Not necessarily. The cornea may still need treatment and monitoring even after symptoms begin to improve."
+            },
+            {
+                  "type": "heading",
+                  "text": "\"Steroid drops are good for any inflamed eye.\""
+            },
+            {
+                  "type": "para",
+                  "text": "No. Steroids have specific indications. In some untreated infections, inappropriate steroid use can make the condition worse."
+            },
+            {
+                  "type": "heading",
+                  "text": "\"Contact lenses are safe as long as they look clean.\""
+            },
+            {
+                  "type": "para",
+                  "text": "Not necessarily. Lens hygiene is only one part of safe contact lens use. Water exposure, overnight wear, replacement schedules and lens-case hygiene also matter."
+            },
+            {
+                  "type": "heading",
+                  "text": "Common mistakes patients should avoid"
+            },
+            {
+                  "type": "para",
+                  "text": "One of the most common mistakes is continuing to wear a contact lens over an already painful or red eye."
+            },
+            {
+                  "type": "para",
+                  "text": "Another is reaching for an old bottle of eye drops. A medication prescribed for an earlier episode may be completely unsuitable for the current problem."
+            },
+            {
+                  "type": "para",
+                  "text": "Some patients also wait because they expect the redness to disappear in a day or two. That approach can be problematic when the symptoms involve significant pain or vision changes."
+            },
+            {
+                  "type": "para",
+                  "text": "Finally, stopping treatment as soon as the eye feels comfortable can lead to incomplete treatment. The follow-up examination is part of the treatment process, not an optional extra."
+            },
+            {
+                  "type": "heading",
+                  "text": "How can corneal ulcers be prevented?"
+            },
+            {
+                  "type": "para",
+                  "text": "Not every corneal ulcer can be prevented, but several avoidable risks can be reduced."
+            },
+            {
+                  "type": "para",
+                  "text": "For contact lens users:"
+            },
+            {
+                  "type": "item",
+                  "text": "Wash and dry your hands before handling lenses."
+            },
+            {
+                  "type": "item",
+                  "text": "Follow the recommended wearing schedule."
+            },
+            {
+                  "type": "item",
+                  "text": "Replace lenses as instructed."
+            },
+            {
+                  "type": "item",
+                  "text": "Use fresh disinfecting solution."
+            },
+            {
+                  "type": "item",
+                  "text": "Do not top up old solution with new solution."
+            },
+            {
+                  "type": "item",
+                  "text": "Keep the lens case clean and replace it regularly."
+            },
+            {
+                  "type": "item",
+                  "text": "Do not rinse lenses with tap water."
+            },
+            {
+                  "type": "item",
+                  "text": "Avoid swimming while wearing contact lenses."
+            },
+            {
+                  "type": "item",
+                  "text": "Do not sleep in lenses unless overnight wear has specifically been prescribed."
+            },
+            {
+                  "type": "item",
+                  "text": "Stop wearing lenses if the eye becomes painful or unusually red."
+            },
+            {
+                  "type": "para",
+                  "text": "Prompt treatment of eye injuries and appropriate care of existing corneal disease can also reduce complications."
+            },
+            {
+                  "type": "heading",
+                  "text": "How do you choose an eye Hospital for corneal problems?"
+            },
+            {
+                  "type": "para",
+                  "text": "For a suspected corneal infection, the ability to examine the cornea properly is more important than simply finding a clinic that treats \"red eyes.\""
+            },
+            {
+                  "type": "para",
+                  "text": "A suitable ophthalmic centre should have access to appropriate examination and diagnostic facilities and should be able to arrange follow-up when the condition requires close monitoring."
+            },
+            {
+                  "type": "para",
+                  "text": "Useful capabilities may include:"
+            },
+            {
+                  "type": "item",
+                  "text": "Detailed corneal examination"
+            },
+            {
+                  "type": "item",
+                  "text": "Slit-lamp evaluation"
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal diagnostic testing"
+            },
+            {
+                  "type": "item",
+                  "text": "Microbiological investigation when indicated"
+            },
+            {
+                  "type": "item",
+                  "text": "Medical management of corneal infections"
+            },
+            {
+                  "type": "item",
+                  "text": "Management of corneal complications"
+            },
+            {
+                  "type": "item",
+                  "text": "Access to corneal surgical expertise when required"
+            },
+            {
+                  "type": "para",
+                  "text": "Mungale Eye Hospital in Vadodara offers cornea evaluation and corneal treatments among its services, including management of corneal infections and other corneal disorders."
+            },
+            {
+                  "type": "heading",
+                  "text": "Cost and insurance considerations"
+            },
+            {
+                  "type": "para",
+                  "text": "There is no single treatment cost for a corneal ulcer."
+            },
+            {
+                  "type": "para",
+                  "text": "The expense depends on what the patient actually needs. An uncomplicated infection treated with medication is very different from a severe infection requiring repeated investigations, intensive treatment or surgery."
+            },
+            {
+                  "type": "para",
+                  "text": "Potential costs can include:"
+            },
+            {
+                  "type": "item",
+                  "text": "Ophthalmologist consultation"
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal examination"
+            },
+            {
+                  "type": "item",
+                  "text": "Diagnostic tests"
+            },
+            {
+                  "type": "item",
+                  "text": "Microbiological testing"
+            },
+            {
+                  "type": "item",
+                  "text": "Prescription medication"
+            },
+            {
+                  "type": "item",
+                  "text": "Follow-up visits"
+            },
+            {
+                  "type": "item",
+                  "text": "Procedures"
+            },
+            {
+                  "type": "item",
+                  "text": "Surgery in complicated cases"
+            },
+            {
+                  "type": "para",
+                  "text": "Insurance and cashless coverage depend on the patient's policy and the treatment required. Patients should check coverage details with the hospital and insurer where possible."
+            },
+            {
+                  "type": "heading",
+                  "text": "What should you remember about corneal ulcers and keratitis?"
+            },
+            {
+                  "type": "item",
+                  "text": "Keratitis means inflammation of the cornea."
+            },
+            {
+                  "type": "item",
+                  "text": "A corneal ulcer is a defect in the corneal surface associated with inflammation and often infection."
+            },
+            {
+                  "type": "item",
+                  "text": "Bacteria, fungi, viruses and Acanthamoeba can cause infectious keratitis."
+            },
+            {
+                  "type": "item",
+                  "text": "Contact lens misuse can increase the risk of corneal infection."
+            },
+            {
+                  "type": "item",
+                  "text": "Pain, light sensitivity and blurred vision deserve particular attention in a red eye."
+            },
+            {
+                  "type": "item",
+                  "text": "A white or grey spot on the cornea should be assessed promptly."
+            },
+            {
+                  "type": "item",
+                  "text": "Diagnosis may involve slit-lamp examination, fluorescein staining and, in selected cases, microbiological testing."
+            },
+            {
+                  "type": "item",
+                  "text": "Treatment depends on the underlying cause."
+            },
+            {
+                  "type": "item",
+                  "text": "Steroid eye drops should not be used without ophthalmic guidance when an infection is possible."
+            },
+            {
+                  "type": "item",
+                  "text": "Corneal ulcers can sometimes heal with scarring."
+            },
+            {
+                  "type": "item",
+                  "text": "Severe disease can cause thinning or perforation and may require surgery."
+            },
+            {
+                  "type": "item",
+                  "text": "Improvement in symptoms does not necessarily mean that the infection has completely cleared."
+            },
+            {
+                  "type": "item",
+                  "text": "Contact lens hygiene and safe wearing practices can reduce avoidable risk."
+            },
+            {
+                  "type": "heading",
+                  "text": "Final thoughts"
+            },
+            {
+                  "type": "para",
+                  "text": "A corneal ulcer is not simply another form of a red eye. The cornea is a transparent structure that plays a central role in vision, so infection or significant inflammation deserves proper assessment."
+            },
+            {
+                  "type": "para",
+                  "text": "The good news is that treatment can be tailored once the cause is understood. The important part is getting the diagnosis right and starting the appropriate treatment rather than guessing which eye drop might help."
+            },
+            {
+                  "type": "para",
+                  "text": "If you have a painful red eye, particularly with blurred vision, strong light sensitivity, discharge or a visible spot on the cornea, arrange an ophthalmic examination promptly. Contact lens users should be especially cautious about these symptoms."
+            },
+            {
+                  "type": "para",
+                  "text": "Mungale Eye Hospital provides corneal evaluation and treatment in Vadodara. A qualified ophthalmologist should assess individual symptoms and decide whether medication, further testing, close monitoring or a procedure is required."
+            },
+            {
+                  "type": "para",
+                  "text": "Medical note: This article is intended for general education. It cannot replace an in-person examination or personalised medical advice. The diagnosis and treatment of corneal ulcer and keratitis depend on the findings in the individual eye."
+            },
+            {
+                  "type": "faq",
+                  "text": "Frequently asked questions",
+                  "items": [
+                        {
+                              "q": "What is the difference between a corneal ulcer and keratitis?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Keratitis refers to inflammation of the cornea. A corneal ulcer is a defect or loss of corneal surface tissue associated with inflammation and commonly infection. The conditions overlap, but keratitis is the broader term. An ophthalmologist may need to examine the cornea closely to determine the cause and severity."
+                                    }
                               ]
-                        ]
-                  },
-                  {
-                        "type": "para",
-                        "text": "This table is useful for understanding the difference, but it should not be used to diagnose yourself. Several eye conditions can produce overlapping symptoms."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Common myths about corneal ulcers"
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"Every red eye is conjunctivitis.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "No. Redness can come from many conditions. Pain, photophobia and reduced vision make a corneal or other internal eye problem more important to rule out."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"Antibiotic drops treat all corneal infections.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "They do not. Antibiotics work against bacteria. Fungal, viral and Acanthamoeba infections require different treatment."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"If the pain is gone, the ulcer is healed.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "Not necessarily. The cornea may still need treatment and monitoring even after symptoms begin to improve."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"Steroid drops are good for any inflamed eye.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "No. Steroids have specific indications. In some untreated infections, inappropriate steroid use can make the condition worse."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "\"Contact lenses are safe as long as they look clean.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "Not necessarily. Lens hygiene is only one part of safe contact lens use. Water exposure, overnight wear, replacement schedules and lens-case hygiene also matter."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Common mistakes patients should avoid"
-                  },
-                  {
-                        "type": "para",
-                        "text": "One of the most common mistakes is continuing to wear a contact lens over an already painful or red eye."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Another is reaching for an old bottle of eye drops. A medication prescribed for an earlier episode may be completely unsuitable for the current problem."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Some patients also wait because they expect the redness to disappear in a day or two. That approach can be problematic when the symptoms involve significant pain or vision changes."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Finally, stopping treatment as soon as the eye feels comfortable can lead to incomplete treatment. The follow-up examination is part of the treatment process, not an optional extra."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "How can corneal ulcers be prevented?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Not every corneal ulcer can be prevented, but several avoidable risks can be reduced."
-                  },
-                  {
-                        "type": "para",
-                        "text": "For contact lens users:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Wash and dry your hands before handling lenses."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Follow the recommended wearing schedule."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Replace lenses as instructed."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Use fresh disinfecting solution."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Do not top up old solution with new solution."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Keep the lens case clean and replace it regularly."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Do not rinse lenses with tap water."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Avoid swimming while wearing contact lenses."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Do not sleep in lenses unless overnight wear has specifically been prescribed."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Stop wearing lenses if the eye becomes painful or unusually red."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Prompt treatment of eye injuries and appropriate care of existing corneal disease can also reduce complications."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "How do you choose an eye Hospital for corneal problems?"
-                  },
-                  {
-                        "type": "para",
-                        "text": "For a suspected corneal infection, the ability to examine the cornea properly is more important than simply finding a clinic that treats \"red eyes.\""
-                  },
-                  {
-                        "type": "para",
-                        "text": "A suitable ophthalmic centre should have access to appropriate examination and diagnostic facilities and should be able to arrange follow-up when the condition requires close monitoring."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Useful capabilities may include:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Detailed corneal examination"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Slit-lamp evaluation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal diagnostic testing"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Microbiological investigation when indicated"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Medical management of corneal infections"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Management of corneal complications"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Access to corneal surgical expertise when required"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Mungale Eye Hospital in Vadodara offers cornea evaluation and corneal treatments among its services, including management of corneal infections and other corneal disorders."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Cost and insurance considerations"
-                  },
-                  {
-                        "type": "para",
-                        "text": "There is no single treatment cost for a corneal ulcer."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The expense depends on what the patient actually needs. An uncomplicated infection treated with medication is very different from a severe infection requiring repeated investigations, intensive treatment or surgery."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Potential costs can include:"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Ophthalmologist consultation"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal examination"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Diagnostic tests"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Microbiological testing"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Prescription medication"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Follow-up visits"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Procedures"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Surgery in complicated cases"
-                  },
-                  {
-                        "type": "para",
-                        "text": "Insurance and cashless coverage depend on the patient's policy and the treatment required. Patients should check coverage details with the hospital and insurer where possible."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "What should you remember about corneal ulcers and keratitis?"
-                  },
-                  {
-                        "type": "item",
-                        "text": "Keratitis means inflammation of the cornea."
-                  },
-                  {
-                        "type": "item",
-                        "text": "A corneal ulcer is a defect in the corneal surface associated with inflammation and often infection."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Bacteria, fungi, viruses and Acanthamoeba can cause infectious keratitis."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Contact lens misuse can increase the risk of corneal infection."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Pain, light sensitivity and blurred vision deserve particular attention in a red eye."
-                  },
-                  {
-                        "type": "item",
-                        "text": "A white or grey spot on the cornea should be assessed promptly."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Diagnosis may involve slit-lamp examination, fluorescein staining and, in selected cases, microbiological testing."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Treatment depends on the underlying cause."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Steroid eye drops should not be used without ophthalmic guidance when an infection is possible."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Corneal ulcers can sometimes heal with scarring."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Severe disease can cause thinning or perforation and may require surgery."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Improvement in symptoms does not necessarily mean that the infection has completely cleared."
-                  },
-                  {
-                        "type": "item",
-                        "text": "Contact lens hygiene and safe wearing practices can reduce avoidable risk."
-                  },
-                  {
-                        "type": "heading",
-                        "text": "Final thoughts"
-                  },
-                  {
-                        "type": "para",
-                        "text": "A corneal ulcer is not simply another form of a red eye. The cornea is a transparent structure that plays a central role in vision, so infection or significant inflammation deserves proper assessment."
-                  },
-                  {
-                        "type": "para",
-                        "text": "The good news is that treatment can be tailored once the cause is understood. The important part is getting the diagnosis right and starting the appropriate treatment rather than guessing which eye drop might help."
-                  },
-                  {
-                        "type": "para",
-                        "text": "If you have a painful red eye, particularly with blurred vision, strong light sensitivity, discharge or a visible spot on the cornea, arrange an ophthalmic examination promptly. Contact lens users should be especially cautious about these symptoms."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Mungale Eye Hospital provides corneal evaluation and treatment in Vadodara. A qualified ophthalmologist should assess individual symptoms and decide whether medication, further testing, close monitoring or a procedure is required."
-                  },
-                  {
-                        "type": "para",
-                        "text": "Medical note: This article is intended for general education. It cannot replace an in-person examination or personalised medical advice. The diagnosis and treatment of corneal ulcer and keratitis depend on the findings in the individual eye."
-                  },
-                  {
-                        "type": "faq",
-                        "text": "Frequently asked questions",
-                        "items": [
-                              {
-                                    "q": "What is the difference between a corneal ulcer and keratitis?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Keratitis refers to inflammation of the cornea. A corneal ulcer is a defect or loss of corneal surface tissue associated with inflammation and commonly infection. The conditions overlap, but keratitis is the broader term. An ophthalmologist may need to examine the cornea closely to determine the cause and severity."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "What are the first symptoms of a corneal ulcer?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Early symptoms may include eye pain, redness, watering, sensitivity to light and blurred vision. Some people develop a gritty sensation or discharge. A white or grey spot may also appear on the cornea. Symptoms vary, so a person should not wait for every symptom to appear before seeking an examination."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "Can contact lenses cause corneal ulcers?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Yes. Contact lens use can increase the risk of infectious keratitis, particularly with overnight wear, poor lens hygiene, contaminated water exposure or wearing lenses longer than recommended. Anyone who develops significant pain, redness or blurred vision while wearing contact lenses should remove the lenses and seek prompt eye care."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "Can I use steroid eye drops for a red, painful eye?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Do not start steroid eye drops on your own for an unexplained painful red eye. Steroids can worsen certain infections if used at the wrong time. They can have a role in selected situations, but that decision should be made by an ophthalmologist after examining the eye and considering whether infection is present."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "How long does a corneal ulcer take to heal?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "There is no standard healing period. Recovery depends on the cause, size and depth of the ulcer, its location, how quickly treatment starts and how the infection responds. Some cases improve relatively quickly, while fungal and Acanthamoeba infections may need prolonged treatment and monitoring."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "Can a corneal ulcer permanently affect vision?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "It can. A significant ulcer may heal with a corneal scar, and a scar affecting the central visual axis can interfere with vision. Severe infections may also cause thinning or other complications. The effect on vision depends on the location and extent of the corneal damage."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "Is every corneal ulcer caused by bacteria?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "No. Bacteria are only one possible cause. Fungi, viruses and Acanthamoeba can also cause infectious keratitis, and corneal inflammation can sometimes occur without an active infection. Because these conditions require different treatments, identifying the underlying cause is an important part of management."
-                                          }
-                                    ]
-                              },
-                              {
-                                    "q": "When should I see an eye doctor for a red eye?",
-                                    "a": [
-                                          {
-                                                "type": "para",
-                                                "text": "Seek prompt ophthalmic assessment if redness is accompanied by significant pain, blurred or reduced vision, strong sensitivity to light, unusual discharge, a white or grey corneal spot, recent eye trauma or contact lens use. Sudden major vision loss, chemical injury or penetrating trauma requires immediate medical attention."
-                                          }
-                                    ]
-                              }
-                        ]
-                  }
-            ]
-      },
+                        },
+                        {
+                              "q": "What are the first symptoms of a corneal ulcer?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Early symptoms may include eye pain, redness, watering, sensitivity to light and blurred vision. Some people develop a gritty sensation or discharge. A white or grey spot may also appear on the cornea. Symptoms vary, so a person should not wait for every symptom to appear before seeking an examination."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "Can contact lenses cause corneal ulcers?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Yes. Contact lens use can increase the risk of infectious keratitis, particularly with overnight wear, poor lens hygiene, contaminated water exposure or wearing lenses longer than recommended. Anyone who develops significant pain, redness or blurred vision while wearing contact lenses should remove the lenses and seek prompt eye care."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "Can I use steroid eye drops for a red, painful eye?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Do not start steroid eye drops on your own for an unexplained painful red eye. Steroids can worsen certain infections if used at the wrong time. They can have a role in selected situations, but that decision should be made by an ophthalmologist after examining the eye and considering whether infection is present."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "How long does a corneal ulcer take to heal?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "There is no standard healing period. Recovery depends on the cause, size and depth of the ulcer, its location, how quickly treatment starts and how the infection responds. Some cases improve relatively quickly, while fungal and Acanthamoeba infections may need prolonged treatment and monitoring."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "Can a corneal ulcer permanently affect vision?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "It can. A significant ulcer may heal with a corneal scar, and a scar affecting the central visual axis can interfere with vision. Severe infections may also cause thinning or other complications. The effect on vision depends on the location and extent of the corneal damage."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "Is every corneal ulcer caused by bacteria?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "No. Bacteria are only one possible cause. Fungi, viruses and Acanthamoeba can also cause infectious keratitis, and corneal inflammation can sometimes occur without an active infection. Because these conditions require different treatments, identifying the underlying cause is an important part of management."
+                                    }
+                              ]
+                        },
+                        {
+                              "q": "When should I see an eye doctor for a red eye?",
+                              "a": [
+                                    {
+                                          "type": "para",
+                                          "text": "Seek prompt ophthalmic assessment if redness is accompanied by significant pain, blurred or reduced vision, strong sensitivity to light, unusual discharge, a white or grey corneal spot, recent eye trauma or contact lens use. Sudden major vision loss, chemical injury or penetrating trauma requires immediate medical attention."
+                                    }
+                              ]
+                        }
+                  ]
+            }
+      ]
+},
       {
             "slug": "lasik-eye-surgery-types-cost-benefits-candidacy",
             "title": "LASIK Eye Surgery Types, Cost, Benefits and Who Qualifies",

@@ -38,11 +38,13 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
     seoTitle: "Corneal Ulcer & Keratitis Guide" + B,
     metaDescription:
       "Corneal ulcers and keratitis cause pain, redness and blurred vision. Causes, diagnosis, treatment and when same-day care is needed.",
+    updatedAt: "2026-11-17",
   },
   "cataract-surgery-guide": {
     seoTitle: "Cataract Surgery: Complete Guide" + B,
     metaDescription:
       "A practical guide to cataract symptoms, when surgery is considered, lens (IOL) choices, the procedure, recovery, risks and costs.",
+    updatedAt: "2026-11-17",
   },
   "corneal-transplant-surgery": {
     seoTitle: "Corneal Transplant Surgery Guide" + B,
@@ -53,6 +55,7 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
     seoTitle: "Dry Eye Disease: Causes & Treatment" + B,
     metaDescription:
       "Burning, gritty or watery eyes? What causes dry eye disease, how it is diagnosed (tear film, meibomian glands) and the treatment options.",
+    updatedAt: "2026-11-17",
   },
   "glaucoma-symptoms-causes-treatment": {
     seoTitle: "Glaucoma: Symptoms, Tests & Treatment" + B,
@@ -84,6 +87,7 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
     seoTitle: "Corneal Treatment Recovery Timeline" + B,
     metaDescription:
       "What recovery after corneal treatment looks like week by week — aftercare, warning signs of graft rejection and follow-up visits.",
+    updatedAt: "2026-11-17",
   },
   "how-is-glaucoma-diagnosed-evaluated": {
     seoTitle: "How Glaucoma Is Diagnosed" + B,
@@ -111,9 +115,10 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
       "How cataract surgery changes daily life — clearer reading, safer night driving, truer colours — and when the difference shows.",
   },
   "best-foods-for-eye-health": {
-    seoTitle: "15 Best Foods for Eye Health" + B,
+    seoTitle: "15 Indian Foods for Eye Health: Palak, Amla, Gajar and More",
     metaDescription:
       "Everyday Indian foods that protect your eyes — palak, gajar, amla, fish, eggs and more — and the nutrients that do the work.",
+    updatedAt: "2026-11-17",
   },
   "ai-in-eye-care-in-2026": {
     seoTitle: "AI in Eye Care: What's Real in 2026" + B,
@@ -139,11 +144,13 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
     seoTitle: "Thinking of LASIK? Read This First" + B,
     metaDescription:
       "What to know before booking LASIK in Vadodara — candidacy, costs in India, real risks and the questions to ask your surgeon.",
+    updatedAt: "2026-11-17",
   },
   "when-should-you-see-an-eye-doctor": {
-    seoTitle: "When Should You See an Eye Doctor?" + B,
+    seoTitle: "When to See an Eye Doctor: Signs That Should Not Wait",
     metaDescription:
-      "Blurred board at school, eye strain, sudden floaters — which symptoms need an eye doctor soon and which can wait.",
+      "Blurred vision, glare, red or painful eyes, or flashes with a shadow: which eye symptoms need a doctor today, which within days, and when to book a check-up.",
+    updatedAt: "2026-11-17",
   },
   "best-eye-hospital-near-me": {
     seoTitle: "Eye Hospital Near You: A Checklist" + B,

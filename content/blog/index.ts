@@ -48,7 +48,7 @@ export interface BlogPostMeta {
 // live word count, or doc READ TIME. topics = keyword-derived buckets (26)
 // or doc CATEGORY mapping (10) for journal filtering (source taxonomy
 // untouched).
-export const blogPosts: BlogPostMeta[] = [
+const allBlogPosts: BlogPostMeta[] = [
   {
     slug: "lasik-eye-surgery-types-cost-benefits-candidacy",
     role: "pillar",
@@ -558,13 +558,39 @@ export const blogPosts: BlogPostMeta[] = [
 
 // SEO overrides (titles/descriptions) + the real content-edit date.
 // Applied at module load so every consumer sees consistent metadata.
-for (const p of blogPosts) {
+for (const p of allBlogPosts) {
   const o = blogSeoOverrides[p.slug];
   if (o?.seoTitle) p.seoTitle = o.seoTitle;
   if (o?.metaDescription) p.metaDescription = o.metaDescription;
-  // Legacy + new posts were copy-edited together on CONTENT_EDIT_DATE.
-  if (p.role !== "support") p.updatedAt = CONTENT_EDIT_DATE;
+  // Legacy + new posts were copy-edited together on CONTENT_EDIT_DATE;
+  // a later, real body edit is recorded per post as updatedAt. The
+  // original publish date (p.date) never changes.
+  if (o?.updatedAt) p.updatedAt = o.updatedAt;
+  else if (p.role !== "support") p.updatedAt = CONTENT_EDIT_DATE;
 }
+
+// ─── Retired posts (doctor-approved 17 Nov 2026) ────────────────────────
+// Old WordPress posts that duplicated a stronger page. Each 301-redirects
+// in next.config.ts; they are removed from every list, the sitemap and
+// llms.txt. Bodies stay in blog-bodies.ts for the record.
+export const RETIRED_POST_SLUGS = new Set<string>([
+  "glaucoma-treatment-options",
+  "how-is-glaucoma-diagnosed-evaluated",
+  "risks-benefits-of-cataract-surgery",
+  "benefits-of-cataract-surgery",
+  "cataract-surgery-vadodara-gujarat",
+  "the-benefits-of-regular-eye-check-ups",
+  "routine-eye-examination",
+  "best-eye-hospital-near-me",
+  "advanced-eye-care-treatment",
+  "advanced-eye-care-in-vadodara",
+  "tips-for-choosing-an-eye-care-doctor",
+  "corneal-ulcer-treatment",
+  "best-eye-hospital-for-corneal-transplant",
+  "5-easy-eye-care-tips-for-computer-geeks",
+]);
+
+export const blogPosts: BlogPostMeta[] = allBlogPosts.filter((p) => !RETIRED_POST_SLUGS.has(p.slug));
 
 export function getPostBySlug(slug: string): BlogPostMeta | undefined {
   return blogPosts.find((p) => p.slug === slug);

@@ -40,9 +40,13 @@ const TREATMENT_OG_IMAGES: Record<string, string> = {
 };
 
 // 120–160-char descriptions — city + call to action, no price claims.
+const TREATMENT_TITLES: Record<string, string> = {
+  "cataract-surgery": "Cataract Surgery in Vadodara: Phaco, Lens Choice, Recovery",
+};
+
 const TREATMENT_DESCRIPTIONS: Record<string, string> = {
   "cataract-surgery":
-    "Cataract surgery in Vadodara at Mungale Eye Hospital, Kothi — phacoemulsification with a range of intraocular lenses. Book a consultation.",
+    "Day-care phaco cataract surgery in Kothi, Vadodara by Dr. Sachin and Dr. Meeta Mungale: tests before surgery, lens options, recovery and cashless cover.",
   "cornea-evaluation":
     "Cornea evaluation in Vadodara — slit-lamp and specialist corneal assessment at Mungale Eye Hospital, Kothi. Book your eye check-up today.",
   "corneal-treatments":
@@ -59,10 +63,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const detail = getTreatmentDetail((await params).slug);
   if (!detail) return { title: "Treatments" };
   const ogImage = TREATMENT_OG_IMAGES[detail.slug];
-  const title = detail.title + " in Vadodara";
+  // Doctor-approved absolute titles (17 Nov 2026); others use the template.
+  const absolute = TREATMENT_TITLES[detail.slug];
+  const title = absolute ?? detail.title + " in Vadodara";
   const description = TREATMENT_DESCRIPTIONS[detail.slug] ?? detail.intro;
   return {
-    title,
+    title: absolute ? { absolute } : title,
     description,
     alternates: { canonical: canonical("/treatments/" + detail.slug + "/") },
     openGraph: ogImage

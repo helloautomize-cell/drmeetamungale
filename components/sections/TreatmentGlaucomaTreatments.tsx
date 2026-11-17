@@ -341,9 +341,9 @@ export function TreatmentGlaucomaTreatments() {
                   Glaucoma treatment options
                 </p>
                 <h2 className="mt-3 font-display-hero text-on-surface tracking-tight text-[32px] sm:text-[44px] leading-[1.06]">
-                  Lasers first, surgery
+                  Drops first, then laser
                   <br />
-                  when needed.
+                  or surgery when needed.
                 </h2>
                 <p className="mt-4 max-w-[62ch] font-body-md text-body-md text-on-surface-variant leading-relaxed">
                   Three panels of care — laser procedures, surgery, and the
@@ -392,7 +392,7 @@ export function TreatmentGlaucomaTreatments() {
                 // remaining slots (max 3 total).
                 ...new Set([
                   ...supportSlugsForTreatment("glaucoma-treatments"),
-                  "glaucoma-treatment-options",
+                  "glaucoma-treatment-options-drops-laser-surgery",
                   "ahmed-glaucoma-valve-surgery",
                 ]),
               ].slice(0, 3)}

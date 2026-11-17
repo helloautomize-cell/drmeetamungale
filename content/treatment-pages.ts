@@ -286,8 +286,8 @@ export const treatmentPages: TreatmentPageData[] = [
         id: "pressure",
         index: "01",
         title: "Eye Pressure",
-        summary: "Four tonometers cover every eye — routine, immobile, paediatric, scarred and post-surgical corneas.",
-        bodyKeys: ["Tonometry", "Goldmanns Applanation Tonometer", "Perkins Hand Held Tonometer", "Tono-pen AVIA", "iCare IC100 Tonometer"],
+        summary: "Four types of tonometer, so eye pressure can be measured when a patient cannot sit at the slit lamp, in children, and in scarred or operated corneas.",
+        bodyKeys: ["Tonometry", "Goldmann Applanation Tonometer", "Perkins Hand Held Tonometer", "Tono-pen AVIA", "iCare IC100 Tonometer"],
         image: img("glaucoma-evaluation", T + "g7.jpg"),
       },
       {
@@ -337,7 +337,7 @@ export const treatmentPages: TreatmentPageData[] = [
     heroImage: {
       src: T + "gt1.jpg",
       alt: "Nd:YAG laser machine used for peripheral iridotomy",
-      caption: "Nd:YAG laser — a microscopic opening that controls pressure",
+      caption: "Nd:YAG laser — a microscopic opening that improves fluid flow",
       overlapSrc: T + "gt2.jpg",
       overlapAlt: "Glaucoma laser treatment equipment at Mungale Eye Hospital",
     },

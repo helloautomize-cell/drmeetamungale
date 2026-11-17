@@ -23,13 +23,13 @@ export const metadata: Metadata = {
   // double-append the site name on the homepage.
   title: {
     absolute:
-      "Mungale Eye Hospital — Specialist Eye Care in Kothi, Vadodara",
+      "Mungale Eye Hospital Vadodara: Cornea, Glaucoma Specialists",
   },
   description:
-    "Mungale Eye Hospital in Kothi, Vadodara — specialist cataract, cornea, glaucoma and optical care. Over 19 years of eye care. Book a consultation.",
+    "Eye hospital on Kothi Road, Vadodara. Cornea specialist Dr. Meeta Mungale and glaucoma specialist Dr. Sachin Mungale. Cataract, dry eye and lens care.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Mungale Eye Hospital — Specialist Eye Care in Kothi, Vadodara",
+    title: "Mungale Eye Hospital Vadodara: Cornea, Glaucoma Specialists",
     description:
       "Cataract, cornea, glaucoma and optical care by specialist ophthalmologists in Kothi, Vadodara.",
     url: siteConfig.url,

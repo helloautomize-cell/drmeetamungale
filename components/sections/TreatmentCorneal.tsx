@@ -707,7 +707,7 @@ export function TreatmentCorneal() {
                     ...supportSlugsForTreatment("corneal-treatments"),
                     "corneal-transplant-surgery",
                     "corneal-treatment-recovery-process",
-                    "best-eye-hospital-for-corneal-transplant",
+                    "corneal-transplant-surgery",
                   ]),
                 ].slice(0, 3)}
               />

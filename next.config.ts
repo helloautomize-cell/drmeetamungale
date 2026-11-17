@@ -94,6 +94,33 @@ const nextConfig: NextConfig = {
       { source: "/tag/:path*", destination: "/blog/", permanent: true },
       { source: "/author/:path*", destination: "/blog/", permanent: true },
       { source: "/page/:path*", destination: "/blog/", permanent: true },
+      // WordPress leftovers under /blog/ still seen by Google.
+      { source: "/blog/category/:path*", destination: "/blog/", permanent: true },
+      { source: "/blog/best-foods-for-eye-health/54-5/", destination: "/blog/best-foods-for-eye-health/", permanent: true },
+      { source: "/blog/best-eyesight-foods/", destination: "/blog/best-foods-for-eye-health/", permanent: true },
+      { source: "/blog/best-foods-for-eye-health-15-superfoods-for-better-vision/", destination: "/blog/best-foods-for-eye-health/", permanent: true },
+      // Retired duplicate posts (doctor-approved 17 Nov 2026; see
+      // RETIRED_POST_SLUGS in content/blog/index.ts).
+      ...([
+        ["glaucoma-treatment-options", "/treatments/glaucoma-treatments/"],
+        ["how-is-glaucoma-diagnosed-evaluated", "/treatments/glaucoma-evaluation/"],
+        ["risks-benefits-of-cataract-surgery", "/treatments/cataract-surgery/"],
+        ["benefits-of-cataract-surgery", "/treatments/cataract-surgery/"],
+        ["cataract-surgery-vadodara-gujarat", "/treatments/cataract-surgery/"],
+        ["the-benefits-of-regular-eye-check-ups", "/answers/complete-eye-examination-what-is-checked/"],
+        ["routine-eye-examination", "/answers/complete-eye-examination-what-is-checked/"],
+        ["best-eye-hospital-near-me", "/answers/which-eye-specialist-to-see-vadodara/"],
+        ["advanced-eye-care-treatment", "/answers/which-eye-specialist-to-see-vadodara/"],
+        ["advanced-eye-care-in-vadodara", "/answers/which-eye-specialist-to-see-vadodara/"],
+        ["tips-for-choosing-an-eye-care-doctor", "/answers/which-eye-specialist-to-see-vadodara/"],
+        ["corneal-ulcer-treatment", "/blog/corneal-ulcer-keratitis-symptoms-treatment/"],
+        ["best-eye-hospital-for-corneal-transplant", "/blog/corneal-transplant-surgery/"],
+        ["5-easy-eye-care-tips-for-computer-geeks", "/blog/screen-time-dry-eyes-20-20-20-rule/"],
+      ] as const).map(([slug, destination]) => ({
+        source: `/blog/${slug}/`,
+        destination,
+        permanent: true,
+      })),
     ];
   },
 };

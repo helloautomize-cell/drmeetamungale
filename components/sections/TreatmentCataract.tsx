@@ -332,8 +332,8 @@ export function TreatmentCataract() {
                 // picks fill any remaining slots (max 3 total).
                 ...new Set([
                   ...supportSlugsForTreatment("cataract-surgery"),
-                  "risks-benefits-of-cataract-surgery",
-                  "benefits-of-cataract-surgery",
+                  "cataract-surgery-recovery-week-by-week",
+                  "cataract-lens-types-monofocal-toric-multifocal-edof",
                 ]),
               ].slice(0, 3)}
             />
