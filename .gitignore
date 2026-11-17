@@ -10,6 +10,7 @@ node_modules/
 
 # Source archive (kept locally, too large / not needed for the build)
 archive/
+audit/
 
 # Draft-only image assets — never published
 draft-assets/
