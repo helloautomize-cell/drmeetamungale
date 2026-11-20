@@ -80,8 +80,6 @@ export function LocationBlock() {
                       Reception: {siteConfig.landline}
                     </a>
                   </p>
-                  {/* TODO(doctor): confirm emergency hours — no "24 hours"
-                      claim is shown until confirmed. */}
                   <p className="mt-1.5 text-[14px] text-on-surface-variant">
                     Emergency contact numbers:{" "}
                     <a
@@ -116,10 +114,6 @@ export function LocationBlock() {
               </div>
             </Reveal>
 
-            {/* Thumbnail — the consultation room, captioned with the
-                floor/building so it doubles as a wayfinding cue.
-                TODO(photo wanted): building exterior / signage + reception
-                would replace this. */}
             <Reveal delay={0.14}>
               <figure className="mt-8 flex items-center gap-4">
                 <div className="h-[72px] w-[96px] shrink-0 overflow-hidden rounded-[12px] ring-1 ring-secondary/10">

@@ -158,9 +158,6 @@ export default async function AnswerPageRoute({ params }: { params: Promise<{ sl
               <BlogTocCollapsible items={tocItems} />
             </div>
             <div className="mt-6">
-              <p className="font-body-sm text-body-sm text-on-surface-variant mt-2">
-                Written by the {siteConfig.name} team
-              </p>
               <MedicalReviewByline reviewedBy={a.reviewedBy} reviewedOn={a.reviewed} />
               <p className="font-body-sm text-body-sm text-on-surface-variant mt-2 mb-5">
                 Published {published}

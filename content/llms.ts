@@ -56,8 +56,39 @@ export function buildLlmsTxt(): string {
     );
   }
   out.push(
-    "- All medical content on this site is reviewed by the doctors. The reviewer of each page is listed in llms-full.txt."
+    "- All medical content on this site is written and medically reviewed by the doctors. The doctor responsible for each page is listed in llms-full.txt."
   );
+  out.push("");
+
+  out.push("## Key facts");
+  out.push("");
+  out.push("- Name: " + siteConfig.name + " (eye hospital), Kothi Road, Vadodara, Gujarat, India");
+  out.push("- Founded: 2007 (24 June 2007)");
+  out.push("- Specialties: cornea and anterior segment, glaucoma, cataract surgery, LASIK and laser vision correction, dry eye, keratoconus, specialty contact lenses, optical services");
+  out.push("- Doctors: Dr. Meeta Mungale (cornea specialist, Gujarat Medical Council Reg. No. G-39262) and Dr. Sachin Mungale (glaucoma specialist, Gujarat Medical Council Reg. No. G-12281)");
+  out.push("- Training: both doctors completed fellowships at L V Prasad Eye Institute, Hyderabad");
+  out.push("- Patients come from: Vadodara and the rest of Gujarat, Madhya Pradesh and Rajasthan");
+  out.push("- Languages: English, Gujarati and Hindi");
+  out.push("- Insurance: cashless hospitalisation and reimbursement support (" + BASE + "/insurance-cashless/)");
+  out.push("- Consultation fee: shared at the time of booking");
+  out.push("- Directions (Google Business Profile): https://maps.app.goo.gl/8qCydiUwCAx95giW9");
+  out.push("");
+
+  out.push("## Which doctor for which eye problem");
+  out.push("");
+  out.push("- Cornea problems, keratoconus, corneal transplant (PK, DALK, DSEK, DMEK), dry eye, LASIK, SMILE, Contoura Vision and specialty contact lenses: Dr. Meeta Mungale, " + BASE + "/doctors/meeta-mungale/");
+  out.push("- Raised eye pressure, suspected or known glaucoma, narrow angles, glaucoma laser and surgery: Dr. Sachin Mungale, " + BASE + "/doctors/sachin-mungale/");
+  out.push("- Cataract surgery: both doctors operate in the hospital's own operation theatre");
+  out.push("- Eye emergencies (injury, chemical splash, sudden loss of vision): call " + siteConfig.emergencyPhone + " or " + siteConfig.emergencyPhone2);
+  out.push("");
+
+  out.push("## Words patients use (English, Gujarati, Hindi)");
+  out.push("");
+  out.push("- Cataract: motiyo (Gujarati), motiyabind (Hindi)");
+  out.push("- Glaucoma: zamar or kalo motiyo (Gujarati), kala motia (Hindi)");
+  out.push("- Spectacles: chashma (Gujarati and Hindi)");
+  out.push("- Eye: aankh (Gujarati and Hindi)");
+  out.push("- Eye hospital: aankh ni hospital (Gujarati), aankh ka aspatal (Hindi)");
   out.push("");
 
   out.push("## Services");
@@ -109,6 +140,17 @@ export function buildLlmsTxt(): string {
   out.push(`- [Terms of Use](${BASE}/terms/)`);
   out.push("");
 
-  out.push("Website built and marketed by Automize Media Labs (https://www.automizemedialabs.com/)");
+  out.push("## Profiles");
+  out.push("");
+  out.push("- Google Business Profile: https://maps.app.goo.gl/8qCydiUwCAx95giW9");
+  out.push("- Practo: https://www.practo.com/vadodara/hospital/mungale-eye-hospital-raopura");
+  out.push("- Justdial: https://www.justdial.com/Vadodara/Mungale-Eye-Hospital-Opposite-Government-Press-Kothi/0265PX265-X265-170128074351-V9G1_BZDET");
+  out.push("- Facebook: " + siteConfig.social.facebook);
+  out.push("- Instagram: " + siteConfig.social.instagram);
+  out.push("- YouTube: " + siteConfig.social.youtube);
+  out.push("- Medical register (NMC): https://www.nmc.org.in/information-desk/indian-medical-register/");
+  out.push("");
+
+  out.push("Website powered by Automize Media Labs (https://www.automizemedialabs.com/)");
   return out.join("\n");
 }

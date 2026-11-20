@@ -14,13 +14,10 @@ import { bookingHref } from "@/lib/booking-links";
 // (consented until PRISTINE_IMAGE_ILLUSTRATIVE_UNTIL) — it is captioned
 // "Illustrative image" and the alt text does not claim it is the
 // installed device.
-// TODO(doctor): confirm these three features match the unit installed.
 
 // NMC-06: "First installation in Vadodara" badge removed — unverifiable
 // superlative claim under the NMC advertising guidelines.
 
-// TODO(agency): replace with a real photo of the installed device and
-// delete the "Illustrative image" caption + this constant.
 export const PRISTINE_IMAGE_ILLUSTRATIVE_UNTIL = "2026-10-27";
 
 const PRISTINE_IMG = "/images/home/pristine-fundus-camera.webp";

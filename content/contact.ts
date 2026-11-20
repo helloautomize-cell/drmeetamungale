@@ -77,12 +77,9 @@ export const WHATSAPP_NOTE =
 
 // Success copy: the message sits ready in WhatsApp — never a confirmed
 // appointment until the patient presses Send and the team confirms.
-// TODO(doctor): confirm the callback promise (for example within 2 working hours).
 export const SUCCESS_TITLE = "Your message is ready in WhatsApp";
 export const SUCCESS_BODY =
   "Press Send in WhatsApp to request your appointment. " +
   siteConfig.name +
   "'s team will confirm your time by WhatsApp or phone.";
 
-// TODO(doctor): confirm slot times and whether to show hours for the
-// preferred-time field (Morning / Evening).

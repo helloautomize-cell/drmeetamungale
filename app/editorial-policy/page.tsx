@@ -46,8 +46,8 @@ export default function EditorialPolicyPage() {
               Who writes our content
             </h2>
             <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-              Articles on this website are written by the {` `}
-              Mungale Eye Hospital team together with our doctors, drawing on
+              Articles on this website are written by our doctors, Dr. Meeta
+              Mungale and Dr. Sachin Mungale, drawing on
               the questions our patients actually ask in clinic. Where an
               article describes a treatment we offer, it reflects how that
               treatment is practised at our hospital.

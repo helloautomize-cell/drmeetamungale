@@ -15,7 +15,6 @@ import { REAL, type ImgSet } from "@/lib/images";
 //
 // PORTRAITS — one line per doctor. Dr. Meeta's is the interim desk photo;
 // swap `REAL.meeta` for the proper portrait when it arrives
-// (TODO: photo wanted from hospital).
 const PORTRAIT: Record<string, { img: ImgSet; pos: string; alt: string }> = {
   "sachin-mungale": {
     img: REAL.sachin,

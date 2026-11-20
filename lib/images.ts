@@ -35,10 +35,6 @@ export const IMG = {
 // ─── Real photographs (/images/mungale/real/) ──────────────────────────
 // Colour-graded, cropped and compressed upstream. Never display wider
 // than the native pixel width (cap containers / use `sizes`).
-// TODO(photos wanted from hospital): proper Dr. Meeta portrait matching
-// Dr. Sachin's; building exterior/signage + reception (Visit); doctor in
-// conversation with a patient's family; clean OT + phaco wide shot;
-// clean optical-store shot.
 export const REAL = {
   /** Dr. Sachin at the slit lamp — clean portrait. */
   sachin:      { d: r('doctor-sachin-portrait', 1200, 1500) },
@@ -52,10 +48,6 @@ export const REAL = {
   team:        { d: r('team-wide', 1920, 1200),  m: r('team-mobile', 1200, 900) },
 } as const;
 
-/** Future real equipment photo for the "Why Mungale" third column.
-    TODO(doctor): need a real photo of the laser machine or operation
-    theatre and its correct name — drop it at this path, then set the
-    caption to describe what is visibly shown. */
 export const WHY_EQUIPMENT_SRC = "/images/home/why-equipment.webp";
 
 /** True when this image set may be rendered right now. */

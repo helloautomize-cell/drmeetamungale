@@ -43,9 +43,6 @@ export const CLINIC_OPENING_HOURS = [
 // Same directions URL linked in the footer and location block.
 export const CLINIC_HAS_MAP =
   "https://www.google.com/maps/search/?api=1&query=Mungale+Eye+Hospital+Kothi+Vadodara";
-// TODO(owner): no consultation fee is published anywhere on the site —
-// "₹₹" is a neutral price-level placeholder until the real fee range is
-// confirmed. Replace with e.g. "₹800 - ₹1500" once known.
 export const CLINIC_PRICE_RANGE = "₹₹";
 
 export function physicianId(key: ReviewerKey): string {

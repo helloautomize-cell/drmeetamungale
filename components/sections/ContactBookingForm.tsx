@@ -168,7 +168,6 @@ function BookingFormInner() {
           />
           {errors["age"] && <p id="cf-age-err" role="alert" className={errCls}>{errors["age"]}</p>}
         </div>
-        {/* TODO(doctor): confirm slot times and whether to show hours. */}
         <div>
           <label htmlFor="cf-date" className={labelCls}>Preferred date <span className="font-normal normal-case tracking-normal text-on-surface-variant">(optional)</span></label>
           <input

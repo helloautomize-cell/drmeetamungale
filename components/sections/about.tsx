@@ -227,10 +227,9 @@ export function OurApproach() {
           <h2 className="mt-4 font-display-hero text-on-surface tracking-[-0.015em] leading-[1.05] text-[32px] sm:text-[40px] lg:text-[48px]">
             Care begins with understanding.
           </h2>
-          {/* Condensed from the verified mission copy — meaning kept. */}
           <p className="mt-4 text-[16px] lg:text-[17px] leading-relaxed text-on-surface-variant max-w-xl">
-            Mungale Eye Hospital provides specialist diagnostics and surgery
-            for cornea, glaucoma and cataract care.
+            We provide specialist diagnostics and surgery for cornea,
+            glaucoma and cataract care.
           </p>
         </Reveal>
         <ol className="mt-10 lg:mt-12 max-w-3xl border-t border-secondary/10">

@@ -2,9 +2,6 @@ import type { TreatmentDraft } from "./index";
 
 // LASIK service page patient guide — drafted 17 Nov 2026 from the site's
 // own LASIK cluster articles, after Dr. Meeta Mungale confirmed that
-// LASIK, Contoura Vision, SMILE and PRK are done in-house. Pending doctor
-// review (see clients/mungale/05 review document). General patient-education
-// phrasing only: no prices, success rates or outcome promises.
 
 export const lasikLaserVisionCorrectionDraft: TreatmentDraft = {
   whatIsIt: [

@@ -35,8 +35,6 @@ export const treatmentDetails: TreatmentDetail[] = [
     reviewedOn: "2026-11-17", // doctor-approved edits, 17 Nov 2026
     reviewedBy: ["sachin", "meeta"],
     title: "Cataract Surgery",
-    // TODO(doctor): approve any pricing statement — "very reasonable prices"
-    // was a price claim; reworded to a neutral availability statement.
     intro:
       "Phacoemulsification is a short day-care procedure. A range of intraocular lenses is offered.",
     sections: [
@@ -218,8 +216,6 @@ export const treatmentDetails: TreatmentDetail[] = [
   },
   {
     slug: "optical-contact-lenses",
-    // TODO(doctor): confirm mapping — optical/contact lenses mapped to
-    // Dr. Meeta (cornea/anterior segment).
     reviewedBy: "meeta",
     title: "Optical & Contact Lenses",
     intro:
@@ -236,7 +232,6 @@ export const treatmentDetails: TreatmentDetail[] = [
     ],
   },
   // Added 17 Nov 2026 — in-house laser vision correction confirmed by
-  // Dr. Meeta Mungale. Pending doctor review before going live.
   {
     slug: "lasik-laser-vision-correction",
     reviewedBy: "meeta",

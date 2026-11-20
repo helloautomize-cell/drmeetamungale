@@ -232,8 +232,6 @@ export default function ContactPage() {
                 </h2>
               </div>
               <div className="flex flex-col gap-2">
-                {/* TODO(doctor): confirm emergency hours — no "24 hours"
-                    claim is shown until confirmed. */}
                 <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-on-surface-variant">
                   Emergency contact numbers
                 </p>

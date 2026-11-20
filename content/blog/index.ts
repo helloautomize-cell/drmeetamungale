@@ -131,9 +131,6 @@ const allBlogPosts: BlogPostMeta[] = [
     reviewedBy: ["sachin", "meeta"],
     title: "Cataract Surgery: Symptoms, When Surgery Is Needed, Lens Options, Procedure & Recovery",
     url: "/blog/cataract-surgery-guide/",
-    // TODO(doctor): AI-generated cover — the before/after eye inset could
-    // be read as a promised surgical result. Swap for a real photo if that
-    // is a concern.
     coverImage: "/images/blog/cataract-surgery-guide-cover.webp",
     coverWidth: 1280,
     coverHeight: 720,
@@ -185,8 +182,6 @@ const allBlogPosts: BlogPostMeta[] = [
     reviewedBy: "sachin",
     title: "Glaucoma: Symptoms, Causes, Eye Pressure Tests & Treatment",
     url: "/blog/glaucoma-symptoms-causes-treatment/",
-    // TODO(doctor): AI-generated cover — the tonometry device shows a
-    // third-party brand logo. Swap for a real photo if that is a concern.
     coverImage: "/images/blog/glaucoma-symptoms-causes-treatment-cover.webp",
     coverWidth: 1280,
     coverHeight: 720,

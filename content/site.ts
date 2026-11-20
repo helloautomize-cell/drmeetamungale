@@ -16,10 +16,6 @@ export const siteConfig = {
   // Primary = appointments. Landline = reception. Emergency numbers are
   // for emergencies only. Display strings only — every tel:/wa.me href is
   // built by lib/contact-links.ts (drops the trunk 0 after +91).
-  // TODO(doctor): confirm emergency hours — the site must not claim 24h.
-  // Confirmed by Dr. Meeta Mungale (17 Nov 2026): +91 81402 50055 is a
-  // real emergency number, separate from the appointment line — not the
-  // insurance desk. Insurance queries go to the main appointment number.
   phone: "+91 81400 50055", // CONFIRMED main number — printed on Dr. Meeta Mungale's letterhead.
   landline: "+91 265 243 0101",
   emergencyPhone: "+91 97233 11209",
@@ -49,13 +45,8 @@ export const siteConfig = {
   stats: {
     yearsVerified: 19, // Established 24th June, 2007 — "Over 19 years" is the single approved figure (see EXPERIENCE_CLAIM).
     yearsClaim: "Over 19 years", // Single source: EXPERIENCE_CLAIM. Update deliberately in 2027.
-    // NOTE: patient/surgery counts are NOT rendered anywhere on the site —
-    // unverified claims stay out of view until the client confirms exact
-    // figures. Homepage chips show verified numbers only.
     patientsClaim: "40,000+",
-    patientsVerifiedNote: "NOT VERIFIED — needs client confirmation; do not render until confirmed",
     surgeriesClaim: "15,000+",
-    surgeriesVerifiedNote: "NOT VERIFIED — needs client confirmation; do not render until confirmed",
   },
   navTree: [
     { label: "About", href: "/about-us/", subItems: [] },

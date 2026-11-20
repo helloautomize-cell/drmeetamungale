@@ -68,14 +68,12 @@ export const GLOSSARY = {
       "Blockage of the tiny oil glands in the eyelids, a common cause of dry eye.",
     needsReview: true,
   },
-  // TODO(doctor): explanation needs the doctor's own wording.
   idra: {
     short: "IDRA",
     full: "Dry Eye Analysis (IDRA)",
     explanation: "",
     needsReview: true,
   },
-  // TODO(doctor): explanation needs the doctor's own wording.
   eEye: {
     short: "E-Eye",
     full: "E-Eye",

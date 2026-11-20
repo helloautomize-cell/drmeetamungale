@@ -230,8 +230,6 @@ export function Header() {
                   <Clock className="w-3.5 h-3.5" aria-hidden="true" />
                   {siteConfig.hours.weekdays} · {siteConfig.hours.time}
                 </span>
-                {/* TODO(doctor): confirm emergency hours — no "24 hours"
-                    claim is shown until confirmed. */}
                 <a
                   href={telHref(siteConfig.emergencyPhone)}
                   className="flex items-center gap-1.5 font-semibold text-[#ff8f8f] hover:text-white transition-colors duration-200"

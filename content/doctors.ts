@@ -116,7 +116,6 @@ export const doctors: Doctor[] = [
       "Ophthalmic surgeon and glaucoma specialist who heads the glaucoma department at Mungale Eye Hospital.",
     imageUrl: "/images/doctors/Dr-Sachin.jpg",
     alt: "Dr. Sachin Mungale at the slit lamp",
-    // TODO(doctor): society memberships not in CV — none listed on profile.
     education: [
       { degree: "MBBS", institution: "Baroda Medical College", years: "1993–1999" },
       { degree: "MS (Ophthalmology)", institution: "Baroda Medical College", years: "2000–2003" },
@@ -228,14 +227,11 @@ export const doctors: Doctor[] = [
     // Newest first — sorted in code by `start` (see sortedExperience()).
     experienceHistory: [
       {
-        // TODO(doctor): CV says "Cornea Clinic, Kothi, Baroda (private
-        // practice)". Confirm the site should say Mungale Eye Hospital.
         role: "Consultant, Cornea & Anterior Segment — Mungale Eye Hospital, Vadodara",
         years: "Nov 2009 – Present",
         start: "2009-11",
       },
       {
-        // TODO(doctor): in CV but not in her change request; confirm include.
         role: "Consultant, Cornea & Anterior Segment — New Vision Laser Centre, Vadodara",
         years: "Jun – Oct 2009",
         start: "2009-06",
@@ -313,9 +309,6 @@ export const doctors: Doctor[] = [
       "Invited faculty at Keracon, Cornea Society of India",
       "Faculty at All India Ophthalmological Society (AIOS), Gujarat Ophthalmological Society (GOS) and Baroda Ophthalmological Society (BOS) meetings",
     ],
-    // TODO(doctor): confirm Dr. Sachin is the person in both photos (the
-    // plaque in the award photo may name someone else) and that the other
-    // people shown agree to publication.
     conferencePhotos: [
       {
         src: "/images/home/conference-2024.webp",

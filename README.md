@@ -97,4 +97,4 @@ Deployed on Vercel. `main` → production. Preview deployments are
 automatically `noindex`ed by the header rule above — do not remove it.
 Booking needs no secrets or env vars in the host.
 
-Built and marketed by Automize Media Labs - https://www.automizemedialabs.com/
+Powered by Automize Media Labs - https://www.automizemedialabs.com/

@@ -19,14 +19,13 @@ const states = [
     value: "19+",
     label: "Over 19 years of specialist eye care",
     heading: "Experience that compounds over time.",
-    body: "Established in 2007, Mungale Eye Hospital has grown into a referral center for complex cornea and glaucoma cases.",
+    body: "We opened in 2007 and have grown into a referral centre for complex cornea and glaucoma cases.",
   },
   {
     index: "02",
     value: "LVPEI",
     label: "Fellowship-trained cornea surgeon",
     heading: "Depth you can count.",
-    // NMC-03: surgery counts are prohibited — credentials line instead.
     body: "Dr. Meeta Mungale is a fellowship-trained cornea surgeon: DALK, DSEK, DMEK, PK.",
   },
   {
@@ -118,9 +117,6 @@ const IMG_WRAP =
 // at about 0.45x (under the 1.3x ceiling), so it can cover the full
 // column height safely. The signboard sits in the top ~40% of the
 // photo, hence object-[50%_18%].
-// TODO(doctor): need a real photo of the laser machine or operation
-// theatre and its correct name for the third column — see
-// WHY_EQUIPMENT_SRC in lib/images.ts.
 function ColumnFigure({ index }: { index: string }) {
   if (index === "01") {
     return (
@@ -189,8 +185,6 @@ function ColumnFigure({ index }: { index: string }) {
       </div>
       {equipmentExists && (
         <figcaption className="mt-2.5 text-[12.5px] text-white/50">
-          {/* TODO(doctor): caption must describe only what the photo
-              visibly shows once the real equipment photo lands. */}
           Equipment at Mungale Eye Hospital
         </figcaption>
       )}

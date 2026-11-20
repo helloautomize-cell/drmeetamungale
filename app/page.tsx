@@ -66,8 +66,6 @@ export default function HomePage() {
       <TrustPillars />
       <PristineDevice />
       <SpecialtiesShowcase />
-      {/* TODO(content): confirm exact visit sequence with the doctors —
-          step copy is generic process language, no source doc exists. */}
       <PatientJourney />
       <DoctorsStory />
       <TeamBand />

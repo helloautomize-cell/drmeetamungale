@@ -11,8 +11,6 @@ import { JourneySticky, type JourneyStep } from "@/components/sections/JourneySt
 // Images: step 1 = real consultation-desk photo; step 2 = real slit-lamp
 // exam (CONSENT-GATED → falls back to the diagnostics still-life);
 // steps 3–4 = still-lifes. Copy unchanged.
-// TODO(content): confirm the exact visit sequence with the doctors —
-// copy is generic process language, no source document exists.
 
 const STEPS: JourneyStep[] = [
   {

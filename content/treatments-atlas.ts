@@ -415,7 +415,6 @@ export const atlasTreatments: AtlasTreatment[] = [
     details: [
       {
         title: "Ellips FXO",
-        // TODO(doctor): approve any pricing statement — price claim reworded.
         body: "Ellips FXO AMO Phaco Machine (Sovereign Compact System With Advanced Ellips FXO Technology): phacoemulsification is a short day-care procedure.",
       },
       {

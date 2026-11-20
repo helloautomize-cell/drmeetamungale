@@ -304,17 +304,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               <BlogTocCollapsible items={tocItems} />
             </div>
             <div className="mt-6">
-              {/* Unconfirmed support articles carry no reviewer claim:
-                  the byline names the hospital until the doctor confirms. */}
               {post.reviewConfirmed === false ? (
                 <p className="font-body-sm text-body-sm text-on-surface-variant mt-2">
                   Published by {siteConfig.name}
                 </p>
               ) : (
                 <>
-                  <p className="font-body-sm text-body-sm text-on-surface-variant mt-2">
-                    Written by the {siteConfig.name} team
-                  </p>
                   <MedicalReviewByline reviewedBy={post.reviewedBy} reviewedOn={post.reviewedOn} />
                 </>
               )}

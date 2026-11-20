@@ -309,7 +309,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "Rao HL, Mungale SC, Kumbar T, Parikh RS, Garudadri CS. Evaluation of blotchy pigments in the anterior chamber angle as a sign of angle closure. Indian Journal of Ophthalmology, 2012;60(6):535 to 539. doi:10.4103/0301-4738.103789",
    "Mungale S, Dave P. A novel simplified method for managing inadvertent tube cut during Aurolab aqueous drainage implant surgery. Indian Journal of Ophthalmology, 2019. doi:10.4103/ijo.IJO_1708_18",
@@ -355,7 +355,7 @@
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -801,7 +801,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Gomes JAP, Tan D, Rapuano CJ, et al. Global Consensus on Keratoconus and Ectatic Diseases. Cornea, 2015.",
    "Craig JP, Nichols KK, et al. TFOS DEWS II Definition and Classification Report. The Ocular Surface, 2017.",
@@ -845,7 +845,7 @@
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -1307,7 +1307,7 @@
     "kind": "page"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281, and Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281, and Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "American Association for Pediatric Ophthalmology and Strabismus. Dilating Eye Drops (patient glossary). https://aapos.org/glossary/dilating-eye-drops",
    "Mungale Eye Hospital website: contact, about, treatments and insurance pages (checked 14 November 2026), for all hospital facts."
@@ -1350,9 +1350,14 @@
     "about": {
      "@id": "https://mungaleeyehospital.com/#clinic"
     },
-    "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
-    },
+    "author": [
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
+     },
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
+     }
+    ],
     "reviewedBy": [
      {
       "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -1716,7 +1721,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281, and Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281, and Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "American Academy of Ophthalmology. Comprehensive Adult Medical Eye Evaluation Preferred Practice Pattern (recommended examination intervals for adults).",
    "Mungale Eye Hospital website: doctor profiles, treatments hub, cornea evaluation and glaucoma evaluation pages (checked 14 November 2026), for all doctor and hospital facts."
@@ -1801,9 +1806,14 @@
      }
     ],
     "specialty": "Ophthalmology",
-    "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
-    },
+    "author": [
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
+     },
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
+     }
+    ],
     "reviewedBy": [
      {
       "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -2252,7 +2262,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "American Academy of Ophthalmology. Comprehensive Adult Medical Eye Evaluation Preferred Practice Pattern, 2026 update (intervals unchanged from 2021), as summarised by Review of Optometry.",
    "American Academy of Ophthalmology. Frequency of Ocular Examinations, clinical statement. https://www.aao.org/clinical-statement/frequency-of-ocular-examinations",
@@ -2301,7 +2311,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -2788,7 +2798,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "National Blindness and Visual Impairment Survey India 2015 to 2019 (MoHFW and AIIMS New Delhi): cataract caused 66.2 percent of blindness in people aged 50 and above, as reported by Down To Earth.",
    "American Academy of Ophthalmology. Comprehensive Adult Medical Eye Evaluation Preferred Practice Pattern, 2026 update.",
@@ -2854,7 +2864,7 @@
     ],
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -3209,7 +3219,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "American Academy of Ophthalmology. Cataract in the Adult Eye Preferred Practice Pattern.",
    "American Academy of Ophthalmology. Corneal Ectasia Preferred Practice Pattern.",
@@ -3256,7 +3266,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -3671,7 +3681,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Gomes JAP, Tan D, Rapuano CJ, et al. Global Consensus on Keratoconus and Ectatic Diseases. Cornea, 2015.",
    "American Academy of Ophthalmology. Corneal Ectasia Preferred Practice Pattern.",
@@ -3718,7 +3728,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -4117,7 +4127,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Gomes JAP, Tan D, Rapuano CJ, et al. Global Consensus on Keratoconus and Ectatic Diseases. Cornea, 2015.",
    "American Academy of Ophthalmology. Corneal Ectasia Preferred Practice Pattern.",
@@ -4162,7 +4172,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -4577,7 +4587,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Gomes JAP, Tan D, Rapuano CJ, et al. Global Consensus on Keratoconus and Ectatic Diseases. Cornea, 2015.",
    "Mungale Eye Hospital website: Dr. Meeta Mungale's profile and the cornea evaluation page (checked 14 November 2026), for doctor and hospital facts."
@@ -4638,7 +4648,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -4955,7 +4965,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-39262, with Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281, for the glaucoma section · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-39262, with Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281, for the glaucoma section · Last reviewed 17 November 2026",
   "sources": [
    "Doughty MJ, Zaman ML. Human corneal thickness and its impact on intraocular pressure measures: a review and meta-analysis approach. Survey of Ophthalmology, 2000;44:367 to 408. doi:10.1016/S0039-6257(00)00110-7",
    "Brandt JD, et al. Central corneal thickness in the Ocular Hypertension Treatment Study (OHTS). Ophthalmology, 2001.",
@@ -4999,9 +5009,14 @@
      "@id": "https://mungaleeyehospital.com/answers/pachymetry-corneal-thickness-test/#test"
     },
     "specialty": "Ophthalmology",
-    "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
-    },
+    "author": [
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
+     },
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
+     }
+    ],
     "reviewedBy": [
      {
       "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -5371,7 +5386,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Gomes JAP, Tan D, Rapuano CJ, et al. Global Consensus on Keratoconus and Ectatic Diseases. Cornea, 2015.",
    "American Academy of Ophthalmology. Corneal Ectasia Preferred Practice Pattern.",
@@ -5416,7 +5431,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -5771,7 +5786,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "American Academy of Ophthalmology. Bacterial Keratitis Preferred Practice Pattern.",
    "American Academy of Ophthalmology. Corneal Ectasia Preferred Practice Pattern.",
@@ -5837,7 +5852,7 @@
     ],
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -6232,7 +6247,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Gomes JAP, Tan D, Rapuano CJ, et al. Global consensus on keratoconus and ectatic diseases. Cornea. 2015;34(4):359 to 369. doi:10.1097/ICO.0000000000000408",
    "American Academy of Ophthalmology Preferred Practice Pattern Cornea/External Disease Panel. Corneal Ectasia Preferred Practice Pattern. Ophthalmology. 2024;131(4):P205 to P246. doi:10.1016/j.ophtha.2023.12.038",
@@ -6283,7 +6298,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -6699,7 +6714,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Ambrus A, Mian SI, Viriya ET, et al. Corneal Edema and Opacification Preferred Practice Pattern. Ophthalmology. 2024;131(4):P245 to P303. doi:10.1016/j.ophtha.2023.12.039",
    "Australian Corneal Graft Registry. 2024 Annual Report. Flinders University, October 2024 (Kaplan-Meier graft survival: PK for keratoconus 94% at 5 years, 88% at 10 years).",
@@ -6749,7 +6764,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -7124,7 +7139,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Rhee MK, Ahmad S, Amescua G, et al. Bacterial Keratitis Preferred Practice Pattern. Ophthalmology. 2024;131(4):P87 to P133.",
    "Srinivasan M, Gonzales CA, George C, et al. Epidemiology and aetiological diagnosis of corneal ulceration in Madurai, south India. Br J Ophthalmol. 1997;81(11):965 to 971. doi:10.1136/bjo.81.11.965",
@@ -7177,7 +7192,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -7581,7 +7596,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "American Academy of Ophthalmology Preferred Practice Pattern Cornea/External Disease Panel. Corneal Ectasia Preferred Practice Pattern. Ophthalmology. 2024;131(4):P205 to P246. doi:10.1016/j.ophtha.2023.12.038",
    "Gomes JAP, Tan D, Rapuano CJ, et al. Global consensus on keratoconus and ectatic diseases. Cornea. 2015;34(4):359 to 369. doi:10.1097/ICO.0000000000000408",
@@ -7626,7 +7641,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -8039,7 +8054,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. The Ocular Surface. 2017;15(3):276 to 283.",
    "Jones L, Downie LE, Korb D, et al. TFOS DEWS II Management and Therapy Report. The Ocular Surface. 2017;15(3):575 to 628.",
@@ -8088,7 +8103,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -8460,7 +8475,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. The Ocular Surface. 2017;15(3):276 to 283.",
    "Amescua G, Ahmad S, Cheung AY, et al. Dry Eye Syndrome Preferred Practice Pattern. Ophthalmology. 2024;131(4):P1 to P49.",
@@ -8504,7 +8519,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -8871,7 +8886,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Wolffsohn JS, Lingham G, Downie LE, et al. TFOS Lifestyle: Impact of the digital environment on the ocular surface. The Ocular Surface. 2023;28:213 to 252.",
    "Talens-Estarelles C, Cerviño A, García-Lázaro S, Fogelton A, Sheppard A, Wolffsohn JS. The effects of breaks on digital eye strain, dry eye and binocular vision: Testing the 20-20-20 rule. Contact Lens and Anterior Eye. 2022; article 101744. doi:10.1016/j.clae.2022.101744",
@@ -8917,7 +8932,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -9326,7 +9341,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Jones L, Downie LE, Korb D, et al. TFOS DEWS II Management and Therapy Report. The Ocular Surface. 2017;15(3):575 to 628.",
    "Dry Eye Assessment and Management Study Research Group. n-3 Fatty Acid Supplementation for the Treatment of Dry Eye Disease. N Engl J Med. 2018;378(18):1681 to 1690. doi:10.1056/NEJMoa1709691",
@@ -9372,7 +9387,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -9790,7 +9805,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "European Glaucoma Society. Terminology and Guidelines for Glaucoma, 5th Edition. Br J Ophthalmol. 2021;105(Suppl 1):1 to 169. doi:10.1136/bjophthalmol-2021-egsguidelines",
    "Gedde SJ, Vinod K, Wright MM, et al. Primary Open-Angle Glaucoma Preferred Practice Pattern. Ophthalmology. 2021;128(1):P71 to P150.",
@@ -9839,7 +9854,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -10234,7 +10249,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "Kass MA, Heuer DK, Higginbotham EJ, et al. The Ocular Hypertension Treatment Study: a randomized trial determines that topical ocular hypotensive medication delays or prevents the onset of primary open-angle glaucoma. Arch Ophthalmol. 2002;120(6):701 to 713.",
    "Gordon MO, Beiser JA, Brandt JD, et al. The Ocular Hypertension Treatment Study: baseline factors that predict the onset of primary open-angle glaucoma. Arch Ophthalmol. 2002;120(6):714 to 720.",
@@ -10280,7 +10295,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -10652,7 +10667,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "Wolfs RCW, Klaver CCW, Ramrattan RS, et al. Genetic risk of primary open-angle glaucoma: population-based familial aggregation study. Arch Ophthalmol. 1998;116(12):1640 to 1645.",
    "European Glaucoma Society. Terminology and Guidelines for Glaucoma, 5th Edition. Br J Ophthalmol. 2021;105(Suppl 1):1 to 169.",
@@ -10697,7 +10712,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -11072,7 +11087,7 @@
     "kind": "page"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "Gazzard G, Konstantakopoulou E, Garway-Heath D, et al. Selective laser trabeculoplasty versus eye drops for first-line treatment of ocular hypertension and glaucoma (LiGHT): a multicentre randomised controlled trial. Lancet. 2019;393(10180):1505 to 1516.",
    "Heijl A, Leske MC, Bengtsson B, et al. Reduction of intraocular pressure and glaucoma progression: results from the Early Manifest Glaucoma Trial. Arch Ophthalmol. 2002;120(10):1268 to 1279.",
@@ -11125,7 +11140,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -11506,7 +11521,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "Heijl A, Leske MC, Bengtsson B, et al. Reduction of intraocular pressure and glaucoma progression: results from the Early Manifest Glaucoma Trial. Arch Ophthalmol. 2002;120(10):1268 to 1279.",
    "European Glaucoma Society. Terminology and Guidelines for Glaucoma, 5th Edition. Br J Ophthalmol. 2021;105(Suppl 1):1 to 169.",
@@ -11550,7 +11565,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -11933,7 +11948,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281, and Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281, and Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Miller KM, Oetting TA, Tweeten JP, et al. Cataract in the Adult Eye Preferred Practice Pattern. Ophthalmology. 2022;129(1):P1 to P126.",
    "National Programme for Control of Blindness and Visual Impairment. National Blindness and Visual Impairment Survey India 2015 to 2019. Ministry of Health and Family Welfare, Government of India.",
@@ -11981,9 +11996,14 @@
      "@id": "https://mungaleeyehospital.com/answers/choosing-cataract-surgeon-lens-recovery/#procedure"
     },
     "specialty": "Ophthalmology",
-    "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
-    },
+    "author": [
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
+     },
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
+     }
+    ],
     "reviewedBy": [
      {
       "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -12345,7 +12365,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262, with Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262, with Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "Miller KM, Oetting TA, Tweeten JP, et al. Cataract in the Adult Eye Preferred Practice Pattern. Ophthalmology. 2022;129(1):P1 to P126.",
    "National Institute for Health and Care Excellence. Cataracts in adults: management. NICE guideline NG77, 2017.",
@@ -12389,9 +12409,14 @@
      "@id": "https://mungaleeyehospital.com/answers/cloudy-vision-glare-cataract-when-surgery/#condition"
     },
     "specialty": "Ophthalmology",
-    "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
-    },
+    "author": [
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
+     },
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
+     }
+    ],
     "reviewedBy": [
      {
       "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -12773,7 +12798,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Glaucoma Fellowship (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-12281 · Last reviewed 17 November 2026",
   "sources": [
    "National Programme for Control of Blindness and Visual Impairment (NPCBVI), Ministry of Health and Family Welfare, Government of India.",
    "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PMJAY), National Health Authority; PMJAY-MA, Government of Gujarat.",
@@ -12819,7 +12844,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
@@ -13131,7 +13156,7 @@
     "kind": "answer"
    }
   ],
-  "authorNote": "Prepared by the Mungale Eye Hospital team. Medically reviewed and approved by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
+  "authorNote": "Written and medically reviewed by Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad) · Gujarat Medical Council Reg. No. G-39262 · Last reviewed 17 November 2026",
   "sources": [
    "Stapleton F, Keay L, Edwards K, et al. The incidence of contact lens-related microbial keratitis in Australia. Ophthalmology. 2008;115(10):1655 to 1662.",
    "Mungale Eye Hospital website: optical and contact lenses page (reviewed 3 October 2026), lens list, GL7000 lensometer description and Dr. Meeta Mungale's profile."
@@ -13175,7 +13200,7 @@
     },
     "specialty": "Ophthalmology",
     "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
+     "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
     },
     "reviewedBy": {
      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
@@ -13464,7 +13489,7 @@
     "kind": "page"
    }
   ],
-  "authorNote": "Written by the Mungale Eye Hospital team and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281, and Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-39262. First published 30 July 2025 as a blog post; moved to Patient Answers and updated 17 November 2026.",
+  "authorNote": "Written and medically reviewed by Dr. Sachin Mungale, MBBS, MS (Ophthalmology), Fellowship in Glaucoma (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-12281, and Dr. Meeta Mungale, MBBS, MS (Ophthalmology), DNB, Fellowship in Cornea and Anterior Segment (L V Prasad Eye Institute, Hyderabad), Gujarat Medical Council Reg. No. G-39262. First published 30 July 2025 as a blog post; moved to Patient Answers and updated 17 November 2026.",
   "sources": [
    "World Health Organization. World report on vision, 2019. https://www.who.int/publications/i/item/9789241516570"
   ],
@@ -13490,9 +13515,14 @@
     "datePublished": "2025-07-30",
     "dateModified": "2026-11-17",
     "lastReviewed": "2026-11-17",
-    "author": {
-     "@id": "https://mungaleeyehospital.com/#clinic"
-    },
+    "author": [
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/sachin-mungale/#physician"
+     },
+     {
+      "@id": "https://mungaleeyehospital.com/doctors/meeta-mungale/#physician"
+     }
+    ],
     "publisher": {
      "@id": "https://mungaleeyehospital.com/#clinic"
     },

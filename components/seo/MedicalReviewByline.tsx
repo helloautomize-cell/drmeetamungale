@@ -35,7 +35,7 @@ export function MedicalReviewByline({
   const date = formatReviewDate(reviewedOn ?? MEDICAL_REVIEW_DATE);
   return (
     <p className="font-body-sm text-body-sm text-on-surface-variant mt-2">
-      Medically reviewed by{" "}
+      Written and medically reviewed by{" "}
       {keys.map((key, i) => {
         const d = getDoctorByKey(key);
         return (

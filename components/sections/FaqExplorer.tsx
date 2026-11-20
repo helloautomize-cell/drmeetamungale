@@ -32,8 +32,6 @@ function linkifyAppointment(text: string): React.ReactNode[] {
       ),
     },
     {
-      // TODO(doctor): confirm role of 8140250055 — the FAQ answer lists it
-      // as a booking line (appointment role), not emergency.
       match: siteConfig.insurancePhone,
       node: (key) => (
         <a key={key} href={telHref(siteConfig.insurancePhone)} className="font-bold text-on-surface underline decoration-primary-fixed/60 underline-offset-4 hover:decoration-primary-fixed">

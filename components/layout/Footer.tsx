@@ -255,8 +255,6 @@ export function Footer() {
                   className="w-1.5 h-1.5 rounded-full bg-primary shrink-0"
                 />
                 <span>
-                  {/* TODO(doctor): confirm emergency hours — no "24 hours"
-                      claim is shown until confirmed. */}
                   Emergency contact numbers:{" "}
                   <a
                     href={telHref(siteConfig.emergencyPhone)}
@@ -326,7 +324,7 @@ export function Footer() {
             </nav>
           </div>
           <p className="mt-4 text-left text-[12.5px] text-white/45">
-            Built &amp; Marketed by{" "}
+            Powered by{" "}
             <a
               href="https://www.automizemedialabs.com/"
               target="_blank"

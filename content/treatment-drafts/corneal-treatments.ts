@@ -1,7 +1,6 @@
 import type { TreatmentDraft } from "./index";
 
 // DRAFT — unreviewed medical copy. Reviewer: Dr. Meeta Mungale (cornea).
-// TODO(doctor): approve any fee statement in costAndInsurance.
 
 export const cornealTreatmentsDraft: TreatmentDraft = {
   whatIsIt: [

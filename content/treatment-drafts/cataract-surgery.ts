@@ -1,7 +1,6 @@
 import type { TreatmentDraft } from "./index";
 
 // DRAFT — unreviewed medical copy. Reviewer: both doctors (shared area).
-// TODO(doctor): approve any fee statement in costAndInsurance.
 
 export const cataractSurgeryDraft: TreatmentDraft = {
   whatIsIt: [

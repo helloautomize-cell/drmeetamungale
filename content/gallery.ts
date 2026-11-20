@@ -47,9 +47,6 @@ const allGalleryPhotos: GalleryPhoto[] = [
   { src: G + "Dr-Sachin.jpg", alt: "Dr. Sachin Mungale", width: 1200, height: 1600, group: "moments" },
   // Conference photographs — hidden until approved. Captions use only
   // what is visible on the banners; alt text names no person.
-  // TODO(doctor): confirm Dr. Sachin is the person in both photos (the
-  // plaque in the award photo may name someone else) and that the other
-  // people shown agree to publication.
   {
     src: "/images/home/conference-2024.webp",
     alt: "A speaker at a podium during the OphthaQuest 2024 conference, with a presentation screen and seated panelists behind",
