@@ -198,7 +198,7 @@ export const doctors: Doctor[] = [
     bio: "Dr. Meeta Mungale is an ophthalmic surgeon and cornea specialist. She holds an MS and DNB in Ophthalmology and completed a fellowship in cornea and anterior segment at the L V Prasad Eye Institute, Hyderabad, where she later served as faculty. Her corneal transplant practice covers lamellar procedures such as Deep Anterior Lamellar Keratoplasty (DALK), Descemet's Stripping Endothelial Keratoplasty (DSEK) and Descemet Membrane Endothelial Keratoplasty (DMEK), and she treats keratoconus, ocular surface disease, cataract and refractive errors. Her primary focus is corneal infections (infectious keratitis), and her current interests include dry eye disease and Meibomian Gland Dysfunction, with newer diagnostics and treatments such as Dry Eye Analysis (IDRA) and E-Eye treatments.",
     description:
       "Ophthalmic surgeon and cornea specialist; fellowship-trained in cornea and anterior segment at L V Prasad Eye Institute, Hyderabad.",
-    imageUrl: "/images/doctors/DrMeeta-2.webp",
+    imageUrl: "/images/mungale/real/doctor-meeta-desk.webp",
     alt: "Dr. Meeta Mungale writing at her desk",
     education: [
       {
