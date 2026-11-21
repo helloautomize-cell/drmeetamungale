@@ -142,16 +142,16 @@ function ColumnFigure({ index }: { index: string }) {
       <figure className="mt-6 flex flex-1 flex-col">
         <div className={IMG_WRAP + " aspect-[4/5] lg:aspect-auto lg:min-h-[280px]"}>
           <Image
-            src="/images/home/why-consultation.webp"
-            alt="Dr. Sachin Mungale seated beside a slit lamp examination unit."
+            src="/images/mungale/real/doctor-meeta-desk.webp"
+            alt="Dr. Meeta Mungale at her consultation desk at Mungale Eye Hospital."
             fill
             sizes={SIZES}
             loading="lazy"
-            className="object-cover object-[50%_35%]"
+            className="object-cover object-[50%_20%]"
           />
         </div>
         <figcaption className="mt-2.5 text-[12.5px] text-white/50">
-          Dr. Sachin Mungale, glaucoma specialist
+          Dr. Meeta Mungale, cornea specialist
         </figcaption>
       </figure>
     );
