@@ -48,8 +48,6 @@ export const REAL = {
   team:        { d: r('team-wide', 1920, 1200),  m: r('team-mobile', 1200, 900) },
 } as const;
 
-export const WHY_EQUIPMENT_SRC = "/images/home/why-equipment.webp";
-
 /** True when this image set may be rendered right now. */
 export function canShow(set: ImgSet): boolean {
   const needsConsent = set.d.consent === "patient" || set.m?.consent === "patient";

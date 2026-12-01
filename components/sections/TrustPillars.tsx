@@ -1,17 +1,12 @@
-import fs from "fs";
-import path from "path";
 import Image from "next/image";
 import { ArtImage } from "@/components/ui/ArtImage";
 import { Reveal } from "@/components/ui/motion";
-import { IMG, WHY_EQUIPMENT_SRC } from "@/lib/images";
+import { IMG } from "@/lib/images";
 
-// ─── Why Mungale (quiet-luxury reset, spec §5.4) — dark ink-navy band.
-// A generated lens artwork carries the header band and melts into navy;
-// below it the three figures sit as STATIC text — the only place stats
-// appear on the page. No circles, no column photos, no scrubs, no
-// count-ups. NMC-02/NMC-03: testimonials, review quotes and surgery
-// counts are prohibited, so the middle column carries Dr. Meeta's
-// fellowship credential instead of the old "500+" figure.
+// ─── Why Mungale — dark ink-navy band.
+// Lens artwork carries the header band; below it the three figures are
+// static text. The middle column uses Dr. Meeta's fellowship credential
+// rather than a surgery count.
 
 const states = [
   {
@@ -112,11 +107,9 @@ const SIZES = "(min-width: 1024px) 400px, 90vw";
 const IMG_WRAP =
   "relative flex-1 overflow-hidden rounded-[20px] ring-1 ring-white/10";
 
-// Real photographs only — never an upscaled file. The entrance source is
-// 1536x1024 (downscaled to 800x533); at ~360px column width it renders
-// at about 0.45x (under the 1.3x ceiling), so it can cover the full
-// column height safely. The signboard sits in the top ~40% of the
-// photo, hence object-[50%_18%].
+// The columns use real photographs of the hospital entrance, Dr. Meeta at
+// her desk, and both doctors together. Focal-point positioning keeps the
+// signboard and faces in frame.
 function ColumnFigure({ index }: { index: string }) {
   if (index === "01") {
     return (
@@ -157,37 +150,25 @@ function ColumnFigure({ index }: { index: string }) {
     );
   }
 
-  const equipmentExists = fs.existsSync(
-    path.join(process.cwd(), "public", WHY_EQUIPMENT_SRC)
-  );
-  return (
-    <figure className="mt-6 flex flex-1 flex-col">
-      <div className={IMG_WRAP + " aspect-[4/5] lg:aspect-auto lg:min-h-[280px]"}>
-        {equipmentExists ? (
+  if (index === "03") {
+    return (
+      <figure className="mt-6 flex flex-1 flex-col">
+        <div className={IMG_WRAP + " aspect-[4/5] lg:aspect-auto lg:min-h-[280px]"}>
           <Image
-            src={WHY_EQUIPMENT_SRC}
-            alt=""
+            src="/images/home/why-doctors.webp"
+            alt="Dr. Sachin Mungale, glaucoma specialist, and Dr. Meeta Mungale, cornea specialist, in white coats at Mungale Eye Hospital, Vadodara."
             fill
             sizes={SIZES}
             loading="lazy"
-            className="object-cover"
+            className="object-cover object-[50%_20%]"
           />
-        ) : (
-          <ArtImage
-            d={IMG.whyLens.d}
-            m={IMG.whyLens.m}
-            alt=""
-            sizes={SIZES}
-            className="absolute inset-0"
-            imgClassName="h-full w-full object-cover object-[70%_50%]"
-          />
-        )}
-      </div>
-      {equipmentExists && (
+        </div>
         <figcaption className="mt-2.5 text-[12.5px] text-white/50">
-          Equipment at Mungale Eye Hospital
+          Dr. Sachin Mungale and Dr. Meeta Mungale
         </figcaption>
-      )}
-    </figure>
-  );
+      </figure>
+    );
+  }
+
+  return null;
 }
