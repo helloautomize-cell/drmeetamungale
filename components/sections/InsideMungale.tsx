@@ -29,7 +29,7 @@ function Caption({ dark }: { dark?: boolean }) {
           (dark ? "text-porcelain/70" : "text-primary-fixed")
         }
       >
-        Inside Mungale
+        Inside Mungale Eye Hospital
       </p>
       <p
         className={

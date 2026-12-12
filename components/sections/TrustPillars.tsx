@@ -1,12 +1,9 @@
 import Image from "next/image";
-import { ArtImage } from "@/components/ui/ArtImage";
 import { Reveal } from "@/components/ui/motion";
-import { IMG } from "@/lib/images";
 
 // ─── Why Mungale — dark ink-navy band.
-// Lens artwork carries the header band; below it the three figures are
-// static text. The middle column uses Dr. Meeta's fellowship credential
-// rather than a surgery count.
+// A plain navy header; below it the three figures are static text. The middle column uses
+// Dr. Meeta's fellowship credential rather than a surgery count.
 
 const states = [
   {
@@ -35,37 +32,17 @@ const states = [
 export function TrustPillars() {
   return (
     <section className="bg-ink-navy">
-      {/* Header band — lens artwork, right-anchored on desktop and low
-          on mobile; bottom gradient melts it into the navy field. */}
-      <div className="relative h-[440px] md:h-[560px]">
-        <ArtImage
-          d={IMG.whyLens.d}
-          m={IMG.whyLens.m}
-          alt=""
-          className="absolute inset-0"
-          imgClassName="h-full w-full object-cover object-[center_bottom] md:object-[right_center]"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-[linear-gradient(180deg,rgba(16,27,43,0)_30%,rgba(16,27,43,0.55)_62%,#101b2b_96%)]"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-[linear-gradient(90deg,rgba(16,27,43,0.72)_0%,rgba(16,27,43,0.25)_55%,rgba(16,27,43,0)_80%)]"
-        />
-        <Reveal className="relative z-10 mx-auto flex h-full max-w-site flex-col justify-end px-6 pb-12 lg:px-gutter lg:pb-16">
-          <div className="max-w-[560px]">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#ff8f8f]">
-              Why Mungale
-            </p>
-            <h2 className="mt-4 font-display-hero text-white tracking-[-0.015em] leading-[1.04] text-[36px] sm:text-[44px] lg:text-[54px]">
-              Specialist care, with the time to explain.
-            </h2>
-            {/* Structural microcopy, not a claim. */}
-            <p className="mt-4 text-[16px] text-white/60">
-              Three numbers. One story.
-            </p>
-          </div>
+      <div className="mx-auto max-w-site px-6 pt-[88px] pb-12 lg:px-gutter lg:pt-28 lg:pb-16">
+        <Reveal className="max-w-[640px]">
+          <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#ff8f8f]">
+            Why Mungale
+          </p>
+          <h2 className="mt-4 font-display-hero text-white tracking-[-0.015em] leading-[1.04] text-[36px] sm:text-[44px] lg:text-[58px]">
+            Specialist care, with the <em className="italic text-[#ff8f8f]">time</em> to explain.
+          </h2>
+          <p className="mt-4 text-[16px] text-white/60">
+            Three numbers. One story.
+          </p>
         </Reveal>
       </div>
 
@@ -172,3 +149,4 @@ function ColumnFigure({ index }: { index: string }) {
 
   return null;
 }
+

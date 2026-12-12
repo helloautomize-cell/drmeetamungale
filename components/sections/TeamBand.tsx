@@ -2,7 +2,7 @@ import { ArtImage } from "@/components/ui/ArtImage";
 import { Reveal } from "@/components/ui/motion";
 import { REAL } from "@/lib/images";
 
-// ─── Team — "A small team, big on care." ───────────────────────────────
+// ─── Team — "The people behind your care." ───────────────────────────────
 // The whole Mungale team in the lobby, in a large 28px-radius container
 // capped at the photo's native 1920px so it is never upscaled. Heading
 // and supporting line are the hospital's own copy (briefed). The facts
@@ -21,7 +21,7 @@ export function TeamBand() {
             Our team
           </p>
           <h2 className="mt-4 font-display-hero text-on-surface tracking-[-0.015em] leading-[1.05] text-[36px] sm:text-[44px] lg:text-[54px]">
-            A small team, big on care.
+            The people behind your care.
           </h2>
           <p className="mt-4 text-[17px] lg:text-[18px] leading-relaxed text-on-surface-variant">
             Our strength isn&apos;t just in machines or microscopes, it&apos;s in our people.

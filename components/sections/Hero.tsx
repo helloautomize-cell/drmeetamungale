@@ -7,16 +7,14 @@ import { IMG } from "@/lib/images";
 import { siteConfig } from "@/content/site";
 import { telHref } from "@/lib/contact-links";
 import { bookingHref } from "@/lib/booking-links";
+import { OpenStatus } from "@/components/ui/OpenStatus";
 
-// ─── Hero (quiet-luxury reset, spec §5.2) — static, dark, full-bleed.
-// The generated iris artwork fills the section; a left gradient keeps
-// porcelain type readable. Load motion is deliberately minimal: text
-// block fades up once (700ms); image fades from 0.001 with a slow
-// 1.03→1 settle (1600ms). No pin, no scroll scene, no floating chips.
-// Copy unchanged; stats no longer appear here (they live once, in the
-// Why Mungale band).
+// ─── Hero — static, dark, full-bleed.
+// The iris artwork fills the section; a left gradient keeps porcelain
+// type readable. Text fades up once, the image settles from 1.03 to 1.
 
 const SPECIALTIES = ["Cornea", "Glaucoma", "Cataract", "Optical & Contact Lenses"];
+
 
 export function Hero() {
   return (
@@ -80,26 +78,22 @@ export function Hero() {
         className="animate-hero-copy relative z-10 mx-auto max-w-site px-6 lg:px-gutter min-h-[100svh] lg:min-h-[760px] lg:max-h-[1040px] flex flex-col justify-start pt-[132px] md:justify-center md:pt-[140px] md:pb-16"
       >
         <div className="max-w-[620px]">
-          <h1 className="text-[11.5px] lg:text-[12.5px] font-semibold uppercase tracking-[0.16em] text-porcelain/70">
-            Mungale Eye Hospital in Kothi, Vadodara · Since 2007
+          <h1 className="flex items-center gap-3 text-[14px] sm:text-[15px] lg:text-[17px] font-semibold uppercase tracking-[0.2em] text-porcelain/85">
+            <span aria-hidden="true" className="h-[2px] w-8 rounded-full bg-brand-red" />
+            Mungale Eye Hospital
           </h1>
 
-          <p className="mt-5 font-display-hero text-porcelain tracking-[-0.02em] text-[46px] sm:text-[60px] lg:text-[76px] xl:text-[84px] leading-[0.98]">
-            You are{" "}
-            <span className="relative inline-block">
-              <em className="italic text-brand-red">seen</em>
-              <BrandArc className="absolute left-[16%] w-[68%] -bottom-[10px] h-[9px]" />
-            </span>{" "}
-            here.
-          </p>
-
-          <p className="mt-6 text-[18px] lg:text-[19px] leading-[1.6] text-porcelain/80">
-            Specialist eye care in Kothi, Vadodara, built around careful
-            diagnosis, honest conversations and knowing what comes next.
+          <p className="mt-5 font-display-hero text-porcelain tracking-[-0.02em] text-[48px] sm:text-[64px] lg:text-[80px] xl:text-[92px] leading-[0.98]">
+            Simplifying{" "}
+            <span className="relative inline-block whitespace-nowrap">
+              <em className="italic text-brand-red">eye care</em>
+              <BrandArc className="absolute left-[12%] w-[62%] -bottom-[10px] h-[9px]" />
+              .
+            </span>
           </p>
 
           {/* Specialty line — tiny red dot separators */}
-          <p className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12px] lg:text-[13px] font-semibold uppercase tracking-[0.14em] text-porcelain/60">
+          <p className="mt-8 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12px] lg:text-[13px] font-semibold uppercase tracking-[0.14em] text-porcelain/60">
             {SPECIALTIES.map((s, i) => (
               <React.Fragment key={s}>
                 {i > 0 && (
@@ -121,7 +115,7 @@ export function Hero() {
               <p className="text-[14.5px] leading-snug text-porcelain/80">
                 Led by{" "}
                 <span className="text-porcelain font-semibold">
-                  Dr. Sachin &amp; Dr. Meeta Mungale
+                  Dr. Sachin Mungale &amp; Dr. Meeta Mungale
                 </span>
               </p>
               <p className="mt-0.5 text-[13px] leading-snug text-porcelain/60">
@@ -156,18 +150,21 @@ export function Hero() {
             </a>
           </div>
 
-          {/* Trust chip — dark-styled translucent glass */}
-          <p className="mt-7 inline-flex items-center gap-2.5 rounded-full bg-white/[0.08] ring-1 ring-white/[0.14] px-4 py-2 w-fit">
-            <span
-              aria-hidden="true"
-              className="w-[5px] h-[5px] rounded-full bg-brand-red"
-            />
-            <span className="text-[13px] font-semibold text-porcelain/80">
-              Serving Vadodara since 2007
-            </span>
-          </p>
+          <div className="mt-7 flex flex-wrap items-center gap-2.5">
+            <OpenStatus />
+            <p className="inline-flex items-center gap-2.5 rounded-full bg-white/[0.08] ring-1 ring-white/[0.14] px-4 py-2 w-fit">
+              <span
+                aria-hidden="true"
+                className="w-[5px] h-[5px] rounded-full bg-brand-red"
+              />
+              <span className="text-[13px] font-semibold text-porcelain/80">
+                Serving Vadodara since 2007
+              </span>
+            </p>
+          </div>
         </div>
       </div>
+
     </section>
   );
 }

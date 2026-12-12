@@ -329,3 +329,154 @@ html.js .focus-slide[data-active] {
     animation: reveal-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 }
+
+/* WhatsApp button: two soft rings on load, then still. */
+@keyframes wa-ring {
+  0% { transform: scale(1); opacity: 0.45; }
+  100% { transform: scale(1.7); opacity: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wa-ring {
+    animation: wa-ring 1.8s ease-out 1.2s 3;
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-ring {
+    display: none;
+  }
+}
+
+
+/* Reading progress line along the top of the home page. Pure CSS; only
+   shows where scroll-driven animations are supported. */
+.scroll-progress {
+  display: none;
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .scroll-progress {
+      display: block;
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 2px;
+      z-index: 60;
+      background: var(--brand-red);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      animation: scroll-progress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+@keyframes scroll-progress {
+  to { transform: scaleX(1); }
+}
+
+
+/* Eye diagram: parts cross-fade as chapters change. */
+.eye-part {
+  transition:
+    stroke 0.5s ease,
+    fill 0.5s ease,
+    opacity 0.5s ease,
+    stroke-width 0.5s ease,
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.eye-part-on {
+  filter: drop-shadow(0 0 10px rgba(255, 120, 110, 0.45));
+}
+.eye-rays path {
+  stroke-dasharray: 6 8;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .eye-rays-on path {
+    animation: eye-ray-flow 1.2s linear infinite;
+  }
+}
+@keyframes eye-ray-flow {
+  to { stroke-dashoffset: -28; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eye-part {
+    transition: none;
+  }
+}
+
+@keyframes blink-eye {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .blink-eye {
+    animation: blink-eye 4s ease-in-out infinite;
+  }
+}
+
+/* First visit: steps rise in turn, the path draws across, and the little
+   drawings play once. Without JS or with reduced motion all of it is
+   simply shown. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .fv-path .fv-step {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  html.js .fv-path.is-visible .fv-step {
+    opacity: 1;
+    transform: none;
+  }
+  html.js .fv-path .fv-seg {
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  html.js .fv-path.is-visible .fv-seg {
+    clip-path: inset(0 0 0 0);
+  }
+  html.js .fv-path .fv-pop {
+    opacity: 0;
+  }
+  html.js .fv-path.is-visible .fv-pop {
+    animation: fv-pop 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  html.js .fv-path .fv-draw {
+    stroke-dasharray: 160;
+    stroke-dashoffset: 160;
+  }
+  html.js .fv-path.is-visible .fv-draw {
+    transition: stroke-dashoffset 1.2s ease-out 0.5s;
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes fv-pop {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Widefield ring opens out once the figure is in view. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .wf-figure .wf-outer {
+    transform-origin: 220px 220px;
+    transform: scale(0.46);
+    opacity: 0;
+    transition:
+      transform 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.4s,
+      opacity 0.6s ease 0.4s;
+  }
+  html.js .wf-figure.is-visible .wf-outer {
+    transform: none;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.js .wf-figure .wf-vessels path {
+    stroke-dasharray: 420;
+    stroke-dashoffset: 420;
+    transition: stroke-dashoffset 1.6s ease-out 0.2s;
+  }
+  html.js .wf-figure.is-visible .wf-vessels path {
+    stroke-dashoffset: 0;
+  }
+}

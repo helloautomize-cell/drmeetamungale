@@ -1,15 +1,15 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { ArtImage } from "@/components/ui/ArtImage";
 import { Reveal } from "@/components/ui/motion";
-import { IMG } from "@/lib/images";
 import { blogPosts } from "@/content/blog";
 
 // ─── Health Insights — editorial health journal (owner rebuild) ───────
 // Replaces the 2×3 card grid: one large featured article (~58%) + a ruled
 // typographic index (~42%). No cards, no pills, no icons, no gradients.
 // - Featured = newest post (date-ordered data); index = next three.
-// - Covers render at natural intrinsic ratios (coverWidth/coverHeight).
+// - Every article shows its own published cover photo; the index rows
+//   carry a small thumbnail of it.
 // - Kicker stays the neutral "Article" (existing chrome).
 // - All links use existing article routes (/blog/[slug]/, /blog/).
 // Headline choice: "Understand your eyes." — "Know what comes next"
@@ -46,22 +46,18 @@ export function HealthInsights() {
                 className="cta-quiet group block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:rounded-[20px]"
                 aria-label={"Read article: " + featured.title}
               >
-                {/* 16:10 + object-position 50% 82% — the source's subject
-                    sits low; a wide frame crops the empty sky (bug 7). */}
-                <span className="block overflow-hidden rounded-[20px] ring-1 ring-secondary/10 aspect-[16/10]">
-                  {/* Featured = newest post (the cataract guide). Its old
-                      cover mixed before/after eyes + a surgery scene +
-                      baked-in text — a compliance problem — so it renders
-                      the generated artwork instead (quiet-luxury §5.9). */}
-                  <ArtImage
-                    d={IMG.cataract.d}
-                    alt=""
-                    className="h-full w-full"
-                    imgClassName="h-full w-full object-cover object-[50%_82%] transition-transform duration-700 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                <span className="relative block overflow-hidden rounded-[20px] ring-1 ring-secondary/10 aspect-[16/9]">
+                  <Image
+                    src={featured.coverImage}
+                    alt={featured.coverAlt ?? ""}
+                    fill
+                    sizes="(min-width: 1280px) 720px, (min-width: 1024px) 58vw, 92vw"
+                    loading="lazy"
+                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
                   />
                 </span>
                 <span className="mt-5 block text-[11px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
-                  Article
+                  Guide · {featured.readMinutes} min read
                 </span>
                 <span className="mt-2 block font-display-hero text-on-surface tracking-tight leading-tight text-[26px] sm:text-[30px] lg:text-[34px]">
                   {featured.title}
@@ -88,15 +84,20 @@ export function HealthInsights() {
                       className="cta-quiet group flex items-start gap-5 py-6 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:rounded-lg"
                       aria-label={"Read article: " + p.title}
                     >
-                      <span
-                        aria-hidden="true"
-                        className="font-display-hero leading-none text-on-surface/30 select-none text-[26px] lg:text-[30px] shrink-0 w-9"
-                      >
-                        {String(i + 1).padStart(2, "0")}
+                      <span className="relative block w-[104px] sm:w-[128px] shrink-0 overflow-hidden rounded-[12px] ring-1 ring-secondary/10 aspect-[16/10]">
+                        <Image
+                          src={p.coverImage}
+                          alt=""
+                          fill
+                          sizes="128px"
+                          loading="lazy"
+                          className="object-cover transition-transform duration-500 group-hover:scale-[1.06] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+                        />
                       </span>
                       <span className="flex-1 min-w-0">
                         <span className="block text-[11px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
-                          Article
+                          <span aria-hidden="true" className="text-on-surface/40">{String(i + 1).padStart(2, "0")} · </span>
+                          Guide · {p.readMinutes} min
                         </span>
                         <span className="mt-1.5 block text-[16.5px] lg:text-[17.5px] font-semibold leading-snug text-on-surface">
                           <span className="cta-quiet-text">{p.title}</span>
