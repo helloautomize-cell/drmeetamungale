@@ -18,8 +18,8 @@ import { MobileNavDrawer } from "@/components/layout/MobileNavDrawer";
 // glass pill: porcelain 72%, blur(16px) saturate(140%), hairline border,
 // 80→64px shrink + logo scale on scroll, hides on scroll-down and returns
 // on scroll-up. Treatments gets a two-column mega-menu with a feature
-// card; Resources keeps the slim dropdown. Right cluster: Call icon +
-// magnetic primary CTA. Mobile drawer unchanged.
+// card; every other page is a plain top-level link. Right cluster: Call
+// icon + primary CTA. Mobile drawer unchanged.
 function MicroChevron({ open }: { open: boolean }) {
   return (
     <svg
@@ -219,7 +219,7 @@ export function Header() {
                 </a>
                 <a
                   href={"mailto:" + siteConfig.email}
-                  className="flex items-center gap-1.5 hover:text-white transition-colors duration-200"
+                  className="hidden xl:flex items-center gap-1.5 hover:text-white transition-colors duration-200"
                 >
                   <Mail className="w-3.5 h-3.5" aria-hidden="true" />
                   {siteConfig.email}
@@ -257,7 +257,7 @@ export function Header() {
           {/* Floating pill — solid porcelain-white (96%) so it reads crisp
               over both dark and light sections; subtle shadow past 24px;
               auto-hides on scroll-down, returns on scroll-up. */}
-          <div className="mx-auto mt-3 lg:mt-4 w-[calc(100%-1.5rem)] lg:w-[calc(100%-3rem)] max-w-6xl">
+          <div className="mx-auto mt-3 lg:mt-4 w-[calc(100%-1.5rem)] lg:w-[calc(100%-3rem)] max-w-7xl">
             <div
               className={
                 "relative flex items-center justify-between rounded-full bg-white/95 backdrop-blur-[12px] border border-line h-[72px] transition-shadow duration-300 motion-reduce:transition-none " +
@@ -268,7 +268,7 @@ export function Header() {
                   wordmark stays readable (vector, never upscaled). */}
               <Link
                 href="/"
-                className="flex items-center shrink-0 pl-6 lg:pl-8"
+                className="flex items-center shrink-0 pl-6 lg:pl-6 xl:pl-8"
                 aria-label={siteConfig.name + " — home"}
               >
                 <img
@@ -284,7 +284,7 @@ export function Header() {
               {/* Desktop nav — absolutely centered, flat editorial links */}
               <nav
                 ref={navRef}
-                className="hidden lg:flex items-center gap-0.5 absolute left-1/2 -translate-x-1/2"
+                className="hidden lg:flex flex-1 min-w-0 items-center justify-center gap-0 xl:gap-0.5 px-2"
                 aria-label="Main navigation"
               >
                 {navItems.map((item) => {
@@ -292,7 +292,7 @@ export function Header() {
                   const hasSub = item.subItems?.length > 0;
                   const open = openSub === item.label;
                   const itemCls =
-                    "nav-item font-label-md text-[15px] font-medium inline-flex items-center gap-1.5 whitespace-nowrap transition-colors duration-200 " +
+                    "nav-item font-label-md text-[14px] xl:text-[15px] font-medium inline-flex items-center gap-1.5 whitespace-nowrap transition-colors duration-200 " +
                     (isActive(item) ? "text-ink" : "text-ink/85 hover:text-ink");
                   return (
                     <div
@@ -302,28 +302,14 @@ export function Header() {
                         if (!e.currentTarget.contains(e.relatedTarget)) setOpenSub(null);
                       }}
                     >
-                      {hasSub && item.href === "#" ? (
-                        /* Pure dropdown (Resources) — a button, not a link */
-                        <button
-                          type="button"
-                          onClick={() => setOpenSub(open ? null : item.label)}
-                          aria-expanded={open}
-                          aria-haspopup="true"
-                          className={itemCls + " px-2.5 py-2"}
-                        >
-                          {item.label}
-                          <span className="text-ink/45" aria-hidden="true">
-                            <MicroChevron open={open} />
-                          </span>
-                        </button>
-                      ) : hasSub ? (
+                      {hasSub ? (
                         /* Real link + separate chevron toggle (Treatments) */
                         <span className="inline-flex items-center">
                           <Link
                             href={item.href}
                             data-active={isActive(item) || undefined}
                             aria-current={isActive(item) ? "page" : undefined}
-                            className={itemCls + " pl-2.5 py-2 pr-0.5"}
+                            className={itemCls + " pl-2 xl:pl-2.5 py-2 pr-0.5"}
                           >
                             {item.label}
                           </Link>
@@ -343,7 +329,7 @@ export function Header() {
                           href={item.href}
                           data-active={isActive(item) || undefined}
                           aria-current={isActive(item) ? "page" : undefined}
-                          className={itemCls + " px-2.5 py-2"}
+                          className={itemCls + " px-2 xl:px-2.5 py-2"}
                         >
                           {item.label}
                         </Link>
@@ -386,11 +372,11 @@ export function Header() {
               </nav>
 
               {/* Right cluster — Call icon + magnetic primary CTA */}
-              <div className="flex items-center gap-2 pr-3">
+              <div className="flex shrink-0 items-center gap-2 pr-3">
                 <a
                   href={telHref(siteConfig.phone)}
                   aria-label={"Call " + siteConfig.name + " on " + siteConfig.phone}
-                  className="hidden lg:flex w-10 h-10 rounded-full ring-1 ring-ink/15 text-ink items-center justify-center hover:ring-brand-red-strong/50 hover:text-brand-red-strong transition-colors duration-200"
+                  className="hidden xl:flex w-10 h-10 rounded-full ring-1 ring-ink/15 text-ink items-center justify-center hover:ring-brand-red-strong/50 hover:text-brand-red-strong transition-colors duration-200"
                 >
                   <Phone className="w-4 h-4" />
                 </a>
@@ -398,7 +384,8 @@ export function Header() {
                   href={bookingHref()} data-ga="appointment"
                   className="hidden lg:inline-flex h-11 pl-5 pr-1.5 items-center gap-2.5 bg-primary text-white text-[14px] font-semibold rounded-full shadow-[0_1px_2px_rgba(14,17,22,0.15)] hover:bg-primary-fixed transition-colors duration-200"
                 >
-                  Book a Consultation
+                  <span className="xl:hidden">Book</span>
+                  <span className="hidden xl:inline">Book a Consultation</span>
                   <span className="w-7 h-7 rounded-full bg-white text-primary flex items-center justify-center shrink-0">
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </span>
