@@ -3,7 +3,7 @@
 // so the dialled number always matches the displayed number in
 // content/site.ts, including the India trunk-"0" rule.
 
-// "+91 81400 50055" → "918140050055"
+// "+91 81402 50055" → "918140250055"
 // "+91 0265 2430101" → "912652430101" (trunk 0 after +91 is dropped —
 // dialling +910265… reaches nothing)
 function toE164Digits(display: string): string {
@@ -14,7 +14,7 @@ function toE164Digits(display: string): string {
   return digits;
 }
 
-// E.164 form for structured data: "+91 81400 50055" → "+918140050055"
+// E.164 form for structured data: "+91 81402 50055" → "+918140250055"
 export function e164(display: string): string {
   return "+" + toE164Digits(display);
 }

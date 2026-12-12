@@ -8,9 +8,7 @@ import { telHref } from "@/lib/contact-links";
 // - Section framing (decision answer, step titles, panel labels) follows the
 //   owner brief wording (owner-provided).
 // - Insurance desk phone comes from siteConfig.insurancePhone — the
-//   page's own line (NOT the site's main contact number).
-//   (+91 81402 50055 is an emergency line, confirmed 17 Nov 2026; the
-//   desk uses the main appointment number.)
+//   page's own line; today it is the main appointment number.
 //   Hours use the shared siteConfig truth (Mon–Sat
 //   09:00 AM–08:00 PM) — the insurance page's older "9 AM – 7 PM" is
 //   superseded.

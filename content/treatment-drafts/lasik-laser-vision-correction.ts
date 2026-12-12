@@ -46,7 +46,7 @@ export const lasikLaserVisionCorrectionDraft: TreatmentDraft = {
     {
       question: "Is LASIK done at Mungale Eye Hospital?",
       answer:
-        "Yes. LASIK, Contoura Vision, SMILE and PRK are done in-house at Mungale Eye Hospital, Kothi, Vadodara, after a detailed pre-LASIK evaluation. Book on +91 81400 50055 by call or WhatsApp.",
+        "Yes. LASIK, Contoura Vision, SMILE and PRK are done in-house at Mungale Eye Hospital, Kothi, Vadodara, after a detailed pre-LASIK evaluation. Book on +91 81402 50055 by call or WhatsApp.",
     },
     {
       question: "Is LASIK painful?",

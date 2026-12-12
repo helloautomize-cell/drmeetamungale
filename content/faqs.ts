@@ -41,7 +41,7 @@ export const faqCategoryMap: Record<number, FaqCategory> = {
 export const faqs: Faq[] = [
   {
     question: "How do I schedule an appointment with Mungale Eye Hospital",
-    // Bookings use the main number; +91 81402 50055 is an emergency line.
+    // Bookings use the main number.
     answer:
       `To schedule an Appointment at Mungale Eye Hospital, you can fill the form here Book an Appointment or call on ${siteConfig.phone} between 9am to 8 pm on week days. The hospital is closed on Sundays`,
   },
