@@ -13,7 +13,7 @@ import {
 // markdown links → cleaned text + BlogLink overlays, "link:N" → sibling
 // slug, keepReading resolution, and a build-time check that each meta's
 // baked readMinutes matches the real word count. Importing this module
-// pulls all 50 article bodies — never import it from client code.
+// pulls all article bodies — never import it from client code.
 
 import { blocks as b1_1 } from "./bodies/1-1";
 import { blocks as b1_2 } from "./bodies/1-2";
@@ -65,6 +65,18 @@ import { blocks as b10_2 } from "./bodies/10-2";
 import { blocks as b10_3 } from "./bodies/10-3";
 import { blocks as b10_4 } from "./bodies/10-4";
 import { blocks as b10_5 } from "./bodies/10-5";
+import { blocks as b11_0 } from "./bodies/11-0";
+import { blocks as b11_1 } from "./bodies/11-1";
+import { blocks as b11_2 } from "./bodies/11-2";
+import { blocks as b11_3 } from "./bodies/11-3";
+import { blocks as b11_4 } from "./bodies/11-4";
+import { blocks as b11_5 } from "./bodies/11-5";
+import { blocks as b12_0 } from "./bodies/12-0";
+import { blocks as b12_1 } from "./bodies/12-1";
+import { blocks as b12_2 } from "./bodies/12-2";
+import { blocks as b12_3 } from "./bodies/12-3";
+import { blocks as b12_4 } from "./bodies/12-4";
+import { blocks as b12_5 } from "./bodies/12-5";
 
 const BODY_BLOCKS: Record<string, BlogBlock[]> = {
   "1.1": b1_1,
@@ -117,6 +129,18 @@ const BODY_BLOCKS: Record<string, BlogBlock[]> = {
   "10.3": b10_3,
   "10.4": b10_4,
   "10.5": b10_5,
+  "11.0": b11_0,
+  "11.1": b11_1,
+  "11.2": b11_2,
+  "11.3": b11_3,
+  "11.4": b11_4,
+  "11.5": b11_5,
+  "12.0": b12_0,
+  "12.1": b12_1,
+  "12.2": b12_2,
+  "12.3": b12_3,
+  "12.4": b12_4,
+  "12.5": b12_5,
 };
 
 function sourceFor(meta: SupportArticleMetaSource): SupportArticleSource {
@@ -290,7 +314,7 @@ export const supportArticles: SupportArticle[] = supportMetaSources.map((metaSrc
     // carries no reviewedBy (see page.tsx / seo.ts gates).
     reviewedBy: src.reviewConfirmed ? src.reviewedBy : undefined,
     reviewedOn: src.reviewConfirmed ? src.date : undefined,
-    role: "support",
+    role: src.role ?? "support",
     cluster: src.cluster,
     pillarSlug: src.pillarSlug,
     supportNumber: src.number,
