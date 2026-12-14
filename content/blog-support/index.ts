@@ -28,7 +28,9 @@ export type ClusterId =
   | "corneal-ulcer"
   | "diabetic-retinopathy"
   | "lasik"
-  | "eye-checkup";
+  | "eye-checkup"
+  | "contact-lenses"
+  | "spectacle-lenses";
 
 export interface KeepReadingSource {
   label: string;
@@ -39,6 +41,9 @@ export interface KeepReadingSource {
 export interface SupportArticleSource {
   number: string; // "1.1"
   slug: string;
+  /** Defaults to "support". A pillar guide that ships through this
+      pipeline sets "pillar" (order 0, pillarSlug = its own slug). */
+  role?: "pillar" | "support";
   title: string; // H1
   seoTitle: string; // full <title>, ≤60 chars incl. " | Mungale Eye Hospital"
   metaDescription: string; // 120-160 chars
@@ -113,8 +118,20 @@ import { article as a10_2 } from "./10-2";
 import { article as a10_3 } from "./10-3";
 import { article as a10_4 } from "./10-4";
 import { article as a10_5 } from "./10-5";
+import { article as a11_0 } from "./11-0";
+import { article as a11_1 } from "./11-1";
+import { article as a11_2 } from "./11-2";
+import { article as a11_3 } from "./11-3";
+import { article as a11_4 } from "./11-4";
+import { article as a11_5 } from "./11-5";
+import { article as a12_0 } from "./12-0";
+import { article as a12_1 } from "./12-1";
+import { article as a12_2 } from "./12-2";
+import { article as a12_3 } from "./12-3";
+import { article as a12_4 } from "./12-4";
+import { article as a12_5 } from "./12-5";
 
-export const supportMetaSources: SupportArticleMetaSource[] = [a1_1, a1_2, a1_3, a1_4, a1_5, a2_1, a2_2, a2_3, a2_4, a2_5, a3_1, a3_2, a3_3, a3_4, a3_5, a4_1, a4_2, a4_3, a4_4, a4_5, a5_1, a5_2, a5_3, a5_4, a5_5, a6_1, a6_2, a6_3, a6_4, a6_5, a7_1, a7_2, a7_3, a7_4, a7_5, a8_1, a8_2, a8_3, a8_4, a8_5, a9_1, a9_2, a9_3, a9_4, a9_5, a10_1, a10_2, a10_3, a10_4, a10_5];
+export const supportMetaSources: SupportArticleMetaSource[] = [a1_1, a1_2, a1_3, a1_4, a1_5, a2_1, a2_2, a2_3, a2_4, a2_5, a3_1, a3_2, a3_3, a3_4, a3_5, a4_1, a4_2, a4_3, a4_4, a4_5, a5_1, a5_2, a5_3, a5_4, a5_5, a6_1, a6_2, a6_3, a6_4, a6_5, a7_1, a7_2, a7_3, a7_4, a7_5, a8_1, a8_2, a8_3, a8_4, a8_5, a9_1, a9_2, a9_3, a9_4, a9_5, a10_1, a10_2, a10_3, a10_4, a10_5, a11_0, a11_1, a11_2, a11_3, a11_4, a11_5, a12_0, a12_1, a12_2, a12_3, a12_4, a12_5];
 
 function buildMeta(src: SupportArticleMetaSource): BlogPostMeta {
   return {
@@ -134,7 +151,7 @@ function buildMeta(src: SupportArticleMetaSource): BlogPostMeta {
     // carries no reviewedBy (see page.tsx / seo.ts gates).
     reviewedBy: src.reviewConfirmed ? src.reviewedBy : undefined,
     reviewedOn: src.reviewConfirmed ? src.date : undefined,
-    role: "support",
+    role: src.role ?? "support",
     cluster: src.cluster,
     pillarSlug: src.pillarSlug,
     supportNumber: src.number,
@@ -161,7 +178,7 @@ export function slugForNumber(n: string): string | undefined {
 /** Published support metas of one cluster, in queue order. */
 export function supportsForCluster(cluster: ClusterId): BlogPostMeta[] {
   return supportMetaSources
-    .filter((s) => s.cluster === cluster)
+    .filter((s) => s.cluster === cluster && s.role !== "pillar")
     .sort((a, b) => a.order - b.order)
     .map(buildMeta);
 }

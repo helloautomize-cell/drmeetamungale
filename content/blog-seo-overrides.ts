@@ -206,6 +206,14 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
     metaDescription:
       "Practical tips for choosing the right eye doctor — qualifications, specialization, communication and clinic standards.",
   },
+  // ── Lens guides (pillars published through the support pipeline).
+  // updatedAt = publish date, so no "Updated" label appears. ──
+  "contact-lenses-types-fitting-care-safety": {
+    updatedAt: "2026-12-01",
+  },
+  "types-of-spectacle-lenses-guide": {
+    updatedAt: "2026-12-07",
+  },
 };
 
 // Every post's headings/FAQ copy was copy-edited on this date — honest

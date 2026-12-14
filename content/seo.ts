@@ -208,7 +208,9 @@ export function blogPostingJsonLd(slug: string) {
           : physicianRefs(reviewers),
     publisher: { "@id": CLINIC_ID },
   };
-  if (p.coverImage) {
+  // SVG icon covers are decorative: structured-data image fields need a
+  // raster file, so they are left out for those posts.
+  if (p.coverImage && !p.coverImage.endsWith(".svg")) {
     // Support articles emit the cover at its true size; existing posts
     // keep the plain-URL form they already ship.
     payload["image"] =
@@ -254,6 +256,8 @@ const CLUSTER_CONDITION: Record<string, string> = {
   "diabetic-retinopathy": "Diabetic retinopathy",
   lasik: "LASIK",
   "eye-checkup": "Eye examination",
+  "contact-lenses": "Refractive errors",
+  "spectacle-lenses": "Refractive errors",
 };
 
 function post_supportCluster(p: (typeof blogPosts)[number]): boolean {
