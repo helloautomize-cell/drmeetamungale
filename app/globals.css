@@ -654,3 +654,26 @@ html.js .tl.is-visible .tl-rail {
 html[data-nav="hidden"] .eye-pin {
   top: 0;
 }
+
+/* Hero tagline: the rule draws in, then the line wipes on and the
+   accent words get a soft red glow */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-tag-rule {
+    transform-origin: left;
+    animation: hero-rule 700ms cubic-bezier(0.22, 1, 0.36, 1) 450ms both;
+  }
+  .hero-tag > span:last-child {
+    animation: hero-wipe 900ms cubic-bezier(0.22, 1, 0.36, 1) 750ms both;
+  }
+}
+.hero-tag-accent {
+  text-shadow: 0 0 24px rgba(224, 58, 51, 0.45);
+}
+@keyframes hero-rule {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes hero-wipe {
+  from { clip-path: inset(0 100% -20% 0); opacity: 0.4; }
+  to { clip-path: inset(0 0 -20% 0); opacity: 1; }
+}
