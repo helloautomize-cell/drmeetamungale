@@ -86,7 +86,7 @@ export function Hero() {
           <h1 className="mt-5 font-display-hero text-porcelain tracking-[-0.02em] text-[48px] sm:text-[64px] lg:text-[80px] xl:text-[92px] leading-[0.98]">
             Mungale{" "}
             <span className="relative inline-block whitespace-nowrap">
-              <em className="italic text-brand-red">Eye Hospital</em>
+              <em className="italic">Eye Hospital</em>
               <BrandArc className="absolute left-[12%] w-[62%] -bottom-[10px] h-[9px]" />
             </span>
           </h1>
