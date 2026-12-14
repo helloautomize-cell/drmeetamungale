@@ -1,86 +1,162 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, BadgeCheck, MessageCircle } from "lucide-react";
 import { doctors, type Doctor } from "@/content/doctors";
+import { siteConfig } from "@/content/site";
 import { ArtImage } from "@/components/ui/ArtImage";
 import { Reveal } from "@/components/ui/motion";
 import { bookingHref } from "@/lib/booking-links";
+import { waHref } from "@/lib/contact-links";
 import { REAL, type ImgSet } from "@/lib/images";
 
-// ─── Doctors — two equal editorial cards (human-touch pass) ─────────────
-// Replaces the click-to-switch scene on the homepage (that component
-// lives on as DoctorsExperience.tsx for the About page). Both doctors get
-// identical weight: 4:5 portrait, name, credential pills, 2-line bio,
-// "Meet Dr. …" and "Book with this doctor". No numerals. Server Component.
-// Copy: names, credentials and descriptions VERBATIM from content/doctors.ts.
-//
-// PORTRAITS — one line per doctor. Dr. Meeta's is the interim desk photo;
-// swap `REAL.meeta` for the proper portrait when it arrives
-const PORTRAIT: Record<string, { img: ImgSet; pos: string; alt: string }> = {
+// Two full profiles, one per doctor, alternating sides on desktop.
+// All names, degrees, institutions, years and registration numbers come
+// straight from content/doctors.ts.
+const PORTRAIT: Record<string, { img: ImgSet; pos: string; alt: string; speciality: string }> = {
   "sachin-mungale": {
     img: REAL.sachin,
     pos: "object-[50%_30%]",
     alt: "Dr. Sachin Mungale at the slit lamp",
+    speciality: "Glaucoma",
   },
   "meeta-mungale": {
     img: REAL.meeta,
     pos: "object-[50%_20%]",
     alt: "Dr. Meeta Mungale writing at her desk",
+    speciality: "Cornea",
   },
 };
 
-function DoctorCard({ doctor, delay }: { doctor: Doctor; delay: number }) {
+function shortYear(year: string) {
+  const m = year.match(/(\d{4})(?!.*\d{4})/);
+  return m?.[1] ?? year;
+}
+
+function DoctorProfile({ doctor, flip }: { doctor: Doctor; flip: boolean }) {
   const firstName = doctor.name.replace("Dr. ", "").split(" ")[0];
-  const portrait = PORTRAIT[doctor.slug]!;
+  const p = PORTRAIT[doctor.slug]!;
+  const path = [...doctor.credentialsFull].sort((a, b) =>
+    shortYear(a.year).localeCompare(shortYear(b.year)),
+  );
+
   return (
-    <Reveal delay={delay} className="min-w-0">
-      <article className="flex h-full flex-col">
-        <div className="group overflow-hidden rounded-[20px] ring-1 ring-secondary/10">
+    <article className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-14 items-start">
+      <Reveal className={"lg:col-span-5 " + (flip ? "lg:order-2" : "")}>
+        <div className="group relative overflow-hidden rounded-[24px] ring-1 ring-secondary/10">
           <ArtImage
-            d={portrait.img.d}
-            alt={portrait.alt}
-            sizes="(min-width: 1024px) 520px, (min-width: 640px) 45vw, 90vw"
+            d={p.img.d}
+            alt={p.alt}
+            sizes="(min-width: 1024px) 480px, 92vw"
             className="aspect-[4/5] w-full"
             imgClassName={
               "h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03] motion-reduce:transition-none " +
-              portrait.pos
+              p.pos
             }
           />
+          <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink/70 to-transparent" />
+          <p className="absolute left-5 bottom-5 inline-flex items-center gap-2 rounded-full bg-white/95 px-3.5 py-1.5 text-[12.5px] font-semibold text-ink shadow-sm">
+            <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-brand-red" />
+            {p.speciality} specialist
+          </p>
         </div>
-        <h3 className="mt-6 font-display-hero text-on-surface tracking-tight leading-tight text-[28px] lg:text-[34px]">
+      </Reveal>
+
+      <Reveal delay={0.08} className={"lg:col-span-7 min-w-0 " + (flip ? "lg:order-1" : "")}>
+        <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
+          {doctor.title}
+        </p>
+        <h3 className="mt-3 font-display-hero text-on-surface tracking-tight leading-[1.05] text-[34px] lg:text-[46px]">
           {doctor.name}
         </h3>
-        <p className="mt-2 text-[14px] font-semibold text-on-surface">{doctor.title}</p>
-        <p className="mt-1 text-[13.5px] text-on-surface-variant">{doctor.credentialShort}</p>
-        <p className="mt-1 text-[13px] text-on-surface-variant">
-          {doctor.registration} · {doctor.experience}
-        </p>
-        <p className="mt-4 text-[15.5px] lg:text-[16.5px] leading-relaxed text-on-surface-variant line-clamp-2 max-w-[46ch]">
+        <p className="mt-4 max-w-[58ch] text-[16.5px] lg:text-[17.5px] leading-relaxed text-on-surface-variant">
           {doctor.description}
         </p>
-        <div className="mt-auto pt-6 flex flex-wrap items-center gap-x-7 gap-y-3">
+
+        <ul className="mt-5 flex flex-wrap gap-2">
+          {doctor.focus.map((f) => (
+            <li
+              key={f}
+              className="rounded-full bg-red-wash px-3.5 py-1.5 text-[13px] font-semibold text-brand-red-strong"
+            >
+              {f}
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-8 rounded-[20px] bg-paper ring-1 ring-line p-5 lg:p-6">
+          <p className="text-[11.5px] font-bold uppercase tracking-[0.18em] text-on-surface-variant">
+            Training path
+          </p>
+          <ol className="mt-4 relative">
+            {path.map((c, i) => (
+              <li key={c.degree} className="relative grid grid-cols-[64px_1fr] gap-4 pb-4 last:pb-0">
+                {i < path.length - 1 && (
+                  <span aria-hidden="true" className="absolute left-[87px] top-[16px] bottom-0 w-px bg-line" />
+                )}
+                <span className="pt-[1px] text-[13px] font-bold tabular-nums text-ink">
+                  {shortYear(c.year)}
+                </span>
+                <div className="relative pl-5">
+                  <span
+                    aria-hidden="true"
+                    className={
+                      "absolute left-[3px] top-[6px] h-[9px] w-[9px] rounded-full ring-2 ring-paper " +
+                      (i === path.length - 1 ? "bg-brand-red" : "bg-ink/40")
+                    }
+                  />
+                  <p className="text-[15px] font-semibold leading-snug text-on-surface">{c.degree}</p>
+                  <p className="mt-0.5 text-[13.5px] leading-snug text-on-surface-variant">
+                    {c.institution}
+                    {c.city ? ", " + c.city : ""}
+                  </p>
+                </div>
+              </li>
+            ))}
+            <li className="relative grid grid-cols-[64px_1fr] gap-4 pt-4 border-t border-line mt-1">
+              <span className="pt-[1px] text-[13px] font-bold tabular-nums text-brand-red">Now</span>
+              <div className="pl-5">
+                <p className="text-[15px] font-semibold leading-snug text-on-surface">
+                  {doctor.experience}
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <p className="mt-4 inline-flex items-center gap-2 text-[13px] text-on-surface-variant">
+          <BadgeCheck aria-hidden="true" className="h-4 w-4 text-[#1f8a5b]" />
+          {doctor.registration}
+        </p>
+
+        <div className="mt-7 flex flex-wrap items-center gap-3">
+          <Link
+            href={bookingHref(doctor.slug)}
+            data-ga="appointment"
+            className="inline-flex h-12 items-center gap-2 rounded-[11px] bg-primary px-6 text-[14.5px] font-semibold text-white hover:bg-primary-fixed transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
+          >
+            Book with this doctor
+          </Link>
+          <a
+            href={waHref(siteConfig.whatsapp, `Hello, I'd like to consult ${doctor.name}.`)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-12 items-center gap-2 rounded-[11px] bg-white px-5 text-[14.5px] font-semibold text-ink ring-1 ring-line hover:ring-ink/30 transition-shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
+          >
+            <MessageCircle aria-hidden="true" className="h-4 w-4 text-[#1f8a5b]" />
+            WhatsApp
+          </a>
           <Link
             href={"/doctors/" + doctor.slug + "/"}
-            className="cta-quiet group inline-flex items-center gap-2 text-[15px] font-semibold text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:rounded"
+            className="cta-quiet group ml-1 inline-flex items-center gap-2 text-[15px] font-semibold text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:rounded"
           >
             <span className="cta-quiet-text">Meet Dr. {firstName}</span>
             <ArrowRight
               aria-hidden="true"
-              className="w-4 h-4 text-primary transition-transform duration-200 group-hover:translate-x-1"
-            />
-          </Link>
-          <Link
-            href={bookingHref(doctor.slug)} data-ga="appointment"
-            className="cta-quiet group inline-flex items-center gap-2 text-[14px] font-medium text-on-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:rounded"
-          >
-            <span className="cta-quiet-text">Book with this doctor</span>
-            <ArrowRight
-              aria-hidden="true"
-              className="w-3.5 h-3.5 text-primary transition-transform duration-200 group-hover:translate-x-1"
+              className="h-4 w-4 text-primary transition-transform duration-200 group-hover:translate-x-1"
             />
           </Link>
         </div>
-      </article>
-    </Reveal>
+      </Reveal>
+    </article>
   );
 }
 
@@ -88,27 +164,28 @@ export function DoctorsStory() {
   return (
     <section id="doctors" className="bg-background scroll-mt-28">
       <div className="max-w-7xl mx-auto px-6 lg:px-12 py-24 lg:py-32">
-        <Reveal className="max-w-2xl">
-          <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
-            The people behind Mungale
-          </p>
-          <h2 className="mt-4 font-display-hero text-on-surface tracking-[-0.015em] leading-[1.05] text-[36px] sm:text-[44px] lg:text-[54px]">
-            Meet the doctors who care for your vision.
-          </h2>
-          <p className="mt-4 text-[17px] lg:text-[18px] leading-relaxed text-on-surface-variant">
+        <Reveal className="grid gap-6 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-7">
+            <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
+              The people behind Mungale
+            </p>
+            <h2 className="mt-4 font-display-hero text-on-surface tracking-[-0.015em] leading-[1.05] text-[36px] sm:text-[44px] lg:text-[54px]">
+              Meet the doctors who care for your{" "}
+              <em className="italic text-brand-red">vision</em>.
+            </h2>
+          </div>
+          <p className="lg:col-span-5 text-[17px] lg:text-[18px] leading-relaxed text-on-surface-variant">
             Two senior ophthalmologists, one doctor-led practice.
           </p>
         </Reveal>
 
-        <div className="mt-12 lg:mt-16 grid grid-cols-1 sm:grid-cols-2 gap-10 lg:gap-14 max-w-[1100px]">
+        <div className="mt-14 lg:mt-20 flex flex-col gap-20 lg:gap-28">
           {doctors.map((d, i) => (
-            <DoctorCard key={d.slug} doctor={d} delay={i * 0.08} />
+            <DoctorProfile key={d.slug} doctor={d} flip={i % 2 === 1} />
           ))}
         </div>
 
-        {/* Closing line — sits directly under the cards; the old ~300px
-            dead band came from the switcher's empty grid rows (bug 6). */}
-        <Reveal className="mt-12 lg:mt-14 max-w-2xl">
+        <Reveal className="mt-16 lg:mt-20">
           <div className="border-t border-secondary/10 pt-5 flex flex-wrap items-baseline gap-x-5 gap-y-2">
             <p className="font-display-hero text-on-surface tracking-tight leading-snug text-[19px] lg:text-[20px]">
               Together, they lead Mungale Eye Hospital.

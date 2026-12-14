@@ -70,7 +70,7 @@ export function MapFacade() {
   };
 
   return (
-    <div ref={rootRef} className="relative h-[300px] sm:h-[340px] lg:h-[430px] rounded-[20px] overflow-hidden ring-1 ring-secondary/10 bg-mist">
+    <div ref={rootRef} className="relative h-[300px] sm:h-[340px] lg:h-full lg:min-h-[430px] rounded-[20px] overflow-hidden ring-1 ring-secondary/10 bg-mist">
       {loaded && (
         <iframe
           title="Mungale Eye Hospital on Google Maps"
