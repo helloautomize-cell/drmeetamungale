@@ -91,9 +91,11 @@ export function VisionSim({ kind, id }: { kind: SimKind; id: string }) {
       <div className="vsim-veil pointer-events-none absolute inset-0" />
       {kind === "glasses" && (
         <svg viewBox="0 0 400 300" preserveAspectRatio="none" className="vsim-frame pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true">
-          <circle cx="148" cy="150" r="78" fill="none" stroke="#1c1f25" strokeWidth="7" />
-          <circle cx="252" cy="150" r="78" fill="none" stroke="#1c1f25" strokeWidth="7" />
-          <path d="M218 140c-10-8-26-8-36 0" stroke="#1c1f25" strokeWidth="7" fill="none" />
+          <ellipse cx="124" cy="150" rx="62" ry="52" fill="none" stroke="#1c1f25" strokeWidth="7" />
+          <ellipse cx="276" cy="150" rx="62" ry="52" fill="none" stroke="#1c1f25" strokeWidth="7" />
+          <path d="M186 142c6-10 22-10 28 0" stroke="#1c1f25" strokeWidth="6" fill="none" strokeLinecap="round" />
+          <path d="M62 140L6 128M338 140l56-12" stroke="#1c1f25" strokeWidth="6" fill="none" strokeLinecap="round" />
+          <path d="M90 118c8-10 22-16 36-16M242 118c8-10 22-16 36-16" stroke="#fff" strokeOpacity=".55" strokeWidth="4" fill="none" strokeLinecap="round" />
         </svg>
       )}
       <span className="pointer-events-none absolute left-3 top-3 rounded-full bg-black/55 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-white backdrop-blur-sm">

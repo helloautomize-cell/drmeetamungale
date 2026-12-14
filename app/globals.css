@@ -527,8 +527,8 @@ html.js .focus-slide[data-active] {
   filter: blur(3px);
 }
 .vsim-glasses .vsim-lens {
-  -webkit-mask-image: radial-gradient(ellipse 19.5% 26% at 37% 50%, #000 98%, transparent 100%), radial-gradient(ellipse 19.5% 26% at 63% 50%, #000 98%, transparent 100%);
-  mask-image: radial-gradient(ellipse 19.5% 26% at 37% 50%, #000 98%, transparent 100%), radial-gradient(ellipse 19.5% 26% at 63% 50%, #000 98%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 15.5% 17.3% at 31% 50%, #000 98%, transparent 100%), radial-gradient(ellipse 15.5% 17.3% at 69% 50%, #000 98%, transparent 100%);
+  mask-image: radial-gradient(ellipse 15.5% 17.3% at 31% 50%, #000 98%, transparent 100%), radial-gradient(ellipse 15.5% 17.3% at 69% 50%, #000 98%, transparent 100%);
 }
 .vsim:hover .vsim-base,
 .vsim:focus .vsim-base,
@@ -574,4 +574,55 @@ html.js .focus-slide[data-active] {
 @keyframes team-zoom {
   from { transform: scale(1.12); }
   to { transform: scale(1); }
+}
+
+/* Why Mungale Eye Hospital: accent line fills when the card is shown or hovered */
+.why-line {
+  width: 18%;
+  transition: width 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.is-visible .why-line {
+  width: 42%;
+}
+.why-card:hover .why-line {
+  width: 100%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .why-line {
+    transition: none;
+  }
+}
+
+/* Doctor training path: steps drop in one after another, rail draws down */
+html.js .tl .tl-step {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+html.js .tl.is-visible .tl-step {
+  animation: tl-drop 560ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: calc(var(--i) * 180ms + 150ms);
+}
+html.js .tl .tl-rail {
+  transform: scaleY(0);
+  transform-origin: top;
+}
+html.js .tl.is-visible .tl-rail {
+  transition: transform 420ms ease-out;
+  transition-delay: calc(var(--i) * 180ms + 420ms);
+  transform: scaleY(1);
+}
+@keyframes tl-drop {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js .tl .tl-step,
+  html.js .tl.is-visible .tl-step {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+  html.js .tl .tl-rail {
+    transform: none;
+  }
 }

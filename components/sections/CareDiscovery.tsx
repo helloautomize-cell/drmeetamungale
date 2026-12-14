@@ -74,6 +74,9 @@ export function CareDiscovery({ panels }: { panels: React.ReactNode[] }) {
                       role="tab"
                       tabIndex={isActive ? 0 : -1}
                       onClick={() => setActive(i)}
+                      onPointerEnter={(e) => {
+                        if (e.pointerType === "mouse") setActive(i);
+                      }}
                       aria-selected={isActive}
                       aria-controls={"care-panel-" + i}
                       className={

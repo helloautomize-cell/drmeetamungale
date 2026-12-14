@@ -1,17 +1,30 @@
 import Image from "next/image";
+import type { ReactNode } from "react";
 import { Reveal } from "@/components/ui/motion";
+import { CountUp } from "@/components/ui/CountUp";
 
-// ─── Why Mungale — dark ink-navy band.
-// A plain navy header; below it the three figures are static text. The middle column uses
-// Dr. Meeta's fellowship credential rather than a surgery count.
+type Pillar = {
+  index: string;
+  value: ReactNode;
+  label: string;
+  heading: string;
+  body: string;
+  img: { src: string; alt: string; pos: string; caption: string };
+};
 
-const states = [
+const pillars: Pillar[] = [
   {
     index: "01",
-    value: "19+",
+    value: <CountUp to={19} suffix="+" />,
     label: "Over 19 years of specialist eye care",
     heading: "Experience that compounds over time.",
     body: "We opened in 2007 and have grown into a referral centre for complex cornea and glaucoma cases.",
+    img: {
+      src: "/images/home/why-entrance.webp",
+      alt: "Entrance of Mungale Eye Hospital, Kothi, Vadodara, with the signboard showing the hospital name and the names of Dr. Meeta Mungale and Dr. Sachin Mungale.",
+      pos: "object-[50%_18%]",
+      caption: "Mungale Eye Hospital, Kothi, Vadodara",
+    },
   },
   {
     index: "02",
@@ -19,134 +32,114 @@ const states = [
     label: "Fellowship-trained cornea surgeon",
     heading: "Depth you can count.",
     body: "Dr. Meeta Mungale is a fellowship-trained cornea surgeon: DALK, DSEK, DMEK, PK.",
+    img: {
+      src: "/images/mungale/real/doctor-meeta-desk.webp",
+      alt: "Dr. Meeta Mungale at her consultation desk at Mungale Eye Hospital.",
+      pos: "object-[50%_20%]",
+      caption: "Dr. Meeta Mungale, cornea specialist",
+    },
   },
   {
     index: "03",
-    value: "2",
+    value: <CountUp to={2} duration={900} />,
     label: "Fellowship-trained specialist surgeons",
     heading: "Two specialists, one hospital.",
     body: "Both doctors trained at the L V Prasad Eye Institute, Hyderabad — Dr. Sachin in glaucoma, Dr. Meeta in cornea.",
+    img: {
+      src: "/images/home/why-doctors.webp",
+      alt: "Dr. Sachin Mungale, glaucoma specialist, and Dr. Meeta Mungale, cornea specialist, in white coats at Mungale Eye Hospital, Vadodara.",
+      pos: "object-[50%_20%]",
+      caption: "Dr. Sachin Mungale and Dr. Meeta Mungale",
+    },
   },
 ];
 
+const LAYOUT = [
+  "lg:col-span-7 min-h-[520px] lg:min-h-[560px]",
+  "lg:col-span-5 min-h-[520px] lg:min-h-[560px]",
+  "lg:col-span-12 min-h-[520px] lg:min-h-[440px]",
+];
+
+function PillarCard({ p, i }: { p: Pillar; i: number }) {
+  const wide = i === 2;
+  return (
+    <Reveal delay={i * 0.08} className={"min-w-0 " + LAYOUT[i]}>
+      <article
+        className={
+          "why-card group relative isolate flex h-full overflow-hidden rounded-[28px] ring-1 ring-white/10 " +
+          (wide ? "flex-col lg:flex-row" : "flex-col")
+        }
+      >
+        <div className={wide ? "relative min-h-[300px] flex-1 lg:w-[58%] lg:flex-none" : "absolute inset-0 -z-10"}>
+          <Image
+            src={p.img.src}
+            alt={p.img.alt}
+            fill
+            sizes={wide ? "(min-width: 1024px) 720px, 92vw" : "(min-width: 1024px) 680px, 92vw"}
+            loading="lazy"
+            className={
+              "object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04] motion-reduce:transition-none " +
+              p.img.pos
+            }
+          />
+          {!wide && (
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0b1220] via-[#0b1220]/75 to-[#0b1220]/0" />
+          )}
+          <p className="absolute right-4 top-4 rounded-full bg-black/45 px-3 py-1.5 text-[12px] font-medium text-white/85 backdrop-blur-md">
+            {p.img.caption}
+          </p>
+        </div>
+
+        <div
+          className={
+            "relative mt-auto flex flex-col p-7 lg:p-9 " +
+            (wide ? "bg-white/[0.04] lg:mt-0 lg:flex-1 lg:justify-center" : "")
+          }
+        >
+          <div className="flex items-baseline gap-4">
+            <span className="text-[12px] font-bold tracking-[0.22em] text-[#ff8f8f]">{p.index}</span>
+            <span className="h-px flex-1 bg-white/15">
+              <span className="why-line block h-px bg-[#ff8f8f]" />
+            </span>
+          </div>
+          <p className="mt-4 font-display-hero text-white leading-[0.9] tracking-tight whitespace-nowrap text-[64px] lg:text-[84px]">
+            {p.value}
+          </p>
+          <p className="mt-2 text-[15px] font-medium text-white/75">{p.label}</p>
+          <h3 className="mt-6 font-display-hero text-white tracking-tight leading-tight text-[24px] lg:text-[28px]">
+            {p.heading}
+          </h3>
+          <p className="mt-2.5 max-w-[46ch] text-[15.5px] leading-relaxed text-white/70">{p.body}</p>
+        </div>
+      </article>
+    </Reveal>
+  );
+}
+
 export function TrustPillars() {
   return (
-    <section className="bg-ink-navy">
-      <div className="mx-auto max-w-site px-6 pt-[88px] pb-12 lg:px-gutter lg:pt-28 lg:pb-16">
-        <Reveal className="max-w-[640px]">
-          <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#ff8f8f]">
-            Why Mungale
-          </p>
-          <h2 className="mt-4 font-display-hero text-white tracking-[-0.015em] leading-[1.04] text-[36px] sm:text-[44px] lg:text-[58px]">
-            Specialist care, with the <em className="italic text-[#ff8f8f]">time</em> to explain.
-          </h2>
-          <p className="mt-4 text-[16px] text-white/60">
+    <section className="relative overflow-hidden bg-ink-navy">
+      <div className="mx-auto max-w-site px-6 pt-[88px] pb-20 lg:px-gutter lg:pt-28 lg:pb-28">
+        <Reveal className="grid gap-6 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-8">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#ff8f8f]">
+              Why Mungale Eye Hospital
+            </p>
+            <h2 className="mt-4 font-display-hero text-white tracking-[-0.015em] leading-[1.04] text-[36px] sm:text-[44px] lg:text-[64px]">
+              Specialist care, with the <em className="italic text-[#ff8f8f]">time</em> to explain.
+            </h2>
+          </div>
+          <p className="lg:col-span-4 lg:text-right font-display-hero italic text-[20px] lg:text-[24px] text-white/60">
             Three numbers. One story.
           </p>
         </Reveal>
-      </div>
 
-      {/* Columns — static figures, hairline, serif sub-heading, body,
-          then a photo filling the remaining column height so all three
-          columns end level (no empty navy block). */}
-      <div className="mx-auto max-w-site px-6 pb-20 lg:px-gutter lg:pb-28">
-        <div className="grid grid-cols-1 items-stretch gap-12 lg:grid-cols-3 lg:gap-10">
-          {states.map((s, i) => (
-            <Reveal key={s.index} delay={i * 0.08} className="min-w-0">
-              <article className="flex h-full flex-col">
-                <p className="text-[12px] font-bold tracking-[0.22em] text-[#ff8f8f]">
-                  {s.index}
-                </p>
-                <p className="mt-2 font-display-hero text-porcelain leading-[0.95] tracking-tight text-[40px] lg:text-[46px] whitespace-nowrap tabular-nums">
-                  {s.value}
-                </p>
-                <p className="mt-2 text-[15px] text-white/65">{s.label}</p>
-
-                <div className="mt-6 flex flex-1 flex-col border-t border-line-dark pt-6">
-                  <h3 className="font-display-hero text-white tracking-tight leading-tight text-[22px] lg:text-[25px]">
-                    {s.heading}
-                  </h3>
-                  <p className="mt-2.5 text-[15px] leading-relaxed text-white/65">
-                    {s.body}
-                  </p>
-                  <ColumnFigure index={s.index} />
-                </div>
-              </article>
-            </Reveal>
+        <div className="mt-12 lg:mt-16 grid grid-cols-1 gap-5 lg:grid-cols-12 lg:gap-6">
+          {pillars.map((p, i) => (
+            <PillarCard key={p.index} p={p} i={i} />
           ))}
         </div>
       </div>
     </section>
   );
 }
-
-const SIZES = "(min-width: 1024px) 400px, 90vw";
-const IMG_WRAP =
-  "relative flex-1 overflow-hidden rounded-[20px] ring-1 ring-white/10";
-
-// The columns use real photographs of the hospital entrance, Dr. Meeta at
-// her desk, and both doctors together. Focal-point positioning keeps the
-// signboard and faces in frame.
-function ColumnFigure({ index }: { index: string }) {
-  if (index === "01") {
-    return (
-      <figure className="mt-6 flex flex-1 flex-col">
-        <div className={IMG_WRAP + " aspect-[3/2] lg:aspect-auto lg:min-h-[280px]"}>
-          <Image
-            src="/images/home/why-entrance.webp"
-            alt="Entrance of Mungale Eye Hospital, Kothi, Vadodara, with the signboard showing the hospital name and the names of Dr. Meeta Mungale and Dr. Sachin Mungale."
-            fill
-            sizes={SIZES}
-            loading="lazy"
-            className="object-cover object-[50%_18%]"
-          />
-        </div>
-        <figcaption className="mt-2.5 text-[12.5px] text-white/50">
-          Mungale Eye Hospital, Kothi, Vadodara
-        </figcaption>
-      </figure>
-    );
-  }
-  if (index === "02") {
-    return (
-      <figure className="mt-6 flex flex-1 flex-col">
-        <div className={IMG_WRAP + " aspect-[4/5] lg:aspect-auto lg:min-h-[280px]"}>
-          <Image
-            src="/images/mungale/real/doctor-meeta-desk.webp"
-            alt="Dr. Meeta Mungale at her consultation desk at Mungale Eye Hospital."
-            fill
-            sizes={SIZES}
-            loading="lazy"
-            className="object-cover object-[50%_20%]"
-          />
-        </div>
-        <figcaption className="mt-2.5 text-[12.5px] text-white/50">
-          Dr. Meeta Mungale, cornea specialist
-        </figcaption>
-      </figure>
-    );
-  }
-
-  if (index === "03") {
-    return (
-      <figure className="mt-6 flex flex-1 flex-col">
-        <div className={IMG_WRAP + " aspect-[4/5] lg:aspect-auto lg:min-h-[280px]"}>
-          <Image
-            src="/images/home/why-doctors.webp"
-            alt="Dr. Sachin Mungale, glaucoma specialist, and Dr. Meeta Mungale, cornea specialist, in white coats at Mungale Eye Hospital, Vadodara."
-            fill
-            sizes={SIZES}
-            loading="lazy"
-            className="object-cover object-[50%_20%]"
-          />
-        </div>
-        <figcaption className="mt-2.5 text-[12.5px] text-white/50">
-          Dr. Sachin Mungale and Dr. Meeta Mungale
-        </figcaption>
-      </figure>
-    );
-  }
-
-  return null;
-}
-

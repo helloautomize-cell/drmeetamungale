@@ -1,3 +1,4 @@
+import type React from "react";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, MessageCircle } from "lucide-react";
 import { doctors, type Doctor } from "@/content/doctors";
@@ -82,15 +83,15 @@ function DoctorProfile({ doctor, flip }: { doctor: Doctor; flip: boolean }) {
           ))}
         </ul>
 
-        <div className="mt-8 rounded-[20px] bg-paper ring-1 ring-line p-5 lg:p-6">
+        <Reveal className="tl mt-8 rounded-[20px] bg-paper ring-1 ring-line p-5 lg:p-6">
           <p className="text-[11.5px] font-bold uppercase tracking-[0.18em] text-on-surface-variant">
             Training path
           </p>
           <ol className="mt-4 relative">
             {path.map((c, i) => (
-              <li key={c.degree} className="relative grid grid-cols-[64px_1fr] gap-4 pb-4 last:pb-0">
+              <li key={c.degree} style={{ "--i": i } as React.CSSProperties} className="tl-step relative grid grid-cols-[64px_1fr] gap-4 pb-4 last:pb-0">
                 {i < path.length - 1 && (
-                  <span aria-hidden="true" className="absolute left-[87px] top-[16px] bottom-0 w-px bg-line" />
+                  <span aria-hidden="true" className="tl-rail absolute left-[87px] top-[16px] bottom-0 w-px bg-line" />
                 )}
                 <span className="pt-[1px] text-[13px] font-bold tabular-nums text-ink">
                   {shortYear(c.year)}
@@ -111,7 +112,7 @@ function DoctorProfile({ doctor, flip }: { doctor: Doctor; flip: boolean }) {
                 </div>
               </li>
             ))}
-            <li className="relative grid grid-cols-[64px_1fr] gap-4 pt-4 border-t border-line mt-1">
+            <li style={{ "--i": path.length } as React.CSSProperties} className="tl-step relative grid grid-cols-[64px_1fr] gap-4 pt-4 border-t border-line mt-1">
               <span className="pt-[1px] text-[13px] font-bold tabular-nums text-brand-red">Now</span>
               <div className="pl-5">
                 <p className="text-[15px] font-semibold leading-snug text-on-surface">
@@ -120,7 +121,7 @@ function DoctorProfile({ doctor, flip }: { doctor: Doctor; flip: boolean }) {
               </div>
             </li>
           </ol>
-        </div>
+        </Reveal>
 
         <p className="mt-4 inline-flex items-center gap-2 text-[13px] text-on-surface-variant">
           <BadgeCheck aria-hidden="true" className="h-4 w-4 text-[#1f8a5b]" />

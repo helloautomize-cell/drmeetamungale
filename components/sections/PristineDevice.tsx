@@ -5,7 +5,7 @@ import { bookingHref } from "@/lib/booking-links";
 import { WidefieldArt } from "@/components/sections/WidefieldArt";
 
 // ─── Pristine 5.0 (widefield fundus camera) — new-equipment band.
-// Sits directly after "Why Mungale". The picture is a labelled drawing of
+// Sits directly after "Why Mungale Eye Hospital". The picture is a labelled drawing of
 // the retina that marks a standard field of view against the wider one
 // this camera takes in, so it explains the device rather than showing a
 // stand-in.
