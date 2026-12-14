@@ -77,7 +77,7 @@ export function Hero() {
       <div
         className="animate-hero-copy relative z-10 mx-auto max-w-site px-6 lg:px-gutter min-h-[100svh] lg:min-h-[760px] lg:max-h-[1040px] flex flex-col justify-start pt-[132px] md:justify-center md:pt-[140px] md:pb-16"
       >
-        <div className="max-w-[620px]">
+        <div className="max-w-[620px] flex flex-col md:block">
           <h1 className="flex items-center gap-3 text-[14px] sm:text-[15px] lg:text-[17px] font-semibold uppercase tracking-[0.2em] text-porcelain/85">
             <span aria-hidden="true" className="h-[2px] w-8 rounded-full bg-brand-red" />
             Mungale Eye Hospital
@@ -125,17 +125,17 @@ export function Hero() {
           </div>
 
           {/* CTAs — red pill + porcelain text link + quiet call link */}
-          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
+          <div className="order-last mt-7 grid grid-cols-2 gap-3 md:order-none md:mt-8 md:flex md:flex-wrap md:items-center md:gap-x-6 md:gap-y-3">
             <Link
               href={bookingHref()} data-ga="appointment" data-ga-location="hero"
-              className="inline-flex h-12 px-7 items-center gap-2 rounded-full bg-primary text-white text-[15px] font-semibold shadow-[0_1px_3px_rgba(14,17,22,0.28)] hover:bg-primary-fixed transition-colors duration-200"
+              className="col-span-2 inline-flex h-[54px] md:h-12 px-7 items-center justify-center gap-2 rounded-full bg-primary text-white text-[16px] md:text-[15px] font-semibold shadow-[0_8px_24px_rgba(224,58,51,0.35)] md:shadow-[0_1px_3px_rgba(14,17,22,0.28)] hover:bg-primary-fixed transition-colors duration-200"
             >
               Book a consultation
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
             <Link
               href="/about-us/"
-              className="cta-quiet group inline-flex items-center gap-1.5 h-12 px-1 text-[15px] font-semibold text-porcelain"
+              className="cta-quiet group inline-flex items-center justify-center gap-1.5 h-12 px-1 rounded-full bg-white/[0.08] ring-1 ring-white/[0.16] text-[14.5px] md:text-[15px] font-semibold text-porcelain md:bg-transparent md:ring-0 md:rounded-none"
             >
               <span className="cta-quiet-text">Meet the doctors</span>
               <ArrowRight className="w-4 h-4 text-brand-red transition-transform duration-200 group-hover:translate-x-1" />
@@ -143,10 +143,11 @@ export function Hero() {
             <a
               href={telHref(siteConfig.phone)}
               data-ga-location="hero"
-              className="inline-flex items-center gap-1.5 h-12 text-[14px] font-medium text-porcelain/70 hover:text-porcelain transition-colors duration-200"
+              className="inline-flex items-center justify-center gap-1.5 h-12 rounded-full bg-white/[0.08] ring-1 ring-white/[0.16] text-[14.5px] font-semibold text-porcelain md:bg-transparent md:ring-0 md:rounded-none md:text-[14px] md:font-medium md:text-porcelain/70 hover:text-porcelain transition-colors duration-200"
             >
-              <Phone className="w-3.5 h-3.5" aria-hidden="true" />
-              {siteConfig.phone}
+              <Phone className="w-4 h-4 md:w-3.5 md:h-3.5 text-brand-red md:text-current" aria-hidden="true" />
+              <span className="md:hidden">Call now</span>
+              <span className="hidden md:inline">{siteConfig.phone}</span>
             </a>
           </div>
 

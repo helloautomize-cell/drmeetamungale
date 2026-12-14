@@ -11,6 +11,7 @@ import { TreatmentIcon } from "@/components/icons/TreatmentIcon";
 import { bookingHref } from "@/lib/booking-links";
 import { treatments } from "@/content/treatments";
 import { MobileNavDrawer } from "@/components/layout/MobileNavDrawer";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 // ─── Header (Phase 2 — flagship spec §4.1) ────────────────────────────
 // Ink-navy utility strip (phone · email · hours · emergency + text-size
@@ -136,8 +137,9 @@ function TreatmentsMegaMenu({ onNavigate }: { onNavigate: () => void }) {
               target="_blank"
               rel="noopener noreferrer"
               onClick={onNavigate}
-              className="inline-flex h-11 items-center justify-center rounded-full text-[14px] font-semibold text-white ring-1 ring-white/25 transition-colors hover:bg-white hover:text-ink"
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-full text-[14px] font-semibold text-white ring-1 ring-white/25 transition-colors hover:bg-white hover:text-ink"
             >
+              <WhatsAppIcon className="h-[18px] w-[18px] text-[#25D366]" />
               Ask on WhatsApp
             </a>
             <Link
@@ -188,6 +190,12 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Lets pinned elements lower down the page sit just under the bar
+  // while it is showing, and move up when it slides away.
+  useEffect(() => {
+    document.documentElement.dataset["nav"] = hidden ? "hidden" : "shown";
+  }, [hidden]);
+
   // The bar must be visible whenever the mobile menu is open.
   useEffect(() => {
     if (mobileOpen) setHidden(false);
@@ -228,22 +236,12 @@ export function Header() {
   return (
     <>
       <header className="fixed top-0 inset-x-0 z-50">
-        {/* Once scrolled, only the pill floats: a soft fade behind it
-            keeps page text from showing through the gap above it, with
-            no hard-edged band across the page. */}
         <div
           className={
             "relative transition-transform duration-300 ease-out motion-reduce:transition-none " +
             (hidden ? "-translate-y-[130%] pointer-events-none " : "")
           }
         >
-          <div
-            aria-hidden="true"
-            className={
-              "pointer-events-none absolute inset-x-0 top-0 h-[96px] bg-[linear-gradient(180deg,rgba(247,245,241,0.92)_0%,rgba(247,245,241,0.6)_45%,rgba(247,245,241,0)_100%)] transition-opacity duration-300 " +
-              (scrolled ? "opacity-100" : "opacity-0")
-            }
-          />
           {/* Utility strip — ink-navy, collapses after 40px scroll */}
           <div
             className={
@@ -305,7 +303,7 @@ export function Header() {
               className={
                 "relative flex items-center justify-between rounded-full bg-white/95 backdrop-blur-[12px] border border-line transition-[height,box-shadow] duration-300 motion-reduce:transition-none " +
                 (scrolled
-                  ? "h-[62px] shadow-[0_10px_30px_rgba(14,17,22,0.12)]"
+                  ? "h-[62px] shadow-[0_1px_3px_rgba(14,17,22,0.08)]"
                   : "h-[72px] shadow-none")
               }
             >

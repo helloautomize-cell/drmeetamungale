@@ -8,6 +8,7 @@ import { answersFor } from "@/content/answers/meta";
 import { siteConfig } from "@/content/site";
 import { telHref, waHref } from "@/lib/contact-links";
 import { bookingHref } from "@/lib/booking-links";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 // ─── TreatmentShell ────────────────────────────────────────────────────────
 // Shared child-page frame: warm paper, 1280px container, quiet breadcrumb
@@ -213,8 +214,9 @@ export function TreatmentContactBand() {
               href={waHref(siteConfig.whatsapp)}
               target="_blank"
               rel="noopener noreferrer"
-              className="border-b border-white/40 pb-0.5 hover:border-white transition-colors"
+              className="inline-flex items-center gap-1.5 border-b border-white/40 pb-0.5 hover:border-white transition-colors"
             >
+              <WhatsAppIcon className="h-4 w-4 text-[#25D366]" />
               WhatsApp {siteConfig.whatsapp}
             </a>
             <span>{siteConfig.address}</span>

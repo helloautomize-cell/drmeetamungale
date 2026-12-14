@@ -88,7 +88,7 @@ export function InsideYourEye() {
   return (
     <section className="bg-porcelain px-3 py-3 lg:px-5 lg:py-5" aria-labelledby="specialties-heading">
       <div className="relative overflow-clip rounded-[28px] lg:rounded-[40px] bg-[#0d1420]">
-        <div className="relative mx-auto max-w-site px-6 pt-20 pb-16 lg:px-gutter lg:pt-28 lg:pb-24">
+        <div className="relative mx-auto max-w-site px-6 pt-16 pb-12 lg:px-gutter lg:pt-24 lg:pb-20">
           <Reveal className="max-w-[720px]">
             <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#ff8f8f]">
               Our specialties

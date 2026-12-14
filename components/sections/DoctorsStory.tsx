@@ -1,6 +1,6 @@
 import type React from "react";
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, MessageCircle } from "lucide-react";
+import { ArrowRight, BadgeCheck } from "lucide-react";
 import { doctors, type Doctor } from "@/content/doctors";
 import { siteConfig } from "@/content/site";
 import { ArtImage } from "@/components/ui/ArtImage";
@@ -8,6 +8,7 @@ import { Reveal } from "@/components/ui/motion";
 import { bookingHref } from "@/lib/booking-links";
 import { waHref } from "@/lib/contact-links";
 import { REAL, type ImgSet } from "@/lib/images";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 // Two full profiles, one per doctor, alternating sides on desktop.
 // All names, degrees, institutions, years and registration numbers come
@@ -142,7 +143,7 @@ function DoctorProfile({ doctor, flip }: { doctor: Doctor; flip: boolean }) {
             rel="noopener noreferrer"
             className="inline-flex h-12 items-center gap-2 rounded-[11px] bg-white px-5 text-[14.5px] font-semibold text-ink ring-1 ring-line hover:ring-ink/30 transition-shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
           >
-            <MessageCircle aria-hidden="true" className="h-4 w-4 text-[#1f8a5b]" />
+            <WhatsAppIcon className="h-[18px] w-[18px] text-[#25D366]" />
             WhatsApp
           </a>
           <Link
@@ -164,7 +165,7 @@ function DoctorProfile({ doctor, flip }: { doctor: Doctor; flip: boolean }) {
 export function DoctorsStory() {
   return (
     <section id="doctors" className="bg-background scroll-mt-28">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-24 lg:py-32">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
         <Reveal className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
@@ -180,7 +181,7 @@ export function DoctorsStory() {
           </p>
         </Reveal>
 
-        <div className="mt-14 lg:mt-20 flex flex-col gap-20 lg:gap-28">
+        <div className="mt-10 lg:mt-16 flex flex-col gap-16 lg:gap-24">
           {doctors.map((d, i) => (
             <DoctorProfile key={d.slug} doctor={d} flip={i % 2 === 1} />
           ))}

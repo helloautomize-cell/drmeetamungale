@@ -1,11 +1,12 @@
 import Link from "next/link";
-import { ArrowUpRight, MapPin, MessageCircle, Phone, Siren } from "lucide-react";
+import { ArrowUpRight, MapPin, Phone, Siren } from "lucide-react";
 import { Reveal } from "@/components/ui/motion";
 import { MapFacade } from "@/components/sections/MapFacade";
 import { OpenStatus } from "@/components/ui/OpenStatus";
 import { WeekHours } from "@/components/ui/WeekHours";
 import { siteConfig } from "@/content/site";
 import { telHref, waHref } from "@/lib/contact-links";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Mungale+Eye+Hospital+Kothi+Vadodara";
@@ -16,7 +17,7 @@ const linkFocus =
 export function LocationBlock() {
   return (
     <section id="visit" className="bg-background scroll-mt-28">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-20 lg:py-28">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
         <Reveal className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
@@ -85,7 +86,7 @@ export function LocationBlock() {
                     rel="noopener noreferrer"
                     className="inline-flex h-12 items-center justify-center gap-2 rounded-[11px] bg-white px-4 text-[14px] font-semibold text-ink ring-1 ring-line hover:ring-ink/30 transition-shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
                   >
-                    <MessageCircle aria-hidden="true" className="h-4 w-4 text-[#1f8a5b]" />
+                    <WhatsAppIcon className="h-[18px] w-[18px] text-[#25D366]" />
                     WhatsApp
                   </a>
                 </div>

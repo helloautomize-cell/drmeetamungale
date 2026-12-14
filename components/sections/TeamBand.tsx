@@ -11,7 +11,7 @@ const FACTS = [
 export function TeamBand() {
   return (
     <section className="bg-background overflow-hidden">
-      <div className="mx-auto max-w-site px-6 py-[88px] lg:px-gutter lg:py-28">
+      <div className="mx-auto max-w-site px-6 py-16 lg:px-gutter lg:py-24">
         <Reveal className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
@@ -22,8 +22,7 @@ export function TeamBand() {
             </h2>
           </div>
           <p className="lg:col-span-5 text-[17px] lg:text-[18px] leading-relaxed text-on-surface-variant">
-            Our strength isn&apos;t just in machines or microscopes, it&apos;s in our
-            people.
+            Our strength isn&apos;t just in machines or microscopes, it&apos;s in our people.
           </p>
         </Reveal>
 
@@ -38,15 +37,22 @@ export function TeamBand() {
           />
         </div>
 
-        <ul className="mt-8 grid gap-4 sm:grid-cols-3">
+        <ul className="mt-6 sm:mt-8 grid gap-3 sm:gap-4 sm:grid-cols-3">
           {FACTS.map((f, i) => (
             <Reveal key={f.big} delay={i * 0.06}>
-              <li className="h-full rounded-[18px] bg-paper ring-1 ring-line p-6">
-                <span aria-hidden="true" className="block h-[3px] w-8 rounded-full bg-brand-red" />
-                <p className="mt-4 font-display-hero text-ink tracking-tight leading-tight text-[26px] lg:text-[30px]">
-                  {f.big}
-                </p>
-                <p className="mt-2 text-[15px] leading-relaxed text-on-surface-variant">{f.label}</p>
+              <li className="h-full flex items-center gap-4 sm:block rounded-[18px] bg-paper ring-1 ring-line px-5 py-4 sm:p-6">
+                <span
+                  aria-hidden="true"
+                  className="block h-10 w-[3px] sm:h-[3px] sm:w-8 shrink-0 rounded-full bg-brand-red"
+                />
+                <div>
+                  <p className="sm:mt-4 font-display-hero text-ink tracking-tight leading-tight text-[22px] sm:text-[26px] lg:text-[30px]">
+                    {f.big}
+                  </p>
+                  <p className="mt-0.5 sm:mt-2 text-[14.5px] sm:text-[15px] leading-relaxed text-on-surface-variant">
+                    {f.label}
+                  </p>
+                </div>
               </li>
             </Reveal>
           ))}

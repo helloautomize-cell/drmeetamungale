@@ -119,7 +119,7 @@ function PillarCard({ p, i }: { p: Pillar; i: number }) {
 export function TrustPillars() {
   return (
     <section className="relative overflow-hidden bg-ink-navy">
-      <div className="mx-auto max-w-site px-6 pt-[88px] pb-20 lg:px-gutter lg:pt-28 lg:pb-28">
+      <div className="mx-auto max-w-site px-6 pt-16 pb-16 lg:px-gutter lg:pt-24 lg:pb-24">
         <Reveal className="grid gap-6 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#ff8f8f]">

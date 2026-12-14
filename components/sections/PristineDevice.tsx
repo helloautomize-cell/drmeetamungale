@@ -22,10 +22,10 @@ const BULLETS = [
 export function PristineDevice() {
   return (
     <section className="bg-porcelain border-t border-line">
-      <div className="mx-auto max-w-site px-6 py-[88px] lg:px-gutter lg:py-24">
+      <div className="mx-auto max-w-site px-6 py-16 lg:px-gutter lg:py-24">
         <div
           className={
-            "grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16"
+            "grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-16"
           }
         >
           <Reveal className="min-w-0">
@@ -81,7 +81,7 @@ export function PristineDevice() {
             </div>
           </Reveal>
 
-          <Reveal delay={0.08} className="wf-figure min-w-0">
+          <Reveal delay={0.08} className="wf-figure min-w-0 order-first lg:order-none">
             <figure className="relative mx-auto max-w-[520px]">
               <div className="rounded-full bg-[radial-gradient(circle,rgba(224,58,51,0.10),rgba(224,58,51,0)_70%)] p-4">
                 <div className="relative aspect-square">

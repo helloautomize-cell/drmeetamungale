@@ -7,6 +7,7 @@ import { siteConfig } from "@/content/site";
 import type { ReviewerKey } from "@/content/doctors";
 import { telHref, waHref } from "@/lib/contact-links";
 import { bookingHref } from "@/lib/booking-links";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 // ─── Blog post right rail ──────────────────────────────────────────────────
 // Reuses the treatment-page SpecialistCard (photo, name, credentialShort,
@@ -65,7 +66,10 @@ export function BlogContactCard() {
           rel="noopener noreferrer"
           className="group flex items-center justify-between py-2 text-[15px] font-semibold text-on-surface min-h-[44px]"
         >
-          WhatsApp {siteConfig.whatsapp}
+          <span className="inline-flex items-center gap-2">
+            <WhatsAppIcon className="h-4 w-4 text-[#25D366]" />
+            WhatsApp {siteConfig.whatsapp}
+          </span>
           <ArrowRight aria-hidden="true" className="w-4 h-4 text-primary-fixed" />
         </a>
         <a

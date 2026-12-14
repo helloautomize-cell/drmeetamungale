@@ -1,9 +1,11 @@
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/ui/motion";
 import { siteConfig } from "@/content/site";
 import { waHref } from "@/lib/contact-links";
 import { bookingHref } from "@/lib/booking-links";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
+import { CarryIcon, type CarryKind } from "@/components/icons/CarryIcon";
 
 // ─── First visit — listen, look, plan, follow up.
 // Four illustrated stops on one line. The line draws itself, stop by
@@ -137,17 +139,17 @@ const STEPS = [
   },
 ];
 
-const BRING = [
-  "Your current glasses and contact lenses",
-  "A list of the medicines and eye drops you use",
-  "Earlier eye reports or prescriptions",
-  "Someone to accompany you, in case drops are used to widen your pupils",
+const BRING: { kind: CarryKind; text: string }[] = [
+  { kind: "glasses", text: "Your current glasses and contact lenses" },
+  { kind: "medicines", text: "A list of the medicines and eye drops you use" },
+  { kind: "reports", text: "Earlier eye reports or prescriptions" },
+  { kind: "companion", text: "Someone to accompany you, in case drops are used to widen your pupils" },
 ];
 
 export function FirstVisit() {
   return (
     <section className="bg-porcelain">
-      <div className="mx-auto max-w-site px-6 py-[88px] lg:px-gutter lg:py-28">
+      <div className="mx-auto max-w-site px-6 py-16 lg:px-gutter lg:py-24">
         <Reveal className="max-w-2xl">
           <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-brand-red-strong">
             First visit?
@@ -162,13 +164,13 @@ export function FirstVisit() {
         </Reveal>
 
         <Reveal className="fv-path relative mt-14 lg:mt-20">
-          <div aria-hidden="true" className="absolute left-[27px] top-4 bottom-4 w-px bg-[repeating-linear-gradient(180deg,#e03a33_0_6px,transparent_6px_14px)] lg:hidden" />
+          <div aria-hidden="true" className="fv-rail absolute left-[27px] top-4 bottom-4 w-px bg-[repeating-linear-gradient(180deg,#e03a33_0_6px,transparent_6px_14px)] lg:hidden" />
 
           <ol className="relative grid grid-cols-1 gap-10 lg:grid-cols-4 lg:gap-6">
             {STEPS.map((s, i) => (
               <li
                 key={s.num}
-                className="fv-step relative pl-16 lg:pl-0"
+                className="reveal fv-step relative pl-16 lg:pl-0"
                 style={{ transitionDelay: `${i * 0.12}s` }}
               >
                 <span className="absolute left-0 top-0 flex h-14 w-14 items-center justify-center rounded-full bg-paper text-[14px] font-bold tracking-[0.14em] text-brand-red-strong ring-1 ring-line shadow-brand-sm lg:hidden">
@@ -206,27 +208,31 @@ export function FirstVisit() {
 
         <Reveal className="mt-16 lg:mt-20">
           <div className="grid grid-cols-1 gap-8 rounded-[28px] bg-paper p-7 ring-1 ring-line lg:grid-cols-12 lg:items-center lg:gap-12 lg:p-10">
-            <div className="lg:col-span-7">
+            <div className="lg:col-span-8">
               <p className="text-[13px] font-semibold uppercase tracking-[0.18em] text-brand-red-strong">
-                Bring with you
+                Things to carry
               </p>
               <ul className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {BRING.map((b) => (
-                  <li key={b} className="flex items-start gap-3 text-[16.5px] leading-snug text-ink">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-red-wash text-brand-red-strong">
-                      <Check className="h-3 w-3" aria-hidden="true" />
+                {BRING.map((b, i) => (
+                  <li
+                    key={b.kind}
+                    className="flex items-center gap-4 rounded-[18px] bg-white p-3.5 pr-4 ring-1 ring-line text-[15.5px] leading-snug text-ink"
+                    style={{ transitionDelay: `${i * 0.08}s` }}
+                  >
+                    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-[14px] bg-porcelain ring-1 ring-line text-ink">
+                      <CarryIcon kind={b.kind} className="h-9 w-9" />
                     </span>
-                    {b}
+                    {b.text}
                   </li>
                 ))}
               </ul>
             </div>
-            <div className="lg:col-span-5 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row lg:justify-end">
+            <div className="lg:col-span-4 flex flex-col gap-3 sm:flex-row lg:flex-col">
               <Link
                 href={bookingHref()}
                 data-ga="appointment"
                 data-ga-location="first-visit"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-primary px-7 text-[15px] font-semibold text-white hover:bg-primary-fixed transition-colors duration-200"
+                className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-primary px-7 text-[15px] font-semibold text-white hover:bg-primary-fixed transition-colors duration-200"
               >
                 Book your first visit
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -236,8 +242,9 @@ export function FirstVisit() {
                 target="_blank"
                 rel="noopener noreferrer"
                 data-ga-location="first-visit"
-                className="inline-flex h-12 items-center justify-center gap-2 rounded-full px-6 text-[15px] font-semibold text-ink ring-1 ring-ink/15 hover:ring-[#25D366] hover:text-[#128c4a] transition-colors duration-200"
+                className="inline-flex h-12 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-white px-6 text-[15px] font-semibold text-ink ring-1 ring-ink/15 hover:ring-[#25D366] hover:text-[#128c4a] transition-colors duration-200"
               >
+                <WhatsAppIcon className="h-[18px] w-[18px] text-[#25D366]" />
                 Ask on WhatsApp
               </a>
             </div>

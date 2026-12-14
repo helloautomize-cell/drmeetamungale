@@ -23,7 +23,7 @@ export function HealthInsights() {
 
   return (
     <section className="bg-background">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-24 lg:py-32">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
         <Reveal className="max-w-2xl">
           <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
             Health insights

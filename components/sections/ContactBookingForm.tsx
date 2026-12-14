@@ -3,7 +3,6 @@
 import React, { Suspense } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { MessageCircle } from "lucide-react";
 import {
   CONSENT_LABEL,
   CONSENT_UPDATES_LABEL,
@@ -20,6 +19,7 @@ import {
   validateBooking,
   bookingWhatsappUrl,
 } from "@/lib/booking";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 // ─── ContactBookingForm ────────────────────────────────────────────────────
 // Single-page consultation request. The browser validates, builds the wa.me
@@ -256,6 +256,7 @@ function BookingFormInner() {
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-semibold text-[15px] px-6 py-3 rounded-full hover:bg-primary-fixed transition-colors min-h-[44px]"
             >
+              <WhatsAppIcon className="w-5 h-5" />
               Open WhatsApp again
             </a>
             <button
@@ -280,7 +281,7 @@ function BookingFormInner() {
             type="submit"
             className="mt-6 inline-flex items-center justify-center gap-2 w-full sm:w-auto bg-primary text-on-primary font-semibold text-[16px] px-8 py-3.5 rounded-full hover:bg-primary-fixed transition-colors min-h-[52px]"
           >
-            <MessageCircle className="w-5 h-5" aria-hidden="true" />
+            <WhatsAppIcon className="w-5 h-5" />
             Send on WhatsApp
             <span aria-hidden="true">&rarr;</span>
           </button>

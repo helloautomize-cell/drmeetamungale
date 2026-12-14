@@ -38,7 +38,7 @@ export function CareDiscovery({ panels }: { panels: React.ReactNode[] }) {
 
   return (
     <section className="bg-background">
-      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-24 lg:py-32">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-16 lg:py-24">
         <Reveal className="max-w-2xl">
           <p className="text-[12px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
             Start here
@@ -52,9 +52,50 @@ export function CareDiscovery({ panels }: { panels: React.ReactNode[] }) {
           </p>
         </Reveal>
 
-        <div className="mt-12 lg:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+        <div className="mt-8 lg:mt-16 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-14 items-start">
           {/* LEFT (~33%) — editorial concern index, sticky on desktop. */}
-          <div className="lg:col-span-4 lg:sticky lg:top-[140px]">
+          {/* Phones: concerns as a swipeable chip row, so the picture for the
+              chosen concern sits right under it instead of below the list. */}
+          <div className="lg:hidden -mx-6">
+            <div
+              role="tablist"
+              aria-label="What are you experiencing"
+              className="no-scrollbar flex gap-2 overflow-x-auto px-6 pb-1 snap-x"
+            >
+              {items.map((item, i) => {
+                const isActive = i === active;
+                return (
+                  <button
+                    key={item.index}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    aria-controls={"care-panel-" + i}
+                    onClick={(e) => {
+                      setActive(i);
+                      e.currentTarget.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+                    }}
+                    className={
+                      "snap-start shrink-0 inline-flex items-center gap-2 rounded-full px-4 h-11 text-[14.5px] font-semibold transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 " +
+                      (isActive
+                        ? "bg-ink text-white"
+                        : "bg-white text-on-surface ring-1 ring-line")
+                    }
+                  >
+                    <span className={"text-[11px] font-bold tracking-[0.12em] " + (isActive ? "text-[#ff8f8f]" : "text-primary")}>
+                      {item.index}
+                    </span>
+                    {item.title}
+                  </button>
+                );
+              })}
+            </div>
+            <p className="mt-4 px-6 text-[15px] leading-snug text-on-surface-variant animate-tab-in" key={active}>
+              {items[active]!.support}
+            </p>
+          </div>
+
+          <div className="hidden lg:block lg:col-span-4 lg:sticky lg:top-[140px]">
             <div
               role="tablist"
               aria-label="What are you experiencing"
