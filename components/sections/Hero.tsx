@@ -78,19 +78,18 @@ export function Hero() {
         className="animate-hero-copy relative z-10 mx-auto max-w-site px-6 lg:px-gutter min-h-[100svh] lg:min-h-[760px] lg:max-h-[1040px] flex flex-col justify-start pt-[132px] md:justify-center md:pt-[140px] md:pb-16"
       >
         <div className="max-w-[620px] flex flex-col md:block">
-          <h1 className="flex items-center gap-3 text-[14px] sm:text-[15px] lg:text-[17px] font-semibold uppercase tracking-[0.2em] text-porcelain/85">
+          <p className="flex items-center gap-3 text-[16px] sm:text-[17px] lg:text-[19px] font-display-hero italic text-porcelain/85">
             <span aria-hidden="true" className="h-[2px] w-8 rounded-full bg-brand-red" />
-            Mungale Eye Hospital
-          </h1>
-
-          <p className="mt-5 font-display-hero text-porcelain tracking-[-0.02em] text-[48px] sm:text-[64px] lg:text-[80px] xl:text-[92px] leading-[0.98]">
-            Simplifying{" "}
-            <span className="relative inline-block whitespace-nowrap">
-              <em className="italic text-brand-red">eye care</em>
-              <BrandArc className="absolute left-[12%] w-[62%] -bottom-[10px] h-[9px]" />
-              .
-            </span>
+            Simplifying eye care.
           </p>
+
+          <h1 className="mt-5 font-display-hero text-porcelain tracking-[-0.02em] text-[48px] sm:text-[64px] lg:text-[80px] xl:text-[92px] leading-[0.98]">
+            Mungale{" "}
+            <span className="relative inline-block whitespace-nowrap">
+              <em className="italic text-brand-red">Eye Hospital</em>
+              <BrandArc className="absolute left-[12%] w-[62%] -bottom-[10px] h-[9px]" />
+            </span>
+          </h1>
 
           {/* Specialty line — tiny red dot separators */}
           <p className="mt-8 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[12px] lg:text-[13px] font-semibold uppercase tracking-[0.14em] text-porcelain/60">
