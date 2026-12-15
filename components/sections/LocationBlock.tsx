@@ -99,6 +99,11 @@ export function LocationBlock() {
                         {siteConfig.phone}
                       </a>
                     </dd>
+                    <dd>
+                      <a href={telHref(siteConfig.phone2)} className={"font-semibold text-ink hover:text-primary " + linkFocus}>
+                        {siteConfig.phone2}
+                      </a>
+                    </dd>
                   </div>
                   <div>
                     <dt className="text-on-surface-variant">Reception</dt>

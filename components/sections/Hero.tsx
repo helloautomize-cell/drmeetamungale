@@ -78,13 +78,13 @@ export function Hero() {
       >
         <div className="max-w-[620px] flex flex-col md:block">
           <h1 className="font-display-hero text-porcelain tracking-[-0.02em] text-[48px] sm:text-[64px] lg:text-[80px] xl:text-[92px] leading-[0.98]">
-            Mungale <em className="italic whitespace-nowrap">Eye Hospital</em>
+            Mungale <span className="whitespace-nowrap">Eye Hospital</span>
           </h1>
 
           <p className="hero-tag mt-6 flex items-center gap-4">
             <span aria-hidden="true" className="hero-tag-rule h-[2px] w-10 sm:w-14 shrink-0 rounded-full bg-brand-red" />
             <span className="font-display-hero text-[24px] sm:text-[28px] lg:text-[32px] leading-none tracking-[-0.01em] text-porcelain/90">
-              Simplifying <em className="hero-tag-accent relative italic text-brand-red">eye care</em>.
+              Simplifying <span className="hero-tag-accent relative text-brand-red">eye care</span>.
             </span>
           </p>
 

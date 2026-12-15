@@ -129,9 +129,6 @@ export function TrustPillars() {
               Specialist care, with the <em className="italic text-[#ff8f8f]">time</em> to explain.
             </h2>
           </div>
-          <p className="lg:col-span-4 lg:text-right font-display-hero italic text-[20px] lg:text-[24px] text-white/60">
-            Three numbers. One story.
-          </p>
         </Reveal>
 
         <div className="mt-12 lg:mt-16 grid grid-cols-1 gap-5 lg:grid-cols-12 lg:gap-6">

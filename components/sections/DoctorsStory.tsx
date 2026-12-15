@@ -176,9 +176,6 @@ export function DoctorsStory() {
               <em className="italic text-brand-red">vision</em>.
             </h2>
           </div>
-          <p className="lg:col-span-5 text-[17px] lg:text-[18px] leading-relaxed text-on-surface-variant">
-            Two senior ophthalmologists, one doctor-led practice.
-          </p>
         </Reveal>
 
         <div className="mt-10 lg:mt-16 flex flex-col gap-16 lg:gap-24">

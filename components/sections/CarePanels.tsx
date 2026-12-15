@@ -120,7 +120,7 @@ const SIM: Record<number, SimKind> = { 0: "blur", 1: "glaucoma", 2: "cornea", 3:
 const SIM_NOTE: Record<number, string> = {
   0: "Blurred vision: fine detail, like the sign, is hard to read.",
   1: "Glaucoma: side vision can fade slowly, often unnoticed.",
-  2: "Corneal problems: haze, glare or a faint double image.",
+  2: "Corneal problems: blurry, foggy vision, like looking through misted glass.",
   3: "Cataract: faded colours, haze and glare around lights.",
   4: "The right lenses bring the scene back into focus.",
 };

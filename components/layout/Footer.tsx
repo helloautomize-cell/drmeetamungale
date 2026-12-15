@@ -176,6 +176,12 @@ export function Footer() {
                   Appointments: {siteConfig.phone}
                 </a>
                 <a
+                  href={telHref(siteConfig.phone2)}
+                  className="flex items-center min-h-[40px] md:min-h-0 py-1 text-white font-medium hover:text-primary transition-colors w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 focus-visible:rounded"
+                >
+                  Appointments: {siteConfig.phone2}
+                </a>
+                <a
                   href={telHref(siteConfig.landline)}
                   className="flex items-center min-h-[40px] md:min-h-0 py-1 text-white/70 hover:text-primary transition-colors w-fit focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60 focus-visible:rounded"
                 >

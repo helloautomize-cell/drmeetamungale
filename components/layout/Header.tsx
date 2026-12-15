@@ -251,13 +251,17 @@ export function Header() {
           >
             <div className="max-w-site mx-auto px-12 h-9 flex items-center justify-between text-[12.5px]">
               <div className="flex items-center gap-5 text-white/75">
-                <a
-                  href={telHref(siteConfig.phone)}
-                  className="flex items-center gap-1.5 hover:text-white transition-colors duration-200"
-                >
+                <p className="flex items-center gap-1.5">
                   <Phone className="w-3.5 h-3.5" aria-hidden="true" />
-                  Appointments: {siteConfig.phone}
-                </a>
+                  Appointments:{" "}
+                  <a href={telHref(siteConfig.phone)} className="hover:text-white transition-colors duration-200">
+                    {siteConfig.phone}
+                  </a>
+                  <span aria-hidden="true">/</span>
+                  <a href={telHref(siteConfig.phone2)} className="hover:text-white transition-colors duration-200">
+                    {siteConfig.phone2}
+                  </a>
+                </p>
                 <a
                   href={"mailto:" + siteConfig.email}
                   className="hidden xl:flex items-center gap-1.5 hover:text-white transition-colors duration-200"

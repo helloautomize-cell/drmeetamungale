@@ -162,6 +162,12 @@ export function MobileNavDrawer({ isOpen, onClose, textSizeLarge, onToggleTextSi
             >
               {siteConfig.phone}
             </a>
+            <a
+              href={telHref(siteConfig.phone2)}
+              className="inline-flex min-h-[44px] items-center text-[16px] font-medium text-on-surface hover:text-primary transition-colors"
+            >
+              {siteConfig.phone2}
+            </a>
             <p className="mt-2 text-[14px] text-on-surface-variant">
               {siteConfig.hours.time} · {siteConfig.hours.sunday}
             </p>

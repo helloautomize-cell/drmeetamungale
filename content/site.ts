@@ -16,12 +16,13 @@ export const siteConfig = {
   // Primary = appointments. Landline = reception. Emergency numbers are
   // for emergencies only. Display strings only — every tel:/wa.me href is
   // built by lib/contact-links.ts (drops the trunk 0 after +91).
-  phone: "+91 81402 50055", // Main number for calls and WhatsApp, per the doctors (Dec 2026).
+  phone: "+91 81400 50055", // CONFIRMED main number — printed on Dr. Meeta Mungale's letterhead.
+  phone2: "+91 81402 50055", // Second appointments number, added Dec 2026; shown beside the main one.
   landline: "+91 265 243 0101",
   emergencyPhone: "+91 97233 11209",
   emergencyPhone2: "+91 81402 50055",
-  whatsapp: "+91 81402 50055",
-  insurancePhone: "+91 81402 50055",
+  whatsapp: "+91 81400 50055",
+  insurancePhone: "+91 81400 50055",
   email: "mungaleeyehospital@gmail.com",
   hours: { weekdays: "Mon - Sat", time: "09:00 AM - 08:00 PM", sunday: "Closed" },
   social: {
