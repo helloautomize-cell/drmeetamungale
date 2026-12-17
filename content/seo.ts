@@ -19,7 +19,7 @@ import { faqs } from "@/content/faqs";
 import { blogPosts } from "@/content/blog";
 import { getTreatmentDetail } from "@/content/treatment-details";
 
-// ─── SEO structured-data builders ───────────────────────────────────────
+// ─── SEO structured-data builders ───────────────────────────────────────────────────────────
 // Physician entities live in content/doctor-schema.ts (built from
 // verified CV data). Everything here traces to a verified source —
 // nothing invented.
@@ -258,6 +258,8 @@ const CLUSTER_CONDITION: Record<string, string> = {
   "eye-checkup": "Eye examination",
   "contact-lenses": "Refractive errors",
   "spectacle-lenses": "Refractive errors",
+  "myopia-children": "Myopia",
+  conjunctivitis: "Conjunctivitis",
 };
 
 function post_supportCluster(p: (typeof blogPosts)[number]): boolean {
