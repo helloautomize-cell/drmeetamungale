@@ -2,7 +2,7 @@ import type { BlogPostMeta, BlogTopic } from "@/content/blog";
 import type { BlogBlock } from "@/content/blog-bodies";
 import type { ReviewerKey } from "@/content/doctors";
 
-// ─── Blog support articles — META-ONLY registry ─────────────────────────
+// ─── Blog support articles — META-ONLY registry ───────────────────────────────────────
 // Doctor-written support articles, one file per article in this folder,
 // registered in SUPPORT_ARTICLES below. Each file exports a
 // SupportArticleMetaSource: metadata only — the `blocks` body lives in
@@ -30,7 +30,9 @@ export type ClusterId =
   | "lasik"
   | "eye-checkup"
   | "contact-lenses"
-  | "spectacle-lenses";
+  | "spectacle-lenses"
+  | "myopia-children"
+  | "conjunctivitis";
 
 export interface KeepReadingSource {
   label: string;
@@ -130,8 +132,20 @@ import { article as a12_2 } from "./12-2";
 import { article as a12_3 } from "./12-3";
 import { article as a12_4 } from "./12-4";
 import { article as a12_5 } from "./12-5";
+import { article as a13_0 } from "./13-0";
+import { article as a13_1 } from "./13-1";
+import { article as a13_2 } from "./13-2";
+import { article as a13_3 } from "./13-3";
+import { article as a13_4 } from "./13-4";
+import { article as a13_5 } from "./13-5";
+import { article as a14_0 } from "./14-0";
+import { article as a14_1 } from "./14-1";
+import { article as a14_2 } from "./14-2";
+import { article as a14_3 } from "./14-3";
+import { article as a14_4 } from "./14-4";
+import { article as a14_5 } from "./14-5";
 
-export const supportMetaSources: SupportArticleMetaSource[] = [a1_1, a1_2, a1_3, a1_4, a1_5, a2_1, a2_2, a2_3, a2_4, a2_5, a3_1, a3_2, a3_3, a3_4, a3_5, a4_1, a4_2, a4_3, a4_4, a4_5, a5_1, a5_2, a5_3, a5_4, a5_5, a6_1, a6_2, a6_3, a6_4, a6_5, a7_1, a7_2, a7_3, a7_4, a7_5, a8_1, a8_2, a8_3, a8_4, a8_5, a9_1, a9_2, a9_3, a9_4, a9_5, a10_1, a10_2, a10_3, a10_4, a10_5, a11_0, a11_1, a11_2, a11_3, a11_4, a11_5, a12_0, a12_1, a12_2, a12_3, a12_4, a12_5];
+export const supportMetaSources: SupportArticleMetaSource[] = [a1_1, a1_2, a1_3, a1_4, a1_5, a2_1, a2_2, a2_3, a2_4, a2_5, a3_1, a3_2, a3_3, a3_4, a3_5, a4_1, a4_2, a4_3, a4_4, a4_5, a5_1, a5_2, a5_3, a5_4, a5_5, a6_1, a6_2, a6_3, a6_4, a6_5, a7_1, a7_2, a7_3, a7_4, a7_5, a8_1, a8_2, a8_3, a8_4, a8_5, a9_1, a9_2, a9_3, a9_4, a9_5, a10_1, a10_2, a10_3, a10_4, a10_5, a11_0, a11_1, a11_2, a11_3, a11_4, a11_5, a12_0, a12_1, a12_2, a12_3, a12_4, a12_5, a13_0, a13_1, a13_2, a13_3, a13_4, a13_5, a14_0, a14_1, a14_2, a14_3, a14_4, a14_5];
 
 function buildMeta(src: SupportArticleMetaSource): BlogPostMeta {
   return {
@@ -190,7 +204,7 @@ export function siblingsOf(slug: string): BlogPostMeta[] {
   return supportsForCluster(src.cluster).filter((m) => m.slug !== slug);
 }
 
-// ─── 3.10: treatment page "Related articles" picks ─────────────────────
+// ─── 3.10: treatment page "Related articles" picks ─────────────────────────────────────
 // Cluster → the published support slugs that belong on each treatment
 // page, per the queue spec. Existing picks stay as fallback/fill in the
 // call sites; the final list is capped at 3 there.

@@ -8,7 +8,7 @@ import {
   type SupportArticleSource,
 } from "@/content/blog-support";
 
-// ─── Blog support articles — COMPILED bodies (server-only) ──────────────
+// ─── Blog support articles — COMPILED bodies (server-only) ──────────────────
 // Imports every bodies/N-X.ts module and runs the registry compiler:
 // markdown links → cleaned text + BlogLink overlays, "link:N" → sibling
 // slug, keepReading resolution, and a build-time check that each meta's
@@ -77,6 +77,18 @@ import { blocks as b12_2 } from "./bodies/12-2";
 import { blocks as b12_3 } from "./bodies/12-3";
 import { blocks as b12_4 } from "./bodies/12-4";
 import { blocks as b12_5 } from "./bodies/12-5";
+import { blocks as b13_0 } from "./bodies/13-0";
+import { blocks as b13_1 } from "./bodies/13-1";
+import { blocks as b13_2 } from "./bodies/13-2";
+import { blocks as b13_3 } from "./bodies/13-3";
+import { blocks as b13_4 } from "./bodies/13-4";
+import { blocks as b13_5 } from "./bodies/13-5";
+import { blocks as b14_0 } from "./bodies/14-0";
+import { blocks as b14_1 } from "./bodies/14-1";
+import { blocks as b14_2 } from "./bodies/14-2";
+import { blocks as b14_3 } from "./bodies/14-3";
+import { blocks as b14_4 } from "./bodies/14-4";
+import { blocks as b14_5 } from "./bodies/14-5";
 
 const BODY_BLOCKS: Record<string, BlogBlock[]> = {
   "1.1": b1_1,
@@ -141,6 +153,18 @@ const BODY_BLOCKS: Record<string, BlogBlock[]> = {
   "12.3": b12_3,
   "12.4": b12_4,
   "12.5": b12_5,
+  "13.0": b13_0,
+  "13.1": b13_1,
+  "13.2": b13_2,
+  "13.3": b13_3,
+  "13.4": b13_4,
+  "13.5": b13_5,
+  "14.0": b14_0,
+  "14.1": b14_1,
+  "14.2": b14_2,
+  "14.3": b14_3,
+  "14.4": b14_4,
+  "14.5": b14_5,
 };
 
 function sourceFor(meta: SupportArticleMetaSource): SupportArticleSource {
@@ -151,7 +175,7 @@ function sourceFor(meta: SupportArticleMetaSource): SupportArticleSource {
   return { ...meta, blocks };
 }
 
-// ─── Compile: strip markdown links, emit BlogLink overlays ─────────────
+// ─── Compile: strip markdown links, emit BlogLink overlays ───────────────
 // Mirrors renderRich() semantics in app/blog/[slug]/page.tsx: a BlogLink
 // is {block, nth, text, href} matched by nth occurrence inside the block's
 // cleaned text. Headings never carry links (spec).
