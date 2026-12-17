@@ -5,12 +5,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 import { Menu, X, CalendarDays, ArrowUpRight, Phone, Mail, Clock, ChevronRight } from "lucide-react";
-import Image from "next/image";
 import { siteConfig } from "@/content/site";
-import { telHref } from "@/lib/contact-links";
+import { telHref, waHref } from "@/lib/contact-links";
+import { TreatmentIcon } from "@/components/icons/TreatmentIcon";
 import { bookingHref } from "@/lib/booking-links";
 import { treatments } from "@/content/treatments";
 import { MobileNavDrawer } from "@/components/layout/MobileNavDrawer";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 // ─── Header (Phase 2 — flagship spec §4.1) ────────────────────────────
 // Ink-navy utility strip (phone · email · hours · emergency + text-size
@@ -18,8 +19,8 @@ import { MobileNavDrawer } from "@/components/layout/MobileNavDrawer";
 // glass pill: porcelain 72%, blur(16px) saturate(140%), hairline border,
 // 80→64px shrink + logo scale on scroll, hides on scroll-down and returns
 // on scroll-up. Treatments gets a two-column mega-menu with a feature
-// card; Resources keeps the slim dropdown. Right cluster: Call icon +
-// magnetic primary CTA. Mobile drawer unchanged.
+// card; every other page is a plain top-level link. Right cluster: Call
+// icon + primary CTA. Mobile drawer unchanged.
 function MicroChevron({ open }: { open: boolean }) {
   return (
     <svg
@@ -63,55 +64,93 @@ function useTextSize() {
   return { large, toggle };
 }
 
+const TREATMENT_GROUPS: { label: string; slugs: string[] }[] = [
+  { label: "Cornea", slugs: ["cornea-evaluation", "corneal-treatments"] },
+  { label: "Glaucoma", slugs: ["glaucoma-evaluation", "glaucoma-treatments"] },
+  { label: "Cataract", slugs: ["cataract-surgery"] },
+  { label: "Vision correction", slugs: ["optical-contact-lenses", "lasik-laser-vision-correction"] },
+];
+
 function TreatmentsMegaMenu({ onNavigate }: { onNavigate: () => void }) {
-  const col1 = treatments.slice(0, 3);
-  const col2 = treatments.slice(3);
+  const columns = [TREATMENT_GROUPS.slice(0, 2), TREATMENT_GROUPS.slice(2)];
   return (
-    <div className="w-[560px] bg-paper rounded-2xl border border-line shadow-brand-lg overflow-hidden">
-      <div className="grid grid-cols-[1fr_1fr_200px]">
-        {[col1, col2].map((col, ci) => (
-          <div key={ci} className={"py-3 " + (ci === 0 ? "border-r border-line" : "")}>
-            {col.map((t) => (
-              <Link
-                key={t.slug}
-                href={"/treatments/" + t.slug + "/"}
-                onClick={onNavigate}
-                className="group block px-5 py-2.5 hover:bg-red-wash/60 transition-colors duration-150"
-              >
-                <span className="flex items-center justify-between text-[14.5px] font-semibold text-ink group-hover:text-brand-red-strong transition-colors duration-150">
-                  {t.title}
-                  <ChevronRight className="w-3.5 h-3.5 text-iris-grey group-hover:text-brand-red-strong group-hover:translate-x-0.5 transition-all duration-150" />
-                </span>
-                <span className="mt-0.5 block text-[12.5px] leading-snug text-ink-soft line-clamp-1">
-                  {t.description}
-                </span>
-              </Link>
+    <div className="w-[min(860px,calc(100vw-3rem))] overflow-hidden rounded-[28px] border border-line bg-paper shadow-[0_24px_60px_rgba(14,17,22,0.16)]">
+      <div className="grid grid-cols-[1fr_1fr_250px]">
+        {columns.map((groups, ci) => (
+          <div key={ci} className={"p-4 " + (ci === 0 ? "border-r border-line" : "")}>
+            {groups.map((g) => (
+              <div key={g.label} className="mb-2 last:mb-0">
+                <p className="px-3 pt-2 pb-1.5 text-[11px] font-bold uppercase tracking-[0.18em] text-brand-red-strong">
+                  {g.label}
+                </p>
+                {g.slugs.map((slug) => {
+                  const t = treatments.find((x) => x.slug === slug);
+                  if (!t) return null;
+                  return (
+                    <Link
+                      key={slug}
+                      href={"/treatments/" + slug + "/"}
+                      onClick={onNavigate}
+                      className="group flex items-start gap-3.5 rounded-2xl px-3 py-2.5 transition-colors duration-150 hover:bg-porcelain focus-visible:bg-porcelain focus-visible:outline-none"
+                    >
+                      <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[14px] bg-paper text-ink ring-1 ring-line transition-all duration-200 group-hover:-translate-y-0.5 group-hover:ring-brand-red/40 group-hover:shadow-brand-md">
+                        <TreatmentIcon slug={slug} className="h-8 w-8" />
+                      </span>
+                      <span className="min-w-0 pt-0.5">
+                        <span className="flex items-center gap-1 text-[15px] font-semibold text-ink transition-colors duration-150 group-hover:text-brand-red-strong">
+                          {t.title}
+                          <ChevronRight className="h-3.5 w-3.5 -translate-x-1 opacity-0 transition-all duration-150 group-hover:translate-x-0 group-hover:opacity-100" />
+                        </span>
+                        <span className="mt-0.5 block text-[13px] leading-snug text-ink-soft line-clamp-2">
+                          {t.description}
+                        </span>
+                      </span>
+                    </Link>
+                  );
+                })}
+              </div>
             ))}
           </div>
         ))}
-        {/* Feature card — routes to consultation, per spec copy */}
-        <Link
-          href={bookingHref()} data-ga="appointment"
-          onClick={onNavigate}
-          className="group relative flex flex-col justify-end bg-ink-navy text-left overflow-hidden"
-        >
-          <Image
-            src="/images/treatments/c3.jpg"
-            alt="Slit-lamp imaging at Mungale Eye Hospital"
-            width={400}
-            height={560}
-            className="absolute inset-0 h-full w-full object-cover opacity-60 transition-transform duration-500 group-hover:scale-105"
-          />
-          <div className="relative p-4 pt-20 bg-gradient-to-t from-ink-navy via-ink-navy/70 to-transparent">
-            <p className="text-[13px] font-semibold text-white leading-snug">
+
+        <div className="flex flex-col justify-start bg-ink-navy p-6 text-white">
+          <div>
+            <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#ff8f8f]">
               Not sure where to start?
             </p>
-            <p className="mt-1 text-[12.5px] text-white/65 leading-snug">
-              Book a consultation
+            <p className="mt-3 font-display-hero text-[24px] leading-[1.15]">
+              Tell us what you notice. We&apos;ll guide you to the right doctor.
             </p>
-            <ArrowUpRight className="mt-2 w-4 h-4 text-white/80 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
           </div>
-        </Link>
+          <div className="mt-6 flex flex-col gap-2.5">
+            <Link
+              href={bookingHref()}
+              data-ga="appointment"
+              onClick={onNavigate}
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-full bg-primary text-[14px] font-semibold text-white transition-colors hover:bg-primary-fixed"
+            >
+              Book a consultation
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
+            <a
+              href={waHref(siteConfig.whatsapp, "Hello, I would like to know which treatment is right for me.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={onNavigate}
+              className="inline-flex h-11 items-center justify-center gap-2 rounded-full text-[14px] font-semibold text-white ring-1 ring-white/25 transition-colors hover:bg-white hover:text-ink"
+            >
+              <WhatsAppIcon className="h-[18px] w-[18px] text-[#25D366]" />
+              Ask on WhatsApp
+            </a>
+            <Link
+              href="/treatments/"
+              onClick={onNavigate}
+              className="mt-1 text-center text-[13px] font-medium text-white/65 hover:text-white"
+            >
+              See all treatments →
+            </Link>
+          </div>
+        </div>
       </div>
     </div>
   );
@@ -150,6 +189,12 @@ export function Header() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  // Lets pinned elements lower down the page sit just under the bar
+  // while it is showing, and move up when it slides away.
+  useEffect(() => {
+    document.documentElement.dataset["nav"] = hidden ? "hidden" : "shown";
+  }, [hidden]);
 
   // The bar must be visible whenever the mobile menu is open.
   useEffect(() => {
@@ -191,13 +236,9 @@ export function Header() {
   return (
     <>
       <header className="fixed top-0 inset-x-0 z-50">
-        {/* When scrolled, the whole band gets a solid backdrop so page
-            content can't peek through the transparent gap above the
-            floating pill (the "announcement bar bleed" bug). */}
         <div
           className={
-            "transition-[transform,background-color] duration-300 motion-reduce:transition-none " +
-            (scrolled ? "bg-paper/95 backdrop-blur-[8px] shadow-[0_1px_0_rgba(14,17,22,0.06)] " : "") +
+            "relative transition-transform duration-300 ease-out motion-reduce:transition-none " +
             (hidden ? "-translate-y-[130%] pointer-events-none " : "")
           }
         >
@@ -210,16 +251,20 @@ export function Header() {
           >
             <div className="max-w-site mx-auto px-12 h-9 flex items-center justify-between text-[12.5px]">
               <div className="flex items-center gap-5 text-white/75">
-                <a
-                  href={telHref(siteConfig.phone)}
-                  className="flex items-center gap-1.5 hover:text-white transition-colors duration-200"
-                >
+                <p className="flex items-center gap-1.5">
                   <Phone className="w-3.5 h-3.5" aria-hidden="true" />
-                  Appointments: {siteConfig.phone}
-                </a>
+                  Appointments:{" "}
+                  <a href={telHref(siteConfig.phone)} className="hover:text-white transition-colors duration-200">
+                    {siteConfig.phone}
+                  </a>
+                  <span aria-hidden="true">/</span>
+                  <a href={telHref(siteConfig.phone2)} className="hover:text-white transition-colors duration-200">
+                    {siteConfig.phone2}
+                  </a>
+                </p>
                 <a
                   href={"mailto:" + siteConfig.email}
-                  className="flex items-center gap-1.5 hover:text-white transition-colors duration-200"
+                  className="hidden xl:flex items-center gap-1.5 hover:text-white transition-colors duration-200"
                 >
                   <Mail className="w-3.5 h-3.5" aria-hidden="true" />
                   {siteConfig.email}
@@ -257,24 +302,26 @@ export function Header() {
           {/* Floating pill — solid porcelain-white (96%) so it reads crisp
               over both dark and light sections; subtle shadow past 24px;
               auto-hides on scroll-down, returns on scroll-up. */}
-          <div className="mx-auto mt-3 lg:mt-4 w-[calc(100%-1.5rem)] lg:w-[calc(100%-3rem)] max-w-6xl">
+          <div className="relative mx-auto mt-3 lg:mt-4 w-[calc(100%-1.5rem)] lg:w-[calc(100%-3rem)] max-w-7xl">
             <div
               className={
-                "relative flex items-center justify-between rounded-full bg-white/95 backdrop-blur-[12px] border border-line h-[72px] transition-shadow duration-300 motion-reduce:transition-none " +
-                (scrolled ? "shadow-[0_6px_20px_rgba(14,17,22,0.08)]" : "shadow-none")
+                "relative flex items-center justify-between rounded-full bg-white/95 backdrop-blur-[12px] border border-line transition-[height,box-shadow] duration-300 motion-reduce:transition-none " +
+                (scrolled
+                  ? "h-[62px] shadow-[0_1px_3px_rgba(14,17,22,0.08)]"
+                  : "h-[72px] shadow-none")
               }
             >
               {/* Logo — official SVG asset, rendered at 44px so the
                   wordmark stays readable (vector, never upscaled). */}
               <Link
                 href="/"
-                className="flex items-center shrink-0 pl-6 lg:pl-8"
+                className="flex items-center shrink-0 pl-6 lg:pl-6 xl:pl-8"
                 aria-label={siteConfig.name + " — home"}
               >
                 <img
                   src="/images/hero/httpsmungaleeyehospital-logo.svg"
                   alt={siteConfig.name + " logo"}
-                  className="h-[44px] w-auto object-contain"
+                  className={"w-auto object-contain transition-[height] duration-300 " + (scrolled ? "h-[38px]" : "h-[44px]")}
                   width={196}
                   height={82}
                   fetchPriority="low"
@@ -284,7 +331,7 @@ export function Header() {
               {/* Desktop nav — absolutely centered, flat editorial links */}
               <nav
                 ref={navRef}
-                className="hidden lg:flex items-center gap-0.5 absolute left-1/2 -translate-x-1/2"
+                className="hidden lg:flex flex-1 min-w-0 items-center justify-center gap-0 xl:gap-0.5 px-2"
                 aria-label="Main navigation"
               >
                 {navItems.map((item) => {
@@ -292,7 +339,7 @@ export function Header() {
                   const hasSub = item.subItems?.length > 0;
                   const open = openSub === item.label;
                   const itemCls =
-                    "nav-item font-label-md text-[15px] font-medium inline-flex items-center gap-1.5 whitespace-nowrap transition-colors duration-200 " +
+                    "nav-item font-label-md text-[14px] xl:text-[15px] font-medium inline-flex items-center gap-1.5 whitespace-nowrap transition-colors duration-200 " +
                     (isActive(item) ? "text-ink" : "text-ink/85 hover:text-ink");
                   return (
                     <div
@@ -302,28 +349,14 @@ export function Header() {
                         if (!e.currentTarget.contains(e.relatedTarget)) setOpenSub(null);
                       }}
                     >
-                      {hasSub && item.href === "#" ? (
-                        /* Pure dropdown (Resources) — a button, not a link */
-                        <button
-                          type="button"
-                          onClick={() => setOpenSub(open ? null : item.label)}
-                          aria-expanded={open}
-                          aria-haspopup="true"
-                          className={itemCls + " px-2.5 py-2"}
-                        >
-                          {item.label}
-                          <span className="text-ink/45" aria-hidden="true">
-                            <MicroChevron open={open} />
-                          </span>
-                        </button>
-                      ) : hasSub ? (
+                      {hasSub ? (
                         /* Real link + separate chevron toggle (Treatments) */
                         <span className="inline-flex items-center">
                           <Link
                             href={item.href}
                             data-active={isActive(item) || undefined}
                             aria-current={isActive(item) ? "page" : undefined}
-                            className={itemCls + " pl-2.5 py-2 pr-0.5"}
+                            className={itemCls + " pl-2 xl:pl-2.5 py-2 pr-0.5"}
                           >
                             {item.label}
                           </Link>
@@ -343,7 +376,7 @@ export function Header() {
                           href={item.href}
                           data-active={isActive(item) || undefined}
                           aria-current={isActive(item) ? "page" : undefined}
-                          className={itemCls + " px-2.5 py-2"}
+                          className={itemCls + " px-2 xl:px-2.5 py-2"}
                         >
                           {item.label}
                         </Link>
@@ -386,11 +419,11 @@ export function Header() {
               </nav>
 
               {/* Right cluster — Call icon + magnetic primary CTA */}
-              <div className="flex items-center gap-2 pr-3">
+              <div className="flex shrink-0 items-center gap-2 pr-3">
                 <a
                   href={telHref(siteConfig.phone)}
                   aria-label={"Call " + siteConfig.name + " on " + siteConfig.phone}
-                  className="hidden lg:flex w-10 h-10 rounded-full ring-1 ring-ink/15 text-ink items-center justify-center hover:ring-brand-red-strong/50 hover:text-brand-red-strong transition-colors duration-200"
+                  className="hidden xl:flex w-10 h-10 rounded-full ring-1 ring-ink/15 text-ink items-center justify-center hover:ring-brand-red-strong/50 hover:text-brand-red-strong transition-colors duration-200"
                 >
                   <Phone className="w-4 h-4" />
                 </a>
@@ -398,7 +431,8 @@ export function Header() {
                   href={bookingHref()} data-ga="appointment"
                   className="hidden lg:inline-flex h-11 pl-5 pr-1.5 items-center gap-2.5 bg-primary text-white text-[14px] font-semibold rounded-full shadow-[0_1px_2px_rgba(14,17,22,0.15)] hover:bg-primary-fixed transition-colors duration-200"
                 >
-                  Book a Consultation
+                  <span className="xl:hidden">Book</span>
+                  <span className="hidden xl:inline">Book a Consultation</span>
                   <span className="w-7 h-7 rounded-full bg-white text-primary flex items-center justify-center shrink-0">
                     <ArrowUpRight className="w-3.5 h-3.5" />
                   </span>

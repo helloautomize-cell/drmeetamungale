@@ -17,7 +17,8 @@ check("primary wa text", waHref(siteConfig.whatsapp, "Hi there"), "https://wa.me
 check("landline tel (trunk 0 dropped)", telHref(siteConfig.landline), "tel:+912652430101");
 check("emergency 1", telHref(siteConfig.emergencyPhone), "tel:+919723311209");
 check("emergency 2", telHref(siteConfig.emergencyPhone2), "tel:+918140250055");
-check("insurance desk", telHref(siteConfig.insurancePhone), "tel:+918140250055");
+check("insurance desk", telHref(siteConfig.insurancePhone), "tel:+918140050055");
+check("second appointments line", telHref(siteConfig.phone2), "tel:+918140250055");
 check("schema telephone", e164(siteConfig.phone), "+918140050055");
 check("whatsapp == primary", siteConfig.whatsapp, siteConfig.phone);
 

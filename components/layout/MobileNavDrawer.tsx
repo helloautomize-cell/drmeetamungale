@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { X, ChevronRight } from "lucide-react";
 import { siteConfig } from "@/content/site";
+import { TreatmentIcon } from "@/components/icons/TreatmentIcon";
 import { telHref } from "@/lib/contact-links";
 import { bookingHref } from "@/lib/booking-links";
 
@@ -131,9 +132,12 @@ export function MobileNavDrawer({ isOpen, onClose, textSizeLarge, onToggleTextSi
                         <li key={sub.href}>
                           <Link
                             href={sub.href}
-                            className="block py-3 pl-3 min-h-[44px] text-[15px] text-on-surface-variant hover:text-primary transition-colors duration-200 border-l border-border-subtle"
+                            className="flex items-center gap-3 py-2 min-h-[44px] text-[15.5px] text-on-surface hover:text-primary transition-colors duration-200"
                             onClick={onClose}
                           >
+                            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[12px] bg-paper text-ink ring-1 ring-line">
+                              <TreatmentIcon slug={sub.href.split("/").filter(Boolean).pop() ?? ""} className="h-7 w-7" />
+                            </span>
                             {sub.label}
                           </Link>
                         </li>
@@ -157,6 +161,12 @@ export function MobileNavDrawer({ isOpen, onClose, textSizeLarge, onToggleTextSi
               className="mt-2 inline-flex min-h-[44px] items-center text-[16px] font-medium text-on-surface hover:text-primary transition-colors"
             >
               {siteConfig.phone}
+            </a>
+            <a
+              href={telHref(siteConfig.phone2)}
+              className="inline-flex min-h-[44px] items-center text-[16px] font-medium text-on-surface hover:text-primary transition-colors"
+            >
+              {siteConfig.phone2}
             </a>
             <p className="mt-2 text-[14px] text-on-surface-variant">
               {siteConfig.hours.time} · {siteConfig.hours.sunday}

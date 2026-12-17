@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { ArtImage } from "@/components/ui/ArtImage";
-import { IMG, REAL, type Img } from "@/lib/images";
+import { REAL } from "@/lib/images";
+import { VisionSim, type SimKind } from "@/components/sections/VisionSim";
 import { treatments } from "@/content/treatments";
 import { siteConfig } from "@/content/site";
 import { telHref } from "@/lib/contact-links";
@@ -112,36 +113,41 @@ const blurbs: Record<string, string> = {
     "Medication, surgery or specialised therapies for infections, injuries and conditions.",
 };
 
-// One image per symptom (quiet-luxury spec §5.3). The still-lifes have
-// their subject low in the frame (~83%), so the mobile box is a shorter
-// landscape crop anchored near the bottom and the desktop box is square
-// at 82% — either way the subject isn't a sliver at the edge (bug 4).
-// "Not sure" uses the real consultation-desk photo — a person, not an
-// object. Alts describe the image, not a diagnosis.
-type ConcernArt = { d: Img; m?: Img; alt: string; pos: string; mPos?: string };
-const concernArt: Record<number, ConcernArt> = {
-  0: { d: IMG.cataract.d, alt: "Warm artwork representing cataract care", pos: "object-[50%_82%]", mPos: "object-[50%_96%]" },
-  1: { d: IMG.glaucoma.d, alt: "Warm artwork representing glaucoma care", pos: "object-[50%_82%]", mPos: "object-[50%_96%]" },
-  2: { d: IMG.cornea.d, alt: "Warm artwork representing cornea care", pos: "object-[50%_82%]", mPos: "object-[50%_96%]" },
-  3: { d: IMG.cataract.d, alt: "Warm artwork representing cataract care", pos: "object-[50%_82%]", mPos: "object-[50%_96%]" },
-  4: { d: IMG.optical.d, alt: "Warm artwork representing optical and contact lenses", pos: "object-[50%_82%]", mPos: "object-[50%_96%]" },
-  5: { d: REAL.consultDesk.d, alt: "Dr. Meeta Mungale in consultation at her desk", pos: "object-[50%_35%]", mPos: "object-[50%_25%]" },
+// Each concern shows the same drawn street scene, rendered the way it
+// can look with that problem (VisionSim). "Not sure" keeps the real
+// consultation-desk photo: a person, not an effect.
+const SIM: Record<number, SimKind> = { 0: "blur", 1: "glaucoma", 2: "cornea", 3: "cataract", 4: "glasses" };
+const SIM_NOTE: Record<number, string> = {
+  0: "Blurred vision: fine detail, like the sign, is hard to read.",
+  1: "Glaucoma: side vision can fade slowly, often unnoticed.",
+  2: "Corneal problems: blurry, foggy vision, like looking through misted glass.",
+  3: "Cataract: faded colours, haze and glare around lights.",
+  4: "The right lenses bring the scene back into focus.",
 };
 
-function ConcernImage({ art }: { art: ConcernArt }) {
+function ConcernImage({ index }: { index: number }) {
+  const kind = SIM[index];
   return (
-    <div className="w-full shrink-0 lg:w-[38%]">
-      <div className="h-[200px] sm:h-[240px] overflow-hidden rounded-[20px] ring-1 ring-secondary/10 lg:aspect-square lg:h-auto">
-        <ArtImage
-          d={art.d}
-          m={art.m}
-          alt={art.alt}
-          sizes="(min-width: 1024px) 300px, 90vw"
-          className="h-full w-full"
-          imgClassName={"h-full w-full object-cover " + (art.mPos ?? art.pos) + " lg:" + art.pos}
-        />
+    <figure className="w-full shrink-0 lg:w-[44%]">
+      <div className="aspect-[4/3] overflow-hidden rounded-[20px] ring-1 ring-secondary/10 shadow-[0_14px_34px_rgba(14,17,22,0.08)]">
+        {kind ? (
+          <VisionSim kind={kind} id={"sim-" + index} />
+        ) : (
+          <ArtImage
+            d={REAL.consultDesk.d}
+            alt="Dr. Meeta Mungale in consultation at her desk"
+            sizes="(min-width: 1024px) 340px, 90vw"
+            className="h-full w-full"
+            imgClassName="h-full w-full object-cover object-[50%_30%]"
+          />
+        )}
       </div>
-    </div>
+      {kind && (
+        <figcaption className="mt-2.5 text-[13px] leading-snug text-on-surface-variant">
+          {SIM_NOTE[index]} A simulation; everyone&apos;s vision is different.
+        </figcaption>
+      )}
+    </figure>
   );
 }
 
@@ -201,10 +207,9 @@ function ExploreTreatments({ slugs }: { slugs: string[] }) {
 }
 
 function ConversationPanel() {
-  const art = concernArt[NOT_SURE_INDEX]!;
   return (
     <div className="flex flex-col gap-6 lg:flex-row lg:gap-12">
-      <ConcernImage art={art} />
+      <ConcernImage index={NOT_SURE_INDEX} />
       <div className="min-w-0 flex-1">
       {/* OWNER-PROVIDED wording — navigation to conversation, never a diagnosis. */}
       <h3 className="font-display-hero text-on-surface tracking-tight leading-tight text-[26px] lg:text-[34px]">
@@ -244,12 +249,10 @@ function ConversationPanel() {
 export function CarePanel({ concernIndex }: { concernIndex: number }) {
   if (concernIndex === NOT_SURE_INDEX) return <ConversationPanel />;
   const c = concerns[concernIndex]!;
-  const art = concernArt[concernIndex];
   return (
     <div className="flex flex-col gap-6 lg:flex-row lg:gap-12">
-      {/* One image per symptom — square at ~38% of the panel on desktop,
-          above the text on mobile. */}
-      {art && <ConcernImage art={art} />}
+      {/* Simulated view beside the text on desktop, above it on mobile. */}
+      <ConcernImage index={concernIndex} />
       <div className="min-w-0 flex-1">
         <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-primary-fixed">
           Care for this

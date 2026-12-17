@@ -17,6 +17,7 @@ export const siteConfig = {
   // for emergencies only. Display strings only — every tel:/wa.me href is
   // built by lib/contact-links.ts (drops the trunk 0 after +91).
   phone: "+91 81400 50055", // CONFIRMED main number — printed on Dr. Meeta Mungale's letterhead.
+  phone2: "+91 81402 50055", // Second appointments number, added Dec 2026; shown beside the main one.
   landline: "+91 265 243 0101",
   emergencyPhone: "+91 97233 11209",
   emergencyPhone2: "+91 81402 50055",
@@ -61,12 +62,10 @@ export const siteConfig = {
       { label: "LASIK & Laser Vision", href: "/treatments/lasik-laser-vision-correction/" },
     ]},
     { label: "Insurance", href: "/insurance-cashless/", subItems: [] },
-    { label: "Resources", href: "#", subItems: [
-      { label: "Blog", href: "/blog/" },
-      { label: "Patient Answers", href: "/answers/" },
-      { label: "FAQs", href: "/faqs/" },
-      { label: "Gallery", href: "/gallery/" },
-    ]},
+    { label: "Blog", href: "/blog/", subItems: [] },
+    { label: "Patient Answers", href: "/answers/", subItems: [] },
+    { label: "FAQs", href: "/faqs/", subItems: [] },
+    { label: "Gallery", href: "/gallery/", subItems: [] },
     { label: "Book an Appointment", href: "/contact-us/#book", subItems: [] },
   ],
 };

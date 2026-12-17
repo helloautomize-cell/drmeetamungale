@@ -329,3 +329,354 @@ html.js .focus-slide[data-active] {
     animation: reveal-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 }
+
+/* WhatsApp button: two soft rings on load, then still. */
+@keyframes wa-ring {
+  0% { transform: scale(1); opacity: 0.45; }
+  100% { transform: scale(1.7); opacity: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .wa-ring {
+    animation: wa-ring 1.8s ease-out 1.2s 3;
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-ring {
+    display: none;
+  }
+}
+
+
+/* Reading progress line along the top of the home page. Pure CSS; only
+   shows where scroll-driven animations are supported. */
+.scroll-progress {
+  display: none;
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .scroll-progress {
+      display: block;
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 2px;
+      z-index: 60;
+      background: var(--brand-red);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      animation: scroll-progress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+@keyframes scroll-progress {
+  to { transform: scaleX(1); }
+}
+
+
+/* Eye diagram: parts cross-fade as chapters change. */
+.eye-part {
+  transition:
+    stroke 0.5s ease,
+    fill 0.5s ease,
+    opacity 0.5s ease,
+    stroke-width 0.5s ease,
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.eye-part-on {
+  filter: drop-shadow(0 0 10px rgba(255, 120, 110, 0.45));
+}
+.eye-rays path {
+  stroke-dasharray: 6 8;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .eye-rays-on path {
+    animation: eye-ray-flow 1.2s linear infinite;
+  }
+}
+@keyframes eye-ray-flow {
+  to { stroke-dashoffset: -28; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .eye-part {
+    transition: none;
+  }
+}
+
+@keyframes blink-eye {
+  0%, 92%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.1); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .blink-eye {
+    animation: blink-eye 4s ease-in-out infinite;
+  }
+}
+
+/* First visit: a waterfall. Each step drops in as it reaches the
+   screen, then its number, drawing, title and text follow one after
+   another; the path draws across (desktop) or down (phones). Without JS
+   or with reduced motion all of it is simply shown. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .fv-step > * {
+    opacity: 0;
+    transform: translateY(-14px);
+    transition:
+      opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  html.js .fv-step.is-visible > * {
+    opacity: 1;
+    transform: none;
+  }
+  html.js .fv-step.is-visible > :nth-child(1) { transition-delay: 0.05s; }
+  html.js .fv-step.is-visible > :nth-child(2) { transition-delay: 0.12s; }
+  html.js .fv-step.is-visible > :nth-child(3) { transition-delay: 0.22s; }
+  html.js .fv-step.is-visible > :nth-child(4) { transition-delay: 0.34s; }
+  html.js .fv-step.is-visible > :nth-child(5) { transition-delay: 0.44s; }
+  html.js .fv-step.is-visible > :nth-child(6) { transition-delay: 0.54s; }
+  html.js .fv-path .fv-seg {
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  html.js .fv-path.is-visible .fv-seg {
+    clip-path: inset(0 0 0 0);
+  }
+  html.js .fv-step .fv-pop {
+    opacity: 0;
+  }
+  html.js .fv-step.is-visible .fv-pop {
+    animation: fv-pop 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  html.js .fv-step .fv-draw {
+    stroke-dasharray: 160;
+    stroke-dashoffset: 160;
+  }
+  html.js .fv-step.is-visible .fv-draw {
+    transition: stroke-dashoffset 1.2s ease-out 0.5s;
+    stroke-dashoffset: 0;
+  }
+  @supports (animation-timeline: view()) {
+    .fv-rail {
+      transform-origin: top;
+      animation: fv-rail linear both;
+      animation-timeline: view();
+      animation-range: entry 10% exit 60%;
+    }
+  }
+}
+@keyframes fv-rail {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+@keyframes fv-pop {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Widefield ring opens out once the figure is in view. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .wf-figure .wf-outer {
+    transform-origin: 220px 220px;
+    transform: scale(0.46);
+    opacity: 0;
+    transition:
+      transform 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.4s,
+      opacity 0.6s ease 0.4s;
+  }
+  html.js .wf-figure.is-visible .wf-outer {
+    transform: none;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.js .wf-figure .wf-vessels path {
+    stroke-dasharray: 420;
+    stroke-dashoffset: 420;
+    transition: stroke-dashoffset 1.6s ease-out 0.2s;
+  }
+  html.js .wf-figure.is-visible .wf-vessels path {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Start here: simulated views. Hover or focus clears the effect. */
+.vsim-base,
+.vsim-ghost,
+.vsim-lens,
+.vsim-veil {
+  transition:
+    filter 0.6s ease,
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+.vsim-blur .vsim-base {
+  filter: blur(3px);
+  transform: scale(1.03);
+}
+.vsim-glaucoma .vsim-veil {
+  background: radial-gradient(ellipse 34% 40% at 50% 52%, transparent 0%, transparent 55%, rgba(12, 14, 18, 0.88) 100%);
+}
+.vsim-glaucoma .vsim-base {
+  filter: saturate(0.9);
+}
+.vsim-cornea .vsim-base {
+  filter: blur(2.6px) contrast(0.72) brightness(1.06) saturate(0.8);
+  transform: scale(1.02);
+}
+.vsim-cornea .vsim-ghost {
+  opacity: 0;
+}
+.vsim-cornea .vsim-veil {
+  background:
+    radial-gradient(ellipse 55% 50% at 46% 48%, rgba(246, 247, 248, 0.62) 0%, rgba(246, 247, 248, 0.38) 55%, rgba(246, 247, 248, 0.2) 100%),
+    radial-gradient(circle at 22% 30%, rgba(255, 255, 255, 0.35) 0, rgba(255, 255, 255, 0) 30%),
+    radial-gradient(circle at 74% 70%, rgba(255, 255, 255, 0.3) 0, rgba(255, 255, 255, 0) 28%),
+    radial-gradient(circle at 79.5% 19.5%, rgba(255, 255, 255, 0.7) 0, rgba(255, 255, 255, 0) 16%);
+  backdrop-filter: blur(1.5px);
+}
+.vsim-cataract .vsim-base {
+  filter: sepia(0.55) saturate(0.55) contrast(0.8) brightness(1.08) blur(1.6px);
+}
+.vsim-cataract .vsim-veil {
+  background:
+    radial-gradient(circle at 79.5% 19.5%, rgba(255, 250, 225, 0.95) 0, rgba(255, 246, 210, 0.55) 7%, rgba(255, 240, 200, 0) 22%),
+    radial-gradient(circle at 94% 40%, rgba(255, 248, 220, 0.9) 0, rgba(255, 240, 200, 0) 12%),
+    radial-gradient(circle at 78% 76%, rgba(255, 248, 220, 0.75) 0, rgba(255, 240, 200, 0) 9%),
+    rgba(255, 244, 220, 0.18);
+}
+.vsim-glasses .vsim-base {
+  filter: blur(3px);
+}
+.vsim-glasses .vsim-lens {
+  -webkit-mask-image: radial-gradient(ellipse 15.5% 17.3% at 31% 50%, #000 98%, transparent 100%), radial-gradient(ellipse 15.5% 17.3% at 69% 50%, #000 98%, transparent 100%);
+  mask-image: radial-gradient(ellipse 15.5% 17.3% at 31% 50%, #000 98%, transparent 100%), radial-gradient(ellipse 15.5% 17.3% at 69% 50%, #000 98%, transparent 100%);
+}
+.vsim:hover .vsim-base,
+.vsim:focus .vsim-base,
+.vsim:hover .vsim-ghost,
+.vsim:focus .vsim-ghost {
+  filter: none;
+  transform: none;
+}
+.vsim:hover .vsim-ghost,
+.vsim:focus .vsim-ghost,
+.vsim:hover .vsim-veil,
+.vsim:focus .vsim-veil {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vsim-base,
+  .vsim-ghost,
+  .vsim-lens,
+  .vsim-veil {
+    transition: none;
+  }
+}
+
+/* Team photo opens up as it scrolls into view */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .team-photo {
+      animation: team-open linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 45%;
+    }
+    .team-photo-img {
+      animation: team-zoom linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 60%;
+    }
+  }
+}
+@keyframes team-open {
+  from { clip-path: inset(6% 7% 6% 7% round 40px); }
+  to { clip-path: inset(0 0 0 0 round 28px); }
+}
+@keyframes team-zoom {
+  from { transform: scale(1.12); }
+  to { transform: scale(1); }
+}
+
+/* Why Mungale Eye Hospital: accent line fills when the card is shown or hovered */
+.why-line {
+  width: 18%;
+  transition: width 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.is-visible .why-line {
+  width: 42%;
+}
+.why-card:hover .why-line {
+  width: 100%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .why-line {
+    transition: none;
+  }
+}
+
+/* Doctor training path: steps drop in one after another, rail draws down */
+html.js .tl .tl-step {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+html.js .tl.is-visible .tl-step {
+  animation: tl-drop 560ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation-delay: calc(var(--i) * 180ms + 150ms);
+}
+html.js .tl .tl-rail {
+  transform: scaleY(0);
+  transform-origin: top;
+}
+html.js .tl.is-visible .tl-rail {
+  transition: transform 420ms ease-out;
+  transition-delay: calc(var(--i) * 180ms + 420ms);
+  transform: scaleY(1);
+}
+@keyframes tl-drop {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js .tl .tl-step,
+  html.js .tl.is-visible .tl-step {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+  html.js .tl .tl-rail {
+    transform: none;
+  }
+}
+
+/* Pinned eye drawing on phones sits under the header while it shows */
+.eye-pin {
+  top: 84px;
+  transition: top 300ms ease-out;
+}
+html[data-nav="hidden"] .eye-pin {
+  top: 0;
+}
+
+/* Hero tagline: the rule draws in, then the line wipes on and the
+   accent words get a soft red glow */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-tag-rule {
+    transform-origin: left;
+    animation: hero-rule 700ms cubic-bezier(0.22, 1, 0.36, 1) 450ms both;
+  }
+  .hero-tag > span:last-child {
+    animation: hero-wipe 900ms cubic-bezier(0.22, 1, 0.36, 1) 750ms both;
+  }
+}
+.hero-tag-accent {
+  text-shadow: 0 0 24px rgba(224, 58, 51, 0.45);
+}
+@keyframes hero-rule {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes hero-wipe {
+  from { clip-path: inset(0 100% -20% 0); opacity: 0.4; }
+  to { clip-path: inset(0 0 -20% 0); opacity: 1; }
+}

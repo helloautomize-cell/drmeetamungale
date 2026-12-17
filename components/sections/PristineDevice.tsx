@@ -1,26 +1,17 @@
-import fs from "fs";
-import path from "path";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Reveal } from "@/components/ui/motion";
 import { bookingHref } from "@/lib/booking-links";
+import { WidefieldArt } from "@/components/sections/WidefieldArt";
 
-// ─── Pristine 5.0 (widefield fundus camera) — quiet-luxury USP band ────
-// Sits directly after "Why Mungale". Image slot renders only when a file
-// exists at /images/home/pristine-fundus-camera.webp — until then the
-// section is text-only (no empty box).
-// The committed image is a doctor-approved ILLUSTRATIVE placeholder
-// (consented until PRISTINE_IMAGE_ILLUSTRATIVE_UNTIL) — it is captioned
-// "Illustrative image" and the alt text does not claim it is the
-// installed device.
+// ─── Pristine 5.0 (widefield fundus camera) — new-equipment band.
+// Sits directly after "Why Mungale Eye Hospital". The picture is a labelled drawing of
+// the retina that marks a standard field of view against the wider one
+// this camera takes in, so it explains the device rather than showing a
+// stand-in.
 
 // NMC-06: "First installation in Vadodara" badge removed — unverifiable
 // superlative claim under the NMC advertising guidelines.
-
-export const PRISTINE_IMAGE_ILLUSTRATIVE_UNTIL = "2026-10-27";
-
-const PRISTINE_IMG = "/images/home/pristine-fundus-camera.webp";
 
 const BULLETS = [
   "20-megapixel high-resolution imaging",
@@ -29,18 +20,12 @@ const BULLETS = [
 ];
 
 export function PristineDevice() {
-  const imgOnDisk = fs.existsSync(
-    path.join(process.cwd(), "public", PRISTINE_IMG)
-  );
-
   return (
     <section className="bg-porcelain border-t border-line">
-      <div className="mx-auto max-w-site px-6 py-[88px] lg:px-gutter lg:py-24">
+      <div className="mx-auto max-w-site px-6 py-16 lg:px-gutter lg:py-24">
         <div
           className={
-            imgOnDisk
-              ? "grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-16"
-              : "max-w-2xl"
+            "grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-16"
           }
         >
           <Reveal className="min-w-0">
@@ -96,25 +81,38 @@ export function PristineDevice() {
             </div>
           </Reveal>
 
-          {imgOnDisk && (
-            <Reveal delay={0.08} className="min-w-0">
-              <figure>
-                <div className="relative aspect-[4/3] overflow-hidden rounded-[20px] ring-1 ring-secondary/[0.08]">
-                  <Image
-                    src={PRISTINE_IMG}
-                    alt="Illustration of a widefield retinal imaging consultation"
-                    fill
-                    sizes="(min-width: 1024px) 50vw, 90vw"
-                    loading="lazy"
-                    className="object-cover"
-                  />
+          <Reveal delay={0.08} className="wf-figure min-w-0 order-first lg:order-none">
+            <figure className="relative mx-auto max-w-[520px]">
+              <div className="rounded-full bg-[radial-gradient(circle,rgba(224,58,51,0.10),rgba(224,58,51,0)_70%)] p-4">
+                <div className="relative aspect-square">
+                  <WidefieldArt />
+                  {[
+                    ["Optic disc", "left-[77%] top-[36.4%]", ""],
+                    ["Macula", "left-[29%] top-[68%]", ""],
+                    ["Standard view", "left-[51.8%] top-[27.7%]", "dark"],
+                    ["Peripheral retina", "left-[50%] top-[88%]", ""],
+                  ].map(([label, pos, tone]) => (
+                    <span
+                      key={label}
+                      className={
+                        "absolute -translate-x-1/2 -translate-y-1/2 whitespace-nowrap rounded-full px-3 py-1.5 text-[12.5px] font-semibold shadow-brand-sm " +
+                        (tone === "dark" ? "bg-ink/85 text-white " : "bg-paper/95 text-ink ") +
+                        pos
+                      }
+                    >
+                      {label}
+                    </span>
+                  ))}
+                  <span className="absolute right-[-2%] top-[4%] rounded-full bg-brand-red-strong px-3.5 py-1.5 text-[12.5px] font-semibold text-white shadow-brand-md">
+                    Widefield view
+                  </span>
                 </div>
-                <figcaption className="mt-2 text-[12px] text-ink-soft">
-                  Illustrative image
-                </figcaption>
-              </figure>
-            </Reveal>
-          )}
+              </div>
+              <figcaption className="mt-3 text-center text-[12px] text-ink-soft">
+                Illustration of a right eye retina, simplified and not to scale
+              </figcaption>
+            </figure>
+          </Reveal>
         </div>
       </div>
     </section>

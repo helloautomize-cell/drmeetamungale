@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { Phone, MessageCircle, CalendarDays } from "lucide-react";
+import { Phone, CalendarDays } from "lucide-react";
 import { siteConfig } from "@/content/site";
 import { telHref, waHref } from "@/lib/contact-links";
 import { bookingHref } from "@/lib/booking-links";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 // StickyMobileBar (§2.4, §4.16): bottom action bar on <768px — Call,
 // WhatsApp, Book at thumb reach. Content spacing lives in globals.css
@@ -30,7 +31,7 @@ export function StickyMobileBar() {
           className="flex flex-col items-center justify-center gap-1 py-2.5 text-success active:bg-red-wash"
           aria-label={"WhatsApp " + siteConfig.name + " on " + siteConfig.whatsapp}
         >
-          <MessageCircle className="w-5 h-5" aria-hidden="true" />
+          <WhatsAppIcon className="w-5 h-5" />
           <span className="text-[11px] font-semibold">WhatsApp</span>
         </a>
         <Link
