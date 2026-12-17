@@ -41,15 +41,15 @@ const pillars: Pillar[] = [
   },
   {
     index: "03",
-    value: <CountUp to={2} duration={900} />,
-    label: "Fellowship-trained specialist surgeons",
-    heading: "Two specialists, one hospital.",
-    body: "Both doctors trained at the L V Prasad Eye Institute, Hyderabad — Dr. Sachin in glaucoma, Dr. Meeta in cornea.",
+    value: "Glaucoma",
+    label: "Fellowship-trained glaucoma surgeon",
+    heading: "Care that keeps watch.",
+    body: "Dr. Sachin Mungale heads our glaucoma department: complex glaucoma, trabeculectomy, glaucoma valve surgery and GATT.",
     img: {
-      src: "/images/home/why-doctors.webp",
-      alt: "Dr. Sachin Mungale, glaucoma specialist, and Dr. Meeta Mungale, cornea specialist, in white coats at Mungale Eye Hospital, Vadodara.",
-      pos: "object-[50%_20%]",
-      caption: "Dr. Sachin Mungale and Dr. Meeta Mungale",
+      src: "/images/home/why-sachin-teaching.webp",
+      alt: "Dr. Sachin Mungale presenting a talk on gonioscopy at a Baroda Ophthalmic Society meeting.",
+      pos: "object-[30%_50%]",
+      caption: "Dr. Sachin Mungale presenting on gonioscopy",
     },
   },
 ];
