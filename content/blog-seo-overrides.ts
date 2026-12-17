@@ -1,4 +1,4 @@
-// ─── Per-post SEO overrides (TITLE-021 / KW-021) ────────────────────────
+// ─── Per-post SEO overrides (TITLE-021 / KW-021) ────────────────────────────────────────────
 // seoTitle is the absolute <title> and MUST include "| Mungale Eye
 // Hospital" (23 chars) — keep total ≤60. metaDescription 120–160 chars.
 // Cannibalizing clusters get deliberately distinct search intent.
@@ -213,6 +213,12 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
   },
   "types-of-spectacle-lenses-guide": {
     updatedAt: "2026-12-07",
+  },
+  "myopia-in-children-causes-control": {
+    updatedAt: "2026-12-06",
+  },
+  "conjunctivitis-eye-flu-symptoms-treatment": {
+    updatedAt: "2026-12-12",
   },
 };
 
