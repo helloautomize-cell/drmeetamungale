@@ -170,7 +170,7 @@ main section {
    sit underneath the fixed call/WhatsApp/book bar. */
 @media (max-width: 767px) {
   body {
-    padding-bottom: calc(62px + env(safe-area-inset-bottom));
+    padding-bottom: calc(84px + env(safe-area-inset-bottom));
   }
 }
 
@@ -679,4 +679,36 @@ html[data-nav="hidden"] .eye-pin {
 @keyframes hero-wipe {
   from { clip-path: inset(0 100% -20% 0); opacity: 0.4; }
   to { clip-path: inset(0 0 -20% 0); opacity: 1; }
+}
+
+/* ── Premium CTA kit (Dec 2026): liquid fill from the arrow chip, arrow launch, WhatsApp halo, floating dock ── */
+@keyframes mm-launch-r { 0% { transform: translateX(0); } 45% { transform: translateX(24px); } 45.1% { transform: translateX(-24px); } 100% { transform: translateX(0); } }
+@keyframes mm-launch-ur { 0% { transform: translate(0, 0); } 45% { transform: translate(18px, -18px); } 45.1% { transform: translate(-18px, 18px); } 100% { transform: translate(0, 0); } }
+@keyframes mm-live { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,.55); } 70% { box-shadow: 0 0 0 8px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+body a.bg-primary.rounded-full, body a.bg-primary[class*="rounded-[11px]"] { position: relative; overflow: hidden; isolation: isolate; transition: box-shadow .35s ease, transform .35s cubic-bezier(.2,.8,.2,1), background-color .2s; }
+body a.bg-primary.rounded-full::before, body a.bg-primary[class*="rounded-[11px]"]::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle at 100% 50%, var(--brand-red-deep), #6f1814); clip-path: circle(0% at 92% 50%); transition: clip-path .55s cubic-bezier(.2,.8,.2,1); }
+body a.bg-primary.rounded-full:hover::before, body a.bg-primary[class*="rounded-[11px]"]:hover::before { clip-path: circle(140% at 92% 50%); }
+body a.bg-primary.rounded-full:hover, body a.bg-primary[class*="rounded-[11px]"]:hover { transform: translateY(-2px); box-shadow: 0 16px 32px -14px rgba(198,47,40,.75); }
+body a.bg-primary.rounded-full:active, body a.bg-primary[class*="rounded-[11px]"]:active { transform: scale(.97); }
+/* arrow chip */
+body a.bg-primary > svg:is(.lucide-arrow-right, .lucide-arrow-up-right) { width: 28px; height: 28px; padding: 7px; box-sizing: border-box; flex: none; border-radius: 50%; background: #fff; color: var(--brand-red-strong); margin-right: -8px; transition: transform .4s cubic-bezier(.2,.8,.2,1); }
+body a.bg-primary > svg.lucide-arrow-right { transform: rotate(-45deg); }
+body a.bg-primary:hover > svg.lucide-arrow-right { transform: rotate(-45deg) scale(1.1); }
+body a.bg-primary:hover > svg.lucide-arrow-up-right { transform: scale(1.1); }
+body a.bg-primary:hover > svg.lucide-arrow-right path { animation: mm-launch-r .6s cubic-bezier(.65,0,.35,1); }
+body a.bg-primary:hover > svg.lucide-arrow-up-right path { animation: mm-launch-ur .6s cubic-bezier(.65,0,.35,1); }
+/* WhatsApp buttons (white/outline pills with the green icon): green halo + live dot */
+body a.rounded-full:has(> svg.text-\[\#25D366\]), body a[class*="rounded-[11px]"]:has(> svg.text-\[\#25D366\]) { transition: box-shadow .35s ease, transform .35s cubic-bezier(.2,.8,.2,1), background-color .2s, color .2s; }
+body a.rounded-full:has(> svg.text-\[\#25D366\]):hover, body a[class*="rounded-[11px]"]:has(> svg.text-\[\#25D366\]):hover { transform: translateY(-2px); box-shadow: 0 0 0 5px rgba(37,211,102,.16), 0 14px 28px -14px rgba(18,140,74,.6); }
+body a.rounded-full:has(> svg.text-\[\#25D366\])::after, body a[class*="rounded-[11px]"]:has(> svg.text-\[\#25D366\])::after { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #25D366; flex: none; animation: mm-live 1.8s infinite; }
+/* mobile sticky bar becomes a floating dock with a red Book segment */
+@media (max-width: 767px) {
+  body .fixed.bottom-0.inset-x-0.z-40.md\:hidden { left: 10px; right: 10px; bottom: calc(8px + env(safe-area-inset-bottom)); }
+  body .fixed.bottom-0.inset-x-0.z-40.md\:hidden > div { gap: 6px; padding: 6px; border: 1px solid rgba(14,17,22,.08); border-radius: 22px; background: rgba(255,255,255,.82); -webkit-backdrop-filter: blur(16px) saturate(1.5); backdrop-filter: blur(16px) saturate(1.5); box-shadow: 0 18px 40px -16px rgba(14,17,22,.45); }
+  body .fixed.bottom-0.inset-x-0.z-40.md\:hidden > div > a { border-radius: 16px; padding-top: 8px; padding-bottom: 8px; }
+  body .fixed.bottom-0.inset-x-0.z-40.md\:hidden > div > a:last-child { background: var(--brand-red-strong); color: #fff; box-shadow: 0 8px 18px -8px rgba(198,47,40,.8); }
+}
+@media (prefers-reduced-motion: reduce) {
+  body a.bg-primary > svg path { animation: none !important; }
+  body a.rounded-full:has(> svg.text-\[\#25D366\])::after { animation: none; }
 }
