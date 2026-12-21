@@ -220,8 +220,16 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
   "conjunctivitis-eye-flu-symptoms-treatment": {
     updatedAt: "2026-12-12",
   },
+  "eye-allergies-causes-symptoms-treatment": {
+    updatedAt: "2026-12-10",
+  },
+  "eye-injury-first-aid-eye-emergencies": {
+    updatedAt: "2026-12-16",
+  },
 };
 
 // Every post's headings/FAQ copy was copy-edited on this date — honest
 // dateModified for schema and the "Updated" byline.
 export const CONTENT_EDIT_DATE = "2026-10-24";
+
+successfully downloaded text file (SHA: f0bc798ef89bd1f947a8c7a123ac5c6185b85b6b)

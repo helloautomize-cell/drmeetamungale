@@ -260,6 +260,8 @@ const CLUSTER_CONDITION: Record<string, string> = {
   "spectacle-lenses": "Refractive errors",
   "myopia-children": "Myopia",
   conjunctivitis: "Conjunctivitis",
+  "eye-allergies": "Eye allergies",
+  "eye-injuries": "Eye injuries",
 };
 
 function post_supportCluster(p: (typeof blogPosts)[number]): boolean {
@@ -282,3 +284,5 @@ export function breadcrumbJsonLd(crumbs: { label: string; href: string }[]) {
 export function canonical(path: string) {
   return BASE + path;
 }
+
+successfully downloaded text file (SHA: 955c65e442a740278497c844e4da42402bbbb151)

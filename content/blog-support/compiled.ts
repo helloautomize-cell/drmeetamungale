@@ -89,6 +89,18 @@ import { blocks as b14_2 } from "./bodies/14-2";
 import { blocks as b14_3 } from "./bodies/14-3";
 import { blocks as b14_4 } from "./bodies/14-4";
 import { blocks as b14_5 } from "./bodies/14-5";
+import { blocks as b15_0 } from "./bodies/15-0";
+import { blocks as b15_1 } from "./bodies/15-1";
+import { blocks as b15_2 } from "./bodies/15-2";
+import { blocks as b15_3 } from "./bodies/15-3";
+import { blocks as b15_4 } from "./bodies/15-4";
+import { blocks as b15_5 } from "./bodies/15-5";
+import { blocks as b16_0 } from "./bodies/16-0";
+import { blocks as b16_1 } from "./bodies/16-1";
+import { blocks as b16_2 } from "./bodies/16-2";
+import { blocks as b16_3 } from "./bodies/16-3";
+import { blocks as b16_4 } from "./bodies/16-4";
+import { blocks as b16_5 } from "./bodies/16-5";
 
 const BODY_BLOCKS: Record<string, BlogBlock[]> = {
   "1.1": b1_1,
@@ -165,6 +177,18 @@ const BODY_BLOCKS: Record<string, BlogBlock[]> = {
   "14.3": b14_3,
   "14.4": b14_4,
   "14.5": b14_5,
+  "15.0": b15_0,
+  "15.1": b15_1,
+  "15.2": b15_2,
+  "15.3": b15_3,
+  "15.4": b15_4,
+  "15.5": b15_5,
+  "16.0": b16_0,
+  "16.1": b16_1,
+  "16.2": b16_2,
+  "16.3": b16_3,
+  "16.4": b16_4,
+  "16.5": b16_5,
 };
 
 function sourceFor(meta: SupportArticleMetaSource): SupportArticleSource {
@@ -369,3 +393,5 @@ export const supportBodies: Record<string, BlogBody> = Object.fromEntries(
 export const supportLinks: Record<string, BlogLink[]> = Object.fromEntries(
   supportArticles.map((a) => [a.meta.slug, a.links])
 );
+
+successfully downloaded text file (SHA: ae72c0d36a87d820c5e40cb9559218690e56cb19)
