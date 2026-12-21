@@ -1,0 +1,118 @@
+import type { BlogBlock } from "@/content/blog-bodies";
+
+// Article 16.4 body blocks — kept in a separate module so meta-only
+// consumers (post lists, related picks) never bundle article text.
+export const blocks: BlogBlock[] = [
+    {
+      type: "callout",
+      text: "Quick Answer",
+      blocks: [
+        { type: "para", text: "If a firecracker injures the eye, do not rub it, do not wash it if there may be a cut or penetrating wound, and cover it loosely with a shield or paper cup. If chemical powder entered the eye, rinse with clean water. Then go immediately to an eye hospital or emergency department." },
+      ],
+    },
+    { type: "para", text: "Firecracker eye injuries happen when sparks, burning particles, blast force or chemicals from fireworks hit the eye. They range from minor burns of the eyelid to serious injuries that damage the cornea, lens or retina. Children and bystanders are often affected. Most of these injuries are preventable with simple precautions." },
+    { type: "heading", text: "Why Are Firecracker Injuries Serious?" },
+    { type: "para", text: "Firecrackers can injure the eye in several ways at once:" },
+    { type: "item", text: "Thermal burns from sparks and hot particles" },
+    { type: "item", text: "Chemical burns from gunpowder residue" },
+    { type: "item", text: "Blunt trauma from blast force" },
+    { type: "item", text: "Penetrating injuries from flying fragments" },
+    { type: "para", text: "These can lead to corneal burns, bleeding inside the eye, cataract, retinal detachment and, in severe cases, permanent vision loss. Early treatment improves outcomes." },
+    { type: "heading", text: "Who Is Most at Risk?" },
+    { type: "item", text: "Children handling crackers without supervision" },
+    { type: "item", text: "Bystanders watching from close distance" },
+    { type: "item", text: "People relighting crackers that failed to go off" },
+    { type: "item", text: "Those holding crackers in the hand or bending over them while lighting" },
+    { type: "heading", text: "First Aid for Firecracker Eye Injuries" },
+    { type: "h3", text: "Do" },
+    { type: "item", text: "Keep the person calm and prevent rubbing" },
+    { type: "item", text: "Cover the injured eye loosely with a rigid shield or the bottom of a paper cup" },
+    { type: "item", text: "Rinse with clean water only if chemical powder entered the eye and there is no obvious cut" },
+    { type: "item", text: "Go straight to an eye hospital or emergency department" },
+    { type: "h3", text: "Do Not" },
+    { type: "item", text: "Rub or press on the eye" },
+    { type: "item", text: "Try to remove particles stuck in the eye" },
+    { type: "item", text: "Apply ointments, ghee, toothpaste, ice directly or home remedies" },
+    { type: "item", text: "Use leftover eye drops" },
+    { type: "item", text: "Delay seeking care" },
+    { type: "para", text: "For rinsing steps after chemical powder, see our guide to [chemical splashes in the eye](link:16.1)." },
+    { type: "heading", text: "Warning Signs Needing Immediate Care" },
+    { type: "item", text: "Reduced or lost vision" },
+    { type: "item", text: "Severe pain" },
+    { type: "item", text: "Blood in the eye" },
+    { type: "item", text: "A cut on the eye or eyelid" },
+    { type: "item", text: "An irregular or misshapen pupil" },
+    { type: "item", text: "Particles visible in the eye" },
+    { type: "item", text: "Burns to the eyelids or eyelashes with eye pain" },
+    { type: "para", text: "See also [black eye versus serious eye trauma](link:16.5)." },
+    { type: "heading", text: "How to Celebrate Diwali Safely" },
+    { type: "item", text: "Buy licensed, good-quality fireworks" },
+    { type: "item", text: "Light crackers outdoors in open spaces, away from people and vehicles" },
+    { type: "item", text: "Use long sparklers or incense sticks to light from arm's length" },
+    { type: "item", text: "Wear protective glasses, especially for children" },
+    { type: "item", text: "Never hold crackers in the hand" },
+    { type: "item", text: "Never relight a cracker that did not go off. Douse it with water instead" },
+    { type: "item", text: "Keep a bucket of water and sand nearby" },
+    { type: "item", text: "Supervise children closely at all times" },
+    { type: "item", text: "Avoid loose, synthetic clothing" },
+    { type: "item", text: "Keep contact lens wearers in glasses during celebrations" },
+    { type: "heading", text: "Unsafe Habits and Safer Choices" },
+    {
+      type: "table",
+      text: "",
+      head: ["Unsafe habit", "Safer choice"],
+      rows: [
+        ["Holding a cracker in the hand", "Place it on the ground and light it at arm's length"],
+        ["Bending over a lit cracker", "Stand back at once after lighting"],
+        ["Relighting a dud", "Pour water over it and leave it"],
+        ["Children lighting crackers alone", "Close adult supervision, with protective glasses"],
+        ["Watching from very close", "Stay well back, in an open space"],
+      ],
+    },
+    { type: "heading", text: "After the Festival" },
+    { type: "para", text: "Smoke and pollution after Diwali can irritate the eyes, causing redness and dryness. Rinsing with clean water and using preservative-free lubricating drops can help. Persistent pain, redness or blurred vision should be checked." },
+    { type: "heading", text: "Key Takeaways" },
+    { type: "item", text: "Firecrackers can cause burns, blast and penetrating eye injuries." },
+    { type: "item", text: "Children and bystanders are commonly injured." },
+    { type: "item", text: "Cover the eye loosely and seek emergency care immediately." },
+    { type: "item", text: "Never rub the eye or apply home remedies." },
+    { type: "item", text: "Protective glasses and supervision prevent most injuries." },
+    { type: "heading", text: "Final Thoughts" },
+    { type: "para", text: "For general first aid for all types of eye injuries, read our [Eye Injury First Aid guide](link:16.0). [Mungale Eye Hospital](/contact-us/#book), Kothi, Vadodara, can be reached on its emergency line, +91 97233 11209." },
+    {
+      type: "faq",
+      text: "Frequently Asked Questions",
+      items: [
+      {
+        q: "What should I do immediately if a firecracker hits someone's eye?",
+        a: [
+          { type: "para", text: "Prevent rubbing, cover the eye loosely with a rigid shield or paper cup without pressing, and go to an eye hospital or emergency department immediately. If only powder entered the eye and there is no cut, rinse gently with clean water first. Do not apply any home remedies." },
+        ],
+      },
+      {
+        q: "Should I wash the eye after a firecracker injury?",
+        a: [
+          { type: "para", text: "Rinse with clean water if gunpowder or chemical residue entered the eye and there is no visible cut or penetrating injury. If there may be a cut or something stuck in the eye, avoid washing and cover it loosely instead. Then seek urgent care." },
+        ],
+      },
+      {
+        q: "Are sparklers safe for children?",
+        a: [
+          { type: "para", text: "Sparklers burn at very high temperatures and can cause burns to the eyes and skin. Children should use them only under close adult supervision, holding them at arm's length and away from the face. Protective glasses add an extra layer of safety." },
+        ],
+      },
+      {
+        q: "Can firecracker smoke affect the eyes?",
+        a: [
+          { type: "para", text: "Firecracker smoke and the pollution that follows Diwali can irritate the eyes, causing burning, redness and dryness, especially in people with allergies or dry eye. Rinsing with clean water and using lubricating drops help. See an eye doctor if symptoms persist." },
+        ],
+      },
+      {
+        q: "Can vision be saved after a firecracker eye injury?",
+        a: [
+          { type: "para", text: "Outcomes depend on the type and severity of injury. Many injuries treated promptly heal well. Severe injuries may need surgery and can affect vision. Seeking care quickly, avoiding rubbing and not using home remedies give the eye its best chance of recovery." },
+        ],
+      },
+      ],
+    },
+  ];

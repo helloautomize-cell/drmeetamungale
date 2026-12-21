@@ -1,0 +1,118 @@
+import type { BlogBlock } from "@/content/blog-bodies";
+
+// Article 16.3 body blocks — kept in a separate module so meta-only
+// consumers (post lists, related picks) never bundle article text.
+export const blocks: BlogBlock[] = [
+    {
+      type: "callout",
+      text: "Quick Answer",
+      blocks: [
+        { type: "para", text: "Common causes include fingernails, paper edges, makeup brushes, branches, contact lenses and particles in the eye. Treatment usually includes antibiotic drops or ointment, lubricating drops and pain relief. Avoid contact lenses until healed. See an eye doctor urgently if pain worsens, vision drops or a white spot appears." },
+      ],
+    },
+    { type: "para", text: "A corneal abrasion is a scratch on the cornea, the clear front surface of the eye. It usually causes sudden pain, watering, a gritty feeling and sensitivity to light. Most small abrasions heal within one to three days with proper treatment. Because a scratch can let infection in, it should be examined by an eye doctor, especially if caused by a plant, a contact lens or a fingernail." },
+    { type: "heading", text: "What Are the Symptoms of a Scratched Eye?" },
+    { type: "item", text: "Sudden eye pain, often sharp" },
+    { type: "item", text: "Feeling that something is in the eye" },
+    { type: "item", text: "Watering and redness" },
+    { type: "item", text: "Sensitivity to light" },
+    { type: "item", text: "Blurred vision" },
+    { type: "item", text: "Discomfort when blinking" },
+    { type: "item", text: "Urge to keep the eye closed" },
+    { type: "para", text: "The cornea has more nerve endings than almost any other part of the body, which is why even a tiny scratch can be very painful." },
+    { type: "heading", text: "What Causes Corneal Abrasions?" },
+    { type: "item", text: "Fingernails, including a baby's fingers" },
+    { type: "item", text: "Paper or cardboard edges" },
+    { type: "item", text: "Makeup brushes and mascara wands" },
+    { type: "item", text: "Tree branches and plant leaves" },
+    { type: "item", text: "Contact lenses, especially if worn too long or damaged" },
+    { type: "item", text: "Dust, sand or metal particles" },
+    { type: "item", text: "Rubbing the eye with a particle trapped under the lid" },
+    { type: "para", text: "A foreign body is a common cause. See [how to remove dust and foreign bodies safely](link:16.2)." },
+    { type: "heading", text: "How Is a Corneal Abrasion Diagnosed?" },
+    { type: "para", text: "An eye doctor places a drop of fluorescein dye in the eye. Under blue light on a slit lamp, scratches glow green, showing their size and shape. The eyelids are also checked for trapped particles." },
+    { type: "heading", text: "How Is It Treated?" },
+    { type: "h3", text: "Antibiotic Drops or Ointment" },
+    { type: "para", text: "These help prevent infection while the surface heals. Contact lens-related abrasions need antibiotics that cover bacteria commonly associated with lens wear." },
+    { type: "h3", text: "Lubricating Drops" },
+    { type: "para", text: "Preservative-free artificial tears ease discomfort and support healing." },
+    { type: "h3", text: "Pain Relief" },
+    { type: "para", text: "Oral pain relievers may help. Anaesthetic drops are not given for home use because repeated use delays healing and damages the cornea." },
+    { type: "h3", text: "Bandage Contact Lens" },
+    { type: "para", text: "Occasionally, a special soft lens is placed to protect the cornea and improve comfort, under the doctor's supervision." },
+    { type: "heading", text: "How Long Does a Scratched Eye Take to Heal?" },
+    { type: "para", text: "The corneal surface heals quickly. Small abrasions often heal within 24 to 72 hours. Larger abrasions may take several days. Follow-up allows the doctor to confirm healing and check for infection." },
+    { type: "heading", text: "What Should You Avoid While Healing?" },
+    { type: "item", text: "Rubbing the eye" },
+    { type: "item", text: "Wearing contact lenses" },
+    { type: "item", text: "Using steroid or leftover eye drops" },
+    { type: "item", text: "Swimming" },
+    { type: "item", text: "Eye makeup" },
+    { type: "heading", text: "When Is a Scratched Eye an Emergency?" },
+    { type: "para", text: "Seek urgent care if:" },
+    { type: "item", text: "Pain gets worse rather than better after the first day" },
+    { type: "item", text: "Vision becomes more blurred" },
+    { type: "item", text: "A white or grey spot appears on the cornea" },
+    { type: "item", text: "There is discharge or increasing redness" },
+    { type: "item", text: "The abrasion was caused by vegetable matter, which raises the risk of fungal infection" },
+    { type: "para", text: "These may signal a developing [corneal ulcer](/blog/corneal-ulcer-keratitis-symptoms-treatment/)." },
+    { type: "heading", text: "Corneal Abrasion or Corneal Ulcer?" },
+    {
+      type: "table",
+      text: "",
+      head: ["Feature", "Corneal abrasion", "Corneal ulcer"],
+      rows: [
+        ["Onset", "Sudden, after a scratch", "Often builds over a day or more"],
+        ["Pain over time", "Eases within a day or two", "Stays the same or worsens"],
+        ["Cornea", "Clear, with a surface scratch", "White or grey spot"],
+        ["Discharge", "Watering", "Often thicker discharge"],
+        ["Urgency", "Same-day check", "Urgent examination"],
+      ],
+    },
+    { type: "heading", text: "Can a Corneal Abrasion Come Back?" },
+    { type: "para", text: "Sometimes. After a scratch, especially from a fingernail or paper, the corneal surface can occasionally fail to stick firmly and break down again, often on waking. This is called recurrent corneal erosion and may need ongoing treatment." },
+    { type: "heading", text: "Key Takeaways" },
+    { type: "item", text: "A corneal abrasion is a painful scratch on the eye's surface." },
+    { type: "item", text: "Most heal within one to three days with treatment." },
+    { type: "item", text: "Antibiotic and lubricating drops are standard care." },
+    { type: "item", text: "Avoid lenses, rubbing and unprescribed drops while healing." },
+    { type: "item", text: "Worsening pain or a white spot needs urgent care." },
+    { type: "heading", text: "Final Thoughts" },
+    { type: "para", text: "For more on handling eye injuries, read our [Eye Injury First Aid guide](link:16.0). [Mungale Eye Hospital](/contact-us/#book) in Kothi, Vadodara, provides prompt assessment for scratched eyes." },
+    {
+      type: "faq",
+      text: "Frequently Asked Questions",
+      items: [
+      {
+        q: "Can a scratched eye heal on its own?",
+        a: [
+          { type: "para", text: "Very small abrasions may heal on their own, but it is safer to have them examined because scratches can let infection in. An eye doctor can confirm the size of the scratch, check for trapped particles and prescribe antibiotic drops that reduce the risk of complications." },
+        ],
+      },
+      {
+        q: "Why is a scratched eye so painful?",
+        a: [
+          { type: "para", text: "The cornea has a very high density of nerve endings, which helps protect the eye. Even a tiny scratch exposes these nerves, causing sharp pain, watering and light sensitivity. Pain usually improves noticeably as the surface heals over the first day or two." },
+        ],
+      },
+      {
+        q: "Can I wear contact lenses after a corneal abrasion?",
+        a: [
+          { type: "para", text: "Avoid contact lenses until your eye doctor confirms the cornea has healed completely. Wearing lenses too soon can reopen the abrasion or cause infection. Replace your lenses and case before resuming wear, especially if the abrasion was lens-related." },
+        ],
+      },
+      {
+        q: "Is it safe to use numbing eye drops at home for pain?",
+        a: [
+          { type: "para", text: "No. Anaesthetic drops are used only in the clinic for examination. Repeated use at home delays healing and can seriously damage the cornea. Pain relief is usually managed with lubricants, prescribed drops and oral pain relievers." },
+        ],
+      },
+      {
+        q: "Why is a scratch from a plant more risky?",
+        a: [
+          { type: "para", text: "Scratches from branches, leaves or other vegetable matter can introduce fungi into the cornea. Fungal infections can be slow to show and difficult to treat. Anyone with a plant-related eye injury should be examined promptly and followed up closely." },
+        ],
+      },
+      ],
+    },
+  ];
