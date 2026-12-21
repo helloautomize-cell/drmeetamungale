@@ -284,5 +284,3 @@ export function breadcrumbJsonLd(crumbs: { label: string; href: string }[]) {
 export function canonical(path: string) {
   return BASE + path;
 }
-
-successfully downloaded text file (SHA: 955c65e442a740278497c844e4da42402bbbb151)

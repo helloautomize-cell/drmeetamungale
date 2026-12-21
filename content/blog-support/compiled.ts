@@ -393,5 +393,3 @@ export const supportBodies: Record<string, BlogBody> = Object.fromEntries(
 export const supportLinks: Record<string, BlogLink[]> = Object.fromEntries(
   supportArticles.map((a) => [a.meta.slug, a.links])
 );
-
-successfully downloaded text file (SHA: ae72c0d36a87d820c5e40cb9559218690e56cb19)

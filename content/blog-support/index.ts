@@ -236,5 +236,3 @@ export function supportSlugsForTreatment(treatmentSlug: string): string[] {
       return slugs;
   }
 }
-
-successfully downloaded text file (SHA: aa5c5eacd9eebbe118e293e172d86879d1f73f54)
