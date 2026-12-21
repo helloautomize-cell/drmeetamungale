@@ -1,0 +1,116 @@
+import type { BlogBlock } from "@/content/blog-bodies";
+
+// Article 15.2 body blocks — kept in a separate module so meta-only
+// consumers (post lists, related picks) never bundle article text.
+export const blocks: BlogBlock[] = [
+    {
+      type: "callout",
+      text: "Quick Answer",
+      blocks: [
+        { type: "para", text: "VKC usually starts in childhood, often flares in warmer months and tends to improve after puberty. Treatment includes anti-allergy drops, short courses of steroid drops during flares and immunomodulator drops like cyclosporine or tacrolimus for long-term control. Regular follow-up protects the cornea and monitors side effects of treatment." },
+      ],
+    },
+    { type: "para", text: "Vernal keratoconjunctivitis (VKC) is a chronic, severe form of eye allergy that mainly affects children and teenagers, especially in warm, dry climates like Gujarat. It causes intense itching, thick ropy discharge, light sensitivity and bumps under the upper eyelid. VKC can involve the cornea, so it needs regular care from an eye specialist." },
+    { type: "heading", text: "What Causes VKC?" },
+    { type: "para", text: "VKC is an allergic and immune condition. Children with VKC often have a personal or family history of asthma, eczema or hay fever. Triggers include heat, sunlight, dust, pollen and wind. Boys are affected more often than girls." },
+    { type: "heading", text: "What Are the Symptoms of VKC?" },
+    { type: "item", text: "Intense, persistent itching" },
+    { type: "item", text: "Thick, stringy or ropy white discharge" },
+    { type: "item", text: "Marked light sensitivity" },
+    { type: "item", text: "Redness and watering" },
+    { type: "item", text: "Heavy or drooping upper eyelids" },
+    { type: "item", text: "Frequent eye rubbing and blinking" },
+    { type: "para", text: "On examination, eye doctors may see:" },
+    { type: "item", text: "Large, cobblestone-like bumps (giant papillae) under the upper eyelid" },
+    { type: "item", text: "Gelatinous nodules around the edge of the cornea, called limbal VKC" },
+    { type: "item", text: "Tiny white dots (Horner-Trantas dots) at the limbus" },
+    { type: "heading", text: "How Can VKC Affect the Cornea?" },
+    { type: "para", text: "In active VKC, inflammation and rubbing of the eyelid bumps against the cornea can cause:" },
+    { type: "item", text: "Punctate epitheliopathy: scattered surface damage causing discomfort and blur" },
+    { type: "item", text: "Shield ulcer: a flat, shield-shaped sore on the upper cornea that can affect vision and needs urgent treatment" },
+    { type: "item", text: "Corneal scarring: if severe disease is not controlled" },
+    { type: "para", text: "VKC is also linked with [keratoconus](/blog/keratoconus-symptoms-causes-diagnosis-treatment/), partly due to chronic rubbing. Children with VKC benefit from periodic corneal topography." },
+    { type: "para", text: "Our article on [eye rubbing and keratoconus](link:15.3) explains why children with VKC need to avoid rubbing." },
+    { type: "heading", text: "How Is VKC Treated?" },
+    { type: "h3", text: "Avoiding Triggers" },
+    { type: "item", text: "Wraparound sunglasses and caps outdoors" },
+    { type: "item", text: "Cool compresses during flares" },
+    { type: "item", text: "Avoiding dusty, windy environments when possible" },
+    { type: "item", text: "Keeping nails short to reduce damage from rubbing" },
+    { type: "h3", text: "Anti-Allergy Drops" },
+    { type: "para", text: "Dual-action antihistamine and mast cell stabiliser drops are used regularly to reduce itching and prevent flares." },
+    { type: "para", text: "Our guide to [anti-allergy eye drops](link:15.4) compares the main types." },
+    { type: "h3", text: "Steroid Drops" },
+    { type: "para", text: "Effective for flare-ups, but used in short, tapering courses with eye pressure checks. Long-term unsupervised use can lead to steroid-induced glaucoma and cataract." },
+    { type: "h3", text: "Immunomodulator Drops" },
+    { type: "para", text: "Cyclosporine and tacrolimus drops calm the immune response and are commonly used for long-term control, reducing reliance on steroids. They may sting initially." },
+    { type: "h3", text: "Treatment of Shield Ulcers" },
+    { type: "para", text: "Shield ulcers need prompt specialist treatment, sometimes including a procedure to clean the ulcer base." },
+    { type: "heading", text: "Medicines Used in VKC at a Glance" },
+    {
+      type: "table",
+      text: "",
+      head: ["Medicine", "Purpose", "Main caution"],
+      rows: [
+        ["Cold compresses and lubricants", "Soothe itching and wash allergens away", "None significant"],
+        ["Dual-action anti-allergy drops", "Daily control of itching and prevention of flares", "Mild stinging in some children"],
+        ["Short steroid course", "Calms a severe flare", "Raised eye pressure and cataract if used too long; needs monitoring"],
+        ["Cyclosporine or tacrolimus drops", "Long-term control; reduces steroid use", "Stinging at first; benefit builds over days to weeks"],
+      ],
+    },
+    { type: "heading", text: "Does VKC Go Away?" },
+    { type: "para", text: "In many children, VKC becomes less active after puberty and may resolve by the late teens. Until then, consistent treatment and follow-up help children stay comfortable and protect their vision." },
+    { type: "heading", text: "When to Seek Urgent Care" },
+    { type: "para", text: "See an eye doctor promptly if your child develops eye pain, sudden blurred vision, severe light sensitivity or a white patch on the cornea. These may signal a shield ulcer." },
+    { type: "heading", text: "Tips for Parents" },
+    { type: "item", text: "Keep a regular drop schedule, even when symptoms settle" },
+    { type: "item", text: "Never use steroid drops beyond the prescribed duration" },
+    { type: "item", text: "Attend all follow-up visits, including pressure checks" },
+    { type: "item", text: "Gently discourage rubbing and offer cold compresses instead" },
+    { type: "item", text: "Inform teachers so your child can wear sunglasses or caps outdoors" },
+    { type: "para", text: "Our article on [seasonal eye allergies](link:15.5) can help you plan for flare-ups through the year." },
+    { type: "heading", text: "Key Takeaways" },
+    { type: "item", text: "VKC is a chronic eye allergy common in children in warm climates." },
+    { type: "item", text: "It causes intense itching, ropy discharge and light sensitivity." },
+    { type: "item", text: "It can affect the cornea and is linked to keratoconus." },
+    { type: "item", text: "Treatment combines trigger control and supervised eye drops." },
+    { type: "item", text: "Most children improve after puberty with consistent care." },
+    { type: "heading", text: "Final Thoughts" },
+    { type: "para", text: "For more on allergy types and long-term care, read our [Eye Allergies guide](link:15.0). [Dr. Meeta Mungale](/doctors/meeta-mungale/), cornea specialist at [Mungale Eye Hospital](/contact-us/#book), manages VKC and corneal complications in children." },
+    {
+      type: "faq",
+      text: "Frequently Asked Questions",
+      items: [
+      {
+        q: "Is VKC contagious?",
+        a: [
+          { type: "para", text: "No. VKC is an allergic and immune condition, not an infection, so it cannot spread to other children. Children with VKC can attend school normally, although they may be more comfortable wearing sunglasses or caps outdoors and should avoid rubbing their eyes." },
+        ],
+      },
+      {
+        q: "Will my child need eye drops for years?",
+        a: [
+          { type: "para", text: "Many children need treatment during warmer months for several years, until VKC becomes less active, often after puberty. The intensity of treatment usually varies with flares. Regular follow-up allows the eye doctor to adjust drops and minimise steroid use over time." },
+        ],
+      },
+      {
+        q: "Are cyclosporine and tacrolimus drops safe for children?",
+        a: [
+          { type: "para", text: "These immunomodulator drops are commonly used in children with VKC and are generally well tolerated under supervision. They may sting or burn at first, which often eases with continued use. They help control inflammation while reducing the need for long-term steroid drops." },
+        ],
+      },
+      {
+        q: "Can VKC affect my child's vision permanently?",
+        a: [
+          { type: "para", text: "Most children with well-managed VKC keep good vision. Uncontrolled disease can cause shield ulcers, corneal scarring or keratoconus, which may affect vision. Regular care, controlling rubbing and prompt treatment of flare-ups significantly reduce this risk." },
+        ],
+      },
+      {
+        q: "Why does my child's VKC get worse in summer?",
+        a: [
+          { type: "para", text: "Heat, sunlight, dust and higher pollen levels during warmer months trigger VKC flare-ups. That is why it is called vernal, meaning spring. In Gujarat's long warm season, symptoms may last for much of the year. Starting preventive drops before peak months can help." },
+        ],
+      },
+      ],
+    },
+  ];
