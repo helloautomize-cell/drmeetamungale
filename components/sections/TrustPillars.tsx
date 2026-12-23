@@ -72,7 +72,9 @@ function PillarCard({ p, i }: { p: Pillar; i: number }) {
           (wide ? "flex-col lg:flex-row" : "flex-col")
         }
       >
-        <div className={wide ? "relative min-h-[300px] flex-1 lg:w-[58%] lg:flex-none" : "absolute inset-0 -z-10"}>
+        {/* Wide card: below lg the photo keeps its own 3:2 frame so the
+            speaker and the slide both stay in view on phones. */}
+        <div className={wide ? "relative aspect-[3/2] lg:aspect-auto lg:min-h-[300px] lg:w-[58%] lg:flex-none" : "absolute inset-0 -z-10"}>
           <Image
             src={p.img.src}
             alt={p.img.alt}
