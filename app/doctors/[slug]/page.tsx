@@ -316,6 +316,38 @@ export default async function DoctorProfilePage({
             </Section>
           )}
 
+          {/* ── Talks & conferences — approved photos only ── */}
+          {(() => {
+            const talks = (d.conferencePhotos ?? []).filter((p) => p.approved);
+            if (talks.length === 0) return null;
+            return (
+              <Section label="Talks and conferences">
+                <SectionHeading>Talks &amp; conferences.</SectionHeading>
+                <div className={"mt-6 grid gap-8 " + (talks.length > 1 ? "sm:grid-cols-2" : "max-w-[820px]")}>
+                  {talks.map((p) => (
+                    <Reveal key={p.src}>
+                      <figure>
+                        <div className="overflow-hidden rounded-[20px] ring-1 ring-secondary/10">
+                          <Image
+                            src={p.src}
+                            alt={p.alt}
+                            width={p.width ?? 1536}
+                            height={p.height ?? 1024}
+                            sizes="(min-width: 1024px) 820px, 92vw"
+                            className="h-auto w-full"
+                          />
+                        </div>
+                        <figcaption className="mt-3 font-body-sm text-body-sm text-on-surface-variant">
+                          {p.caption}
+                        </figcaption>
+                      </figure>
+                    </Reveal>
+                  ))}
+                </div>
+              </Section>
+            );
+          })()}
+
           {/* ── Community ── */}
           {d.community && (
             <Section label="Community">

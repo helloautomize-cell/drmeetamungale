@@ -38,9 +38,10 @@ export const IMG = {
 export const REAL = {
   /** Dr. Sachin at the slit lamp — clean portrait. */
   sachin:      { d: r('doctor-sachin-portrait', 1200, 1500) },
-  /** Dr. Meeta at her desk — INTERIM portrait. Swap this one line when
-      the proper portrait arrives. */
-  meeta:       { d: r('doctor-meeta-desk', 872, 1090) },
+  /** Dr. Meeta in her consultation room beside the slit lamp (her own
+      photo, Dec 2026; colour-balanced and cropped only). The desk photo
+      (doctor-meeta-desk) stays in use on the homepage "why" card. */
+  meeta:       { d: r('doctor-meeta-clinic', 804, 1005) },
   consultDesk: { d: r('consultation-desk-wide', 1280, 960) },
   // NMC-13: care-yag-* and exam-slitlamp-* (identifiable patients) moved
   // out of public/ to archive/ — consent unconfirmed, entries removed.

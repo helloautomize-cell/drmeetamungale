@@ -22,8 +22,8 @@ const PORTRAIT: Record<string, { img: ImgSet; pos: string; alt: string; speciali
   },
   "meeta-mungale": {
     img: REAL.meeta,
-    pos: "object-[50%_20%]",
-    alt: "Dr. Meeta Mungale writing at her desk",
+    pos: "object-[50%_30%]",
+    alt: "Dr. Meeta Mungale in her consultation room at Mungale Eye Hospital, beside the slit lamp",
     speciality: "Cornea",
   },
 };

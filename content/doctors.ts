@@ -80,6 +80,8 @@ export interface Doctor {
     alt: string;
     caption: string;
     approved: boolean;
+    width?: number; // defaults to 1536x1024
+    height?: number;
   }[];
   training?: string[]; // short courses / observerships (not degrees)
   cmes?: string[];
@@ -148,6 +150,17 @@ export const doctors: Doctor[] = [
     sameAs: [
       "https://www.practo.com/vadodara/doctor/dr-sachin-mungale-ophthalmologist",
     ],
+    // Sent by Dr. Meeta Mungale for use on the site (Dec 2026).
+    conferencePhotos: [
+      {
+        src: "/images/home/dr-sachin-mungale-gonioscopy-talk.webp",
+        alt: "Dr. Sachin Mungale at the Baroda Ophthalmic Society podium, presenting a talk on gonioscopy, with his title slide on the screen",
+        caption: "Presenting on gonioscopy at the Baroda Ophthalmic Society",
+        approved: true,
+        width: 1428,
+        height: 952,
+      },
+    ],
   },
   {
     key: "meeta",
@@ -198,8 +211,8 @@ export const doctors: Doctor[] = [
     bio: "Dr. Meeta Mungale is an ophthalmic surgeon and cornea specialist. She holds an MS and DNB in Ophthalmology and completed a fellowship in cornea and anterior segment at the L V Prasad Eye Institute, Hyderabad, where she later served as faculty. Her corneal transplant practice covers lamellar procedures such as Deep Anterior Lamellar Keratoplasty (DALK), Descemet's Stripping Endothelial Keratoplasty (DSEK) and Descemet Membrane Endothelial Keratoplasty (DMEK), and she treats keratoconus, ocular surface disease, cataract and refractive errors. Her primary focus is corneal infections (infectious keratitis), and her current interests include dry eye disease and Meibomian Gland Dysfunction, with newer diagnostics and treatments such as Dry Eye Analysis (IDRA) and E-Eye treatments.",
     description:
       "Ophthalmic surgeon and cornea specialist; fellowship-trained in cornea and anterior segment at L V Prasad Eye Institute, Hyderabad.",
-    imageUrl: "/images/mungale/real/doctor-meeta-desk.webp",
-    alt: "Dr. Meeta Mungale writing at her desk",
+    imageUrl: "/images/mungale/real/doctor-meeta-clinic-nameplate.webp",
+    alt: "Dr. Meeta Mungale in her consultation room beside the slit lamp, with her nameplate reading MS (Ophth) DNB",
     education: [
       {
         degree: "MBBS",

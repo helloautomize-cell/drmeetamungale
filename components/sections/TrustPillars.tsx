@@ -46,9 +46,11 @@ const pillars: Pillar[] = [
     heading: "Care that keeps watch.",
     body: "Dr. Sachin Mungale heads our glaucoma department: complex glaucoma, trabeculectomy, glaucoma valve surgery and GATT.",
     img: {
-      src: "/images/home/why-sachin-teaching.webp",
-      alt: "Dr. Sachin Mungale presenting a talk on gonioscopy at a Baroda Ophthalmic Society meeting.",
-      pos: "object-[30%_50%]",
+      // Colour-corrected; a drug brand's roll-up banner behind the podium
+      // was removed (originals kept outside the repo).
+      src: "/images/home/dr-sachin-mungale-gonioscopy-talk.webp",
+      alt: "Dr. Sachin Mungale at the Baroda Ophthalmic Society podium, presenting a talk on gonioscopy, with his title slide on the screen.",
+      pos: "object-[35%_60%]",
       caption: "Dr. Sachin Mungale presenting on gonioscopy",
     },
   },
