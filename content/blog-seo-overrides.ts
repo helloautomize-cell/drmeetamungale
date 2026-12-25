@@ -226,6 +226,12 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
   "eye-injury-first-aid-eye-emergencies": {
     updatedAt: "2026-12-16",
   },
+  "types-of-glaucoma-explained": {
+    updatedAt: "2026-12-14",
+  },
+  "glaucoma-eye-drops-guide": {
+    updatedAt: "2026-12-20",
+  },
 };
 
 // Every post's headings/FAQ copy was copy-edited on this date — honest
