@@ -1,0 +1,116 @@
+import type { BlogBlock } from "@/content/blog-bodies";
+
+// Article 17.1 body blocks — kept in a separate module so meta-only
+// consumers (post lists, related picks) never bundle article text.
+export const blocks: BlogBlock[] = [
+    {
+      type: "callout",
+      text: "Quick Answer",
+      blocks: [
+        { type: "para", text: "NTG shows that eye pressure is not the only factor in glaucoma. A more sensitive optic nerve, reduced blood flow and low blood pressure may contribute. Treatment usually aims to lower pressure by a set percentage from your baseline using drops, laser or surgery, alongside attention to general health factors." },
+      ],
+    },
+    { type: "para", text: "Normal-tension glaucoma (NTG) is a type of open-angle glaucoma in which the optic nerve is damaged and side vision is gradually lost, even though eye pressure measurements stay within the normal range. It is diagnosed through optic nerve examination, OCT scans and visual field tests. Lowering eye pressure further can still help slow progression in many people." },
+    { type: "heading", text: "What Is \"Normal\" Eye Pressure?" },
+    { type: "para", text: "Eye pressure is measured in millimetres of mercury (mmHg). A commonly quoted normal range is roughly 10 to 21 mmHg. But this range is a population average. Some optic nerves can be damaged within it, while others tolerate higher levels without damage." },
+    { type: "heading", text: "What Causes Normal-Tension Glaucoma?" },
+    { type: "para", text: "The exact cause is not fully understood. Possible contributing factors include:" },
+    { type: "item", text: "Vulnerable optic nerve: some nerves are more sensitive to pressure" },
+    { type: "item", text: "Reduced blood flow to the optic nerve" },
+    { type: "item", text: "Low blood pressure, especially dips during sleep" },
+    { type: "item", text: "Migraine and conditions affecting blood vessel regulation" },
+    { type: "item", text: "Obstructive sleep apnoea" },
+    { type: "item", text: "Family history of glaucoma" },
+    { type: "heading", text: "Who Is at Risk?" },
+    { type: "item", text: "People over 50" },
+    { type: "item", text: "Women, in some studies" },
+    { type: "item", text: "People of East Asian descent" },
+    { type: "item", text: "Those with migraine, low blood pressure or cold hands and feet" },
+    { type: "item", text: "People with a family history of glaucoma" },
+    { type: "heading", text: "What Are the Symptoms?" },
+    { type: "para", text: "Like other open-angle glaucomas, NTG usually has no early symptoms. Vision loss starts in the side or sometimes close to central vision and progresses slowly. Many people find out during routine eye checks when the doctor notices changes in the optic nerve." },
+    { type: "heading", text: "NTG Compared With High-Pressure Open-Angle Glaucoma" },
+    {
+      type: "table",
+      text: "",
+      head: ["Feature", "Normal-tension glaucoma", "High-pressure open-angle glaucoma"],
+      rows: [
+        ["Eye pressure at diagnosis", "Within the normal range", "Above the normal range"],
+        ["Early symptoms", "Usually none", "Usually none"],
+        ["Role of blood flow", "Often considered important", "Less prominent"],
+        ["Role of general health", "Blood pressure, migraine and sleep apnoea reviewed", "Less often a focus"],
+        ["Treatment goal", "Lower pressure from baseline", "Lower pressure to a target"],
+        ["Monitoring", "OCT and visual fields, closely", "OCT and visual fields"],
+      ],
+    },
+    { type: "heading", text: "How Is NTG Diagnosed?" },
+    { type: "item", text: "Optic nerve examination showing glaucomatous cupping" },
+    { type: "item", text: "OCT scan showing thinning of the nerve fibre layer" },
+    { type: "item", text: "Visual field test showing characteristic patterns of loss" },
+    { type: "item", text: "Repeated pressure checks, sometimes at different times of day, to confirm pressure is not rising unnoticed" },
+    { type: "item", text: "Pachymetry, because a thin cornea can make pressure readings appear lower than they truly are" },
+    { type: "item", text: "Gonioscopy to confirm the drainage angle is open" },
+    { type: "para", text: "Doctors may also consider brain or blood tests in some cases to rule out other causes of optic nerve damage." },
+    { type: "heading", text: "How Is It Treated?" },
+    { type: "h3", text: "Lowering Eye Pressure" },
+    { type: "para", text: "Even when pressure is normal, lowering it further, often by around 30 percent from baseline, can slow progression in many patients. Your eye doctor sets the exact target. Options include:" },
+    { type: "item", text: "Pressure-lowering eye drops" },
+    { type: "item", text: "Selective laser trabeculoplasty (SLT)" },
+    { type: "item", text: "Glaucoma surgery in progressive cases" },
+    { type: "para", text: "Our article on [SLT laser versus eye drops](link:18.4) explains how laser can help, and our [glaucoma eye drops guide](link:18.0) covers daily use." },
+    { type: "h3", text: "Reviewing General Health" },
+    { type: "item", text: "Discussing blood pressure medicine timing with your physician, especially if taken at night" },
+    { type: "item", text: "Assessing sleep apnoea if suspected" },
+    { type: "item", text: "Managing migraine" },
+    { type: "h3", text: "Regular Monitoring" },
+    { type: "para", text: "OCT and visual field tests are repeated to check whether the disease is stable or progressing." },
+    { type: "heading", text: "Living With NTG" },
+    { type: "para", text: "Most people with NTG keep useful vision for life with treatment and regular follow-up. Use your drops consistently, attend all appointments and tell your doctor about new medications." },
+    { type: "heading", text: "Key Takeaways" },
+    { type: "item", text: "NTG damages the optic nerve despite normal eye pressure." },
+    { type: "item", text: "It usually has no early symptoms." },
+    { type: "item", text: "Diagnosis relies on optic nerve, OCT and visual field tests." },
+    { type: "item", text: "Lowering pressure further still helps slow progression." },
+    { type: "item", text: "General health factors like blood pressure matter." },
+    { type: "heading", text: "Final Thoughts" },
+    { type: "para", text: "For a full explanation of glaucoma types, read our [Types of Glaucoma guide](link:17.0). [Dr. Sachin Mungale](/doctors/sachin-mungale/), glaucoma specialist at [Mungale Eye Hospital](/contact-us/#book), can assess and monitor NTG." },
+    {
+      type: "faq",
+      text: "Frequently Asked Questions",
+      items: [
+      {
+        q: "Why do I need eye drops if my pressure is normal?",
+        a: [
+          { type: "para", text: "In normal-tension glaucoma, the optic nerve is damaged at pressures that are usually considered normal. Lowering the pressure further reduces stress on the nerve and can slow progression in many patients. Your doctor sets a target pressure suited to your eye." },
+        ],
+      },
+      {
+        q: "Can low blood pressure cause glaucoma?",
+        a: [
+          { type: "para", text: "Low blood pressure, especially dips during sleep, may reduce blood flow to the optic nerve and is considered a possible risk factor for normal-tension glaucoma. If you take blood pressure medicines, your eye doctor may suggest discussing their timing with your physician." },
+        ],
+      },
+      {
+        q: "Is normal-tension glaucoma less serious than other types?",
+        a: [
+          { type: "para", text: "Normal-tension glaucoma can still cause significant vision loss if untreated. It often progresses slowly, and many people keep good vision with treatment and monitoring. Its seriousness depends on how much damage is present at diagnosis and how quickly it progresses." },
+        ],
+      },
+      {
+        q: "How often should I be tested if I have NTG?",
+        a: [
+          { type: "para", text: "Many people with NTG need eye checks every three to six months initially, including pressure measurement, OCT and visual field tests. Once the disease is stable, visits may become less frequent. Your eye doctor will set a schedule based on your test results." },
+        ],
+      },
+      {
+        q: "Could my optic nerve damage be caused by something other than glaucoma?",
+        a: [
+          { type: "para", text: "Sometimes. Optic nerve damage can also result from other conditions, such as past blood flow problems, inflammation or compression. If findings are unusual, your eye doctor may arrange additional tests, including brain imaging or blood tests, to rule out other causes." },
+        ],
+      },
+      ],
+    },
+    { type: "heading", text: "Sources and further reading" },
+    { type: "item", text: "[National Eye Institute: Types of glaucoma](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/types-glaucoma)" },
+    { type: "item", text: "[EyeWiki (AAO): Normal tension glaucoma](https://eyewiki.aao.org/Normal_Tension_Glaucoma)" },
+  ];
