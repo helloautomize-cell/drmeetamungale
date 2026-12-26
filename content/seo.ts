@@ -264,6 +264,8 @@ const CLUSTER_CONDITION: Record<string, string> = {
   "eye-injuries": "Eye injuries",
   "glaucoma-types": "Glaucoma",
   "glaucoma-drops": "Glaucoma",
+  "after-cataract-surgery": "Cataract",
+  "fuchs-dystrophy": "Fuchs' dystrophy",
 };
 
 function post_supportCluster(p: (typeof blogPosts)[number]): boolean {

@@ -36,7 +36,9 @@ export type ClusterId =
   | "eye-allergies"
   | "eye-injuries"
   | "glaucoma-types"
-  | "glaucoma-drops";
+  | "glaucoma-drops"
+  | "after-cataract-surgery"
+  | "fuchs-dystrophy";
 
 export interface KeepReadingSource {
   label: string;
@@ -172,8 +174,20 @@ import { article as a18_2 } from "./18-2";
 import { article as a18_3 } from "./18-3";
 import { article as a18_4 } from "./18-4";
 import { article as a18_5 } from "./18-5";
+import { article as a19_0 } from "./19-0";
+import { article as a19_1 } from "./19-1";
+import { article as a19_2 } from "./19-2";
+import { article as a19_3 } from "./19-3";
+import { article as a19_4 } from "./19-4";
+import { article as a19_5 } from "./19-5";
+import { article as a20_0 } from "./20-0";
+import { article as a20_1 } from "./20-1";
+import { article as a20_2 } from "./20-2";
+import { article as a20_3 } from "./20-3";
+import { article as a20_4 } from "./20-4";
+import { article as a20_5 } from "./20-5";
 
-export const supportMetaSources: SupportArticleMetaSource[] = [a1_1, a1_2, a1_3, a1_4, a1_5, a2_1, a2_2, a2_3, a2_4, a2_5, a3_1, a3_2, a3_3, a3_4, a3_5, a4_1, a4_2, a4_3, a4_4, a4_5, a5_1, a5_2, a5_3, a5_4, a5_5, a6_1, a6_2, a6_3, a6_4, a6_5, a7_1, a7_2, a7_3, a7_4, a7_5, a8_1, a8_2, a8_3, a8_4, a8_5, a9_1, a9_2, a9_3, a9_4, a9_5, a10_1, a10_2, a10_3, a10_4, a10_5, a11_0, a11_1, a11_2, a11_3, a11_4, a11_5, a12_0, a12_1, a12_2, a12_3, a12_4, a12_5, a13_0, a13_1, a13_2, a13_3, a13_4, a13_5, a14_0, a14_1, a14_2, a14_3, a14_4, a14_5, a15_0, a15_1, a15_2, a15_3, a15_4, a15_5, a16_0, a16_1, a16_2, a16_3, a16_4, a16_5, a17_0, a17_1, a17_2, a17_3, a17_4, a17_5, a18_0, a18_1, a18_2, a18_3, a18_4, a18_5];
+export const supportMetaSources: SupportArticleMetaSource[] = [a1_1, a1_2, a1_3, a1_4, a1_5, a2_1, a2_2, a2_3, a2_4, a2_5, a3_1, a3_2, a3_3, a3_4, a3_5, a4_1, a4_2, a4_3, a4_4, a4_5, a5_1, a5_2, a5_3, a5_4, a5_5, a6_1, a6_2, a6_3, a6_4, a6_5, a7_1, a7_2, a7_3, a7_4, a7_5, a8_1, a8_2, a8_3, a8_4, a8_5, a9_1, a9_2, a9_3, a9_4, a9_5, a10_1, a10_2, a10_3, a10_4, a10_5, a11_0, a11_1, a11_2, a11_3, a11_4, a11_5, a12_0, a12_1, a12_2, a12_3, a12_4, a12_5, a13_0, a13_1, a13_2, a13_3, a13_4, a13_5, a14_0, a14_1, a14_2, a14_3, a14_4, a14_5, a15_0, a15_1, a15_2, a15_3, a15_4, a15_5, a16_0, a16_1, a16_2, a16_3, a16_4, a16_5, a17_0, a17_1, a17_2, a17_3, a17_4, a17_5, a18_0, a18_1, a18_2, a18_3, a18_4, a18_5, a19_0, a19_1, a19_2, a19_3, a19_4, a19_5, a20_0, a20_1, a20_2, a20_3, a20_4, a20_5];
 
 function buildMeta(src: SupportArticleMetaSource): BlogPostMeta {
   return {

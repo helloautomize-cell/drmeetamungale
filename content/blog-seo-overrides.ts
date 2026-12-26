@@ -232,6 +232,12 @@ export const blogSeoOverrides: Record<string, BlogSeoOverride> = {
   "glaucoma-eye-drops-guide": {
     updatedAt: "2026-12-20",
   },
+  "after-cataract-surgery-long-term-care": {
+    updatedAt: "2026-12-15",
+  },
+  "fuchs-dystrophy-symptoms-treatment": {
+    updatedAt: "2026-12-21",
+  },
 };
 
 // Every post's headings/FAQ copy was copy-edited on this date — honest

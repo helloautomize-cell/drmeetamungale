@@ -113,6 +113,18 @@ import { blocks as b18_2 } from "./bodies/18-2";
 import { blocks as b18_3 } from "./bodies/18-3";
 import { blocks as b18_4 } from "./bodies/18-4";
 import { blocks as b18_5 } from "./bodies/18-5";
+import { blocks as b19_0 } from "./bodies/19-0";
+import { blocks as b19_1 } from "./bodies/19-1";
+import { blocks as b19_2 } from "./bodies/19-2";
+import { blocks as b19_3 } from "./bodies/19-3";
+import { blocks as b19_4 } from "./bodies/19-4";
+import { blocks as b19_5 } from "./bodies/19-5";
+import { blocks as b20_0 } from "./bodies/20-0";
+import { blocks as b20_1 } from "./bodies/20-1";
+import { blocks as b20_2 } from "./bodies/20-2";
+import { blocks as b20_3 } from "./bodies/20-3";
+import { blocks as b20_4 } from "./bodies/20-4";
+import { blocks as b20_5 } from "./bodies/20-5";
 
 const BODY_BLOCKS: Record<string, BlogBlock[]> = {
   "1.1": b1_1,
@@ -213,6 +225,18 @@ const BODY_BLOCKS: Record<string, BlogBlock[]> = {
   "18.3": b18_3,
   "18.4": b18_4,
   "18.5": b18_5,
+  "19.0": b19_0,
+  "19.1": b19_1,
+  "19.2": b19_2,
+  "19.3": b19_3,
+  "19.4": b19_4,
+  "19.5": b19_5,
+  "20.0": b20_0,
+  "20.1": b20_1,
+  "20.2": b20_2,
+  "20.3": b20_3,
+  "20.4": b20_4,
+  "20.5": b20_5,
 };
 
 function sourceFor(meta: SupportArticleMetaSource): SupportArticleSource {
