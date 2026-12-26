@@ -15,6 +15,9 @@ const nextConfig: NextConfig = {
       "/wp-login.php",
       "/feed",
       "/:path*/feed",
+      // Old site's slideshow and /new/ test pages, gone for good.
+      "/slideshow/:path*",
+      "/new/:path*",
     ];
     return { beforeFiles: gone.map((source) => ({ source, destination: "/api/gone" })) };
   },
@@ -112,6 +115,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       // WordPress archive artifacts → closest real routes.
+      { source: "/photo-gallery", destination: "/gallery/", permanent: true },
+      { source: "/photo-gallery/:path*", destination: "/gallery/", permanent: true },
       { source: "/category/:path*", destination: "/blog/", permanent: true },
       { source: "/tag/:path*", destination: "/blog/", permanent: true },
       { source: "/author/:path*", destination: "/blog/", permanent: true },

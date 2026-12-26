@@ -2,7 +2,7 @@ import { siteConfig } from "@/content/site";
 
 // robots.txt: every search engine, AI assistant and link-preview crawler
 // is welcome to read the whole site. Only server endpoints are excluded.
-const DISALLOW = ["/api/"];
+const DISALLOW = ["/api/", "/*?_rsc="];
 
 const BOTS = [
   // Search engines
