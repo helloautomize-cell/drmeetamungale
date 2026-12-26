@@ -1,0 +1,115 @@
+import type { BlogBlock } from "@/content/blog-bodies";
+
+// Article 20.4 body blocks — kept in a separate module so meta-only
+// consumers (post lists, related picks) never bundle article text.
+export const blocks: BlogBlock[] = [
+    {
+      type: "callout",
+      text: "Quick Answer",
+      blocks: [
+        { type: "para", text: "Symptoms usually appear on waking. Lubricating ointment at night is the main preventive treatment. Bandage contact lenses, specific medicines and procedures such as anterior stromal puncture or phototherapeutic keratectomy (PTK) can help when episodes keep returning." },
+      ],
+    },
+    { type: "para", text: "Recurrent corneal erosion is a condition in which the outer layer of the cornea fails to stick firmly to the layer beneath it. During sleep, the eyelid can stick to this loose surface, and when you open your eyes in the morning, the surface tears away, causing sudden sharp pain, watering and light sensitivity. It often follows a previous corneal scratch or occurs with certain corneal dystrophies." },
+    { type: "heading", text: "What Causes Recurrent Corneal Erosion?" },
+    { type: "para", text: "An earlier scratch is a common starting point; see [corneal abrasion](link:16.3)." },
+    { type: "h3", text: "Previous Corneal Injury" },
+    { type: "para", text: "A scratch from a fingernail, paper edge or plant can heal on the surface but leave the attachment beneath weak. Episodes may start weeks to months later." },
+    { type: "h3", text: "Corneal Dystrophies" },
+    { type: "para", text: "Epithelial basement membrane dystrophy, also called map-dot-fingerprint dystrophy, affects the layer that anchors the corneal surface. It can cause erosions without any injury." },
+    { type: "h3", text: "Other Factors" },
+    { type: "item", text: "Dry eye" },
+    { type: "item", text: "Blepharitis and meibomian gland dysfunction" },
+    { type: "item", text: "Diabetes" },
+    { type: "item", text: "Previous eye surgery" },
+    { type: "heading", text: "What Are the Symptoms?" },
+    { type: "item", text: "Sudden sharp pain on opening the eyes in the morning or during the night" },
+    { type: "item", text: "Watering and redness" },
+    { type: "item", text: "Light sensitivity" },
+    { type: "item", text: "Feeling of something in the eye" },
+    { type: "item", text: "Blurred vision" },
+    { type: "para", text: "Episodes may last from minutes to days. Some people have milder episodes where the eye feels scratchy on waking." },
+    { type: "heading", text: "What to Do During an Episode" },
+    { type: "item", text: "Keep the eye closed and avoid rubbing" },
+    { type: "item", text: "Use lubricating drops or gel to ease pain and help the surface settle" },
+    { type: "item", text: "See an eye doctor, especially if pain is severe or vision is reduced" },
+    { type: "para", text: "The eye doctor may prescribe antibiotic drops to prevent infection while the surface heals." },
+    { type: "heading", text: "How Is It Treated?" },
+    { type: "h3", text: "Lubrication" },
+    { type: "item", text: "Lubricating drops during the day" },
+    { type: "item", text: "Thick lubricating ointment at night, often for several months, as your doctor advises" },
+    { type: "h3", text: "Hypertonic Saline Ointment" },
+    { type: "para", text: "Applied at night, it may help the surface adhere better." },
+    { type: "h3", text: "Bandage Contact Lens" },
+    { type: "para", text: "A soft lens worn for a period to protect the surface and allow it to heal firmly." },
+    { type: "h3", text: "Treating Eyelid Inflammation" },
+    { type: "para", text: "Warm compresses, lid hygiene and sometimes oral medications help if blepharitis contributes." },
+    { type: "h3", text: "Procedures for Recurrent Cases" },
+    { type: "item", text: "Epithelial debridement: removing loose surface cells so healthier cells grow back" },
+    { type: "item", text: "Anterior stromal puncture: tiny punctures to help the surface anchor, usually outside the central visual area" },
+    { type: "item", text: "Phototherapeutic keratectomy (PTK): an excimer laser smooths the corneal surface to promote firm healing" },
+    { type: "heading", text: "The Treatment Ladder" },
+    {
+      type: "table",
+      text: "",
+      head: ["Step", "Treatment", "When it is used"],
+      rows: [
+        ["1", "Lubricating drops by day, ointment at night", "First line, for months"],
+        ["2", "Hypertonic saline ointment", "If surface adhesion is still weak"],
+        ["3", "Bandage contact lens", "During an episode or to help healing"],
+        ["4", "Treat eyelid disease", "If blepharitis is present"],
+        ["5", "Debridement, stromal puncture or PTK", "If episodes keep returning"],
+      ],
+    },
+    { type: "heading", text: "How Can You Prevent Episodes?" },
+    { type: "item", text: "Continue night-time ointment as advised, often for months" },
+    { type: "item", text: "Open your eyes gently on waking. Some people find it helps to apply drops before opening eyes fully" },
+    { type: "item", text: "Keep the bedroom air from being too dry, especially with fans or air conditioning" },
+    { type: "item", text: "Treat dry eye and eyelid problems" },
+    { type: "heading", text: "When to Seek Urgent Care" },
+    { type: "para", text: "See an eye doctor promptly if pain is severe, vision is blurred, there is discharge or redness increases. These could indicate infection." },
+    { type: "heading", text: "Key Takeaways" },
+    { type: "item", text: "Recurrent corneal erosion causes sudden eye pain on waking." },
+    { type: "item", text: "It often follows a past corneal scratch or corneal dystrophy." },
+    { type: "item", text: "Night-time lubricating ointment is the main prevention." },
+    { type: "item", text: "Bandage lenses and procedures help recurrent cases." },
+    { type: "item", text: "Severe pain or reduced vision needs prompt care." },
+    { type: "heading", text: "Final Thoughts" },
+    { type: "para", text: "For more on corneal conditions, read our [Fuchs' Dystrophy guide](link:20.0). [Dr. Meeta Mungale](/doctors/meeta-mungale/), cornea specialist at [Mungale Eye Hospital](/contact-us/#book), treats recurrent corneal erosion." },
+    {
+      type: "faq",
+      text: "Frequently Asked Questions",
+      items: [
+      {
+        q: "Why does my eye hurt when I wake up?",
+        a: [
+          { type: "para", text: "Sudden pain on waking may be due to recurrent corneal erosion, where the corneal surface sticks to the eyelid overnight and tears when the eye opens. Dry eye and eyelid inflammation can also cause morning discomfort. An eye examination can identify the cause." },
+        ],
+      },
+      {
+        q: "Can a scratch from months ago cause eye pain now?",
+        a: [
+          { type: "para", text: "Yes. A corneal scratch may appear to heal but leave the surface weakly attached. Episodes of recurrent erosion can begin weeks or months later, often on waking. Night-time lubricating ointment and follow-up care help prevent recurrences." },
+        ],
+      },
+      {
+        q: "How long should I use lubricating ointment at night?",
+        a: [
+          { type: "para", text: "Many eye doctors recommend continuing night-time ointment for several months after the last episode, even if symptoms have settled. This gives the corneal surface time to anchor firmly. Your eye doctor will advise on the duration for your situation." },
+        ],
+      },
+      {
+        q: "Is recurrent corneal erosion serious?",
+        a: [
+          { type: "para", text: "It is painful but usually not sight-threatening when properly managed. The main concerns are discomfort, disruption to daily life and a small risk of infection during episodes. Most people improve with lubrication and, when needed, simple procedures." },
+        ],
+      },
+      {
+        q: "What is PTK for recurrent corneal erosion?",
+        a: [
+          { type: "para", text: "Phototherapeutic keratectomy uses an excimer laser to smooth the corneal surface, encouraging new cells to attach firmly. It is used for recurrent erosions that do not respond to simpler treatments, particularly those linked with corneal dystrophy." },
+        ],
+      },
+      ],
+    },
+  ];
